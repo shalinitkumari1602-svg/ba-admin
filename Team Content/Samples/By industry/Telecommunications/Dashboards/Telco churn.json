@@ -1,0 +1,4171 @@
+{
+  "name" : "Telco churn",
+  "theme" : "carbonGrey10",
+  "version" : 3700,
+  "eventGroups" : [ {
+    "id" : "model000001661634a02f_00000000:1",
+    "widgetIds" : [ "model000001661636069d_00000004", "model0000016616366ed5_00000004", "model00000166161bd11c_00000000" ]
+  }, {
+    "id" : "model0000016616774b43_00000000:1",
+    "widgetIds" : [ "model00000166167ce58d_00000002" ]
+  }, {
+    "id" : "model000001660c2fb1c6_00000000:1",
+    "widgetIds" : [ "model000001660c30c86c_00000000", "model000001660c36e3bf_00000002", "model000001660c3904b4_00000003", "model000001660c3c03f4_00000003", "model000001660c3e7a03_00000000", "model000001660c4159ba_00000000", "model000001661c37eece_00000002" ]
+  }, {
+    "id" : "model0000016616d7d647_00000000:1",
+    "widgetIds" : [ "model0000016616d7d643_00000004" ]
+  }, {
+    "id" : "model000001661761a1ff_00000000:1",
+    "widgetIds" : [ "model0000016a124e327d_00000000", "model0000016ac5cc4338_00000000" ]
+  }, {
+    "id" : "model0000016a121d385a_00000000:1",
+    "widgetIds" : [ "model0000016a121da74d_00000000", "model0000016a1240fb91_00000004", "model0000016a50698feb_00000008" ]
+  }, {
+    "id" : "model0000016a2763bb3c_00000000:1",
+    "widgetIds" : [ "model0000016a2767eae9_00000002", "model0000016a55486281_00000000", "model0000016a5551fcce_00000001", "model0000016a5553e16f_00000004", "model0000016a55555cd8_00000000" ]
+  }, {
+    "id" : "model00000176ac83f2de_00000000:1",
+    "widgetIds" : [ "model00000176ac843527_00000000" ]
+  } ],
+  "properties" : {
+    "dashboardColorSet" : "userPaletteColor",
+    "customColors" : {
+      "colors" : [ "#undefined", "#1192E8" ]
+    },
+    "defaultLocale" : "Default",
+    "fredIsRed" : false,
+    "responsiveLayoutPaddings" : {
+      "horizontal" : 0,
+      "vertical" : 0
+    },
+    "responsiveLayoutMargins" : {
+      "vertical" : 0,
+      "horizontal" : 0
+    },
+    "showFooter" : false
+  },
+  "drillThrough" : [ {
+    "id" : "model0000016a556cd263_00000000",
+    "name" : "Customer churn information by zip code",
+    "type" : "report",
+    "assetId" : "i5F044DBF6B4841258C3B4A722976D7B5",
+    "scope" : "visualization",
+    "modelRefs" : [ "model000001660c2fe7c9_00000001" ],
+    "mappings" : [ {
+      "name" : "para_zipcode",
+      "modelFilterItem" : "[C].[C_Telco_Customer_Churn].[Telco_Churn_1].[Zip_Code]",
+      "type" : "xsdLong",
+      "capabilities" : [ "discreteValue", "optional" ],
+      "mapTo" : "Telco_Churn_1.Zip_Code"
+    } ],
+    "ownerId" : "model000001660c4159ba_00000000",
+    "eventGroupId" : "model000001660c2fb1c6_00000000:1"
+  } ],
+  "fredIsRed" : {
+    "id" : "model000001660c2fb1c4_00000000",
+    "colorMap" : {
+      "Female" : {
+        "v" : 0,
+        "s" : 20
+      },
+      "Male" : {
+        "v" : 1,
+        "s" : 20
+      },
+      "Yes" : {
+        "v" : 2,
+        "s" : 20
+      },
+      "No" : {
+        "v" : 3,
+        "s" : 20
+      }
+    },
+    "saveId" : 84
+  },
+  "pageContext" : [ {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model000001661634a02f_00000000",
+    "hierarchyNames" : [ "Churn Label" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_3.Churn_Label" ],
+    "exclude" : false,
+    "isNamedSet" : false,
+    "tupleSet" : "{\"Telco_Churn_3.Churn_Label->[Yes]\":{\"u\":\"Telco_Churn_3.Churn_Label->[Yes]\",\"d\":\"Yes\"}}"
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model000001661634a02f_00000000",
+    "hierarchyNames" : [ "Phone Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Phone_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model000001661634a02f_00000000",
+    "hierarchyNames" : [ "Internet Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Internet_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model0000016616774b43_00000000",
+    "hierarchyNames" : [ "Phone Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Phone_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model0000016616774b43_00000000",
+    "hierarchyNames" : [ "Internet Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Internet_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model0000016616d7d647_00000000",
+    "hierarchyNames" : [ "Phone Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Phone_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model0000016616d7d647_00000000",
+    "hierarchyNames" : [ "Internet Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Internet_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model000001661761a1ff_00000000",
+    "hierarchyNames" : [ "Phone Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Phone_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model000001661761a1ff_00000000",
+    "hierarchyNames" : [ "Internet Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Internet_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model0000016a121d385a_00000000",
+    "hierarchyNames" : [ "Phone Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Phone_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model0000016a121d385a_00000000",
+    "hierarchyNames" : [ "Internet Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Internet_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model0000016a2763bb3c_00000000",
+    "hierarchyNames" : [ "Phone Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Phone_Service" ],
+    "isNamedSet" : false
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model000001660c2fe7c9_00000001",
+    "scope" : "model0000016a2763bb3c_00000000",
+    "hierarchyNames" : [ "Internet Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Internet_Service" ],
+    "isNamedSet" : false
+  } ],
+  "dataSources" : {
+    "version" : "1.0",
+    "sources" : [ {
+      "id" : "model000001660c2fe7c9_00000001",
+      "assetId" : "i3E6CA9D7C7ED4997A903A800C4FA1F14",
+      "type" : "module",
+      "name" : "Telco customer churn",
+      "shaping" : {
+        "references" : { },
+        "embeddedModuleUpToDate" : false
+      }
+    } ]
+  },
+  "layout" : {
+    "id" : "model000001660c2fb1c5_00000000",
+    "style" : {
+      "height" : "100%"
+    },
+    "type" : "tab",
+    "pageSize" : {
+      "width" : 1280,
+      "height" : 720
+    },
+    "layoutPositioning" : "relative",
+    "fitPage" : true,
+    "items" : [ {
+      "id" : "model000001660c2fb1c6_00000000",
+      "css" : " fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Overview"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model000001660c2fb1c6_00000001",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model000001660c2fb1c6_00000002",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model000001660c3904b4_00000003",
+          "from" : "model000001660c36e3bf_00000002",
+          "style" : {
+            "width" : "19.2%",
+            "height" : "22%",
+            "left" : "60.6%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model000001660c3904b4_00000003",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model000001660c30c86c_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model000001660c3904b4_00000003Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"text-align: center;\"><span style=\"font-size: 14px;\" class=\"color3\">AVG Churn Score</span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "AVG Churn Score"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id2056340281",
+                    "itemId" : "Telco_Churn_3.Churn_Score",
+                    "itemLabel" : "Churn Score",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "number",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "maximumFractionDigits" : 0,
+                        "minimumFractionDigits" : 0,
+                        "useGrouping" : false
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a5002c139_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id2056340281" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColor1192E8"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "colorPalette",
+                "value" : "colorPalette7"
+              }, {
+                "id" : "valueColor",
+                "value" : 2
+              }, {
+                "id" : "axisTitleFontColor",
+                "value" : {
+                  "a" : 0.6,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "legendTitleColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "legendBodyColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisLabelColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisLineColor",
+                "value" : {
+                  "a" : 0.25,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisGridLineColor",
+                "value" : {
+                  "a" : 0.05,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "elementsLabelColor",
+                "value" : {
+                  "a" : 0.6,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "repeatLabelColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "fillColor" : "color1",
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model000001660c30c86c_00000000",
+          "style" : {
+            "width" : "19.2%",
+            "height" : "22%",
+            "left" : "0%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 2,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model000001660c30c86c_00000000",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model000001660c30c86c_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"text-align: center;\"><span style=\"font-size: 14px;\">Customers</span></p></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model000001660c30c86c_00000000Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"text-align: center;\"><span class=\"color3\" style=\"font-size: 14px;\">Churned</span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Customers Churned"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_682374922",
+                    "itemId" : "Telco_Churn_3.Customer_ID",
+                    "itemLabel" : "Customer ID",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a4feca5ae_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id_682374922" ],
+                  "layerId" : "data"
+                } ],
+                "layers" : [ {
+                  "type" : "sparkline",
+                  "id" : "sparkline",
+                  "dataViewId" : "model0000016ea46a460b_00000000"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "color7"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "colorPalette",
+                "value" : "colorPalette5"
+              }, {
+                "id" : "valueColor",
+                "value" : 14
+              }, {
+                "id" : "axisTitleFontColor",
+                "value" : {
+                  "a" : 0.6,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "legendTitleColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "legendBodyColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisLabelColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisLineColor",
+                "value" : {
+                  "a" : 0.25,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisGridLineColor",
+                "value" : {
+                  "a" : 0.05,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "elementsLabelColor",
+                "value" : {
+                  "a" : 0.6,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "repeatLabelColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "fillColor" : "color1",
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model000001660c36e3bf_00000002",
+          "from" : "model000001660c30c86c_00000000",
+          "style" : {
+            "width" : "19.2%",
+            "height" : "22%",
+            "left" : "40.4%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model000001660c36e3bf_00000002",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model000001660c30c86c_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model000001660c36e3bf_00000002Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"text-align: center;\"><span style=\"font-size: 14px;\" class=\"color3\">AVG Charge/Month</span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "AVG Charge/Month"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_756330675",
+                    "itemId" : "Telco_Churn_2.Monthly_Charge",
+                    "itemLabel" : "Monthly Charge",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "maximumFractionDigits" : 2,
+                        "minimumFractionDigits" : 2,
+                        "currencyCode" : "CAD",
+                        "currencyDisplay" : "symbol",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a4ffd6f57_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id_756330675" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColor1192E8"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "colorPalette",
+                "value" : "colorPalette7"
+              }, {
+                "id" : "valueColor",
+                "value" : 2
+              }, {
+                "id" : "axisTitleFontColor",
+                "value" : {
+                  "a" : 0.6,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "legendTitleColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "legendBodyColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisLabelColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisLineColor",
+                "value" : {
+                  "a" : 0.25,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisGridLineColor",
+                "value" : {
+                  "a" : 0.05,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "elementsLabelColor",
+                "value" : {
+                  "a" : 0.6,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "repeatLabelColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "fillColor" : "color1",
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model000001660c3c03f4_00000003",
+          "from" : "model000001660c3904b4_00000003",
+          "style" : {
+            "width" : "19.2%",
+            "height" : "22%",
+            "left" : "80.8%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model000001660c3c03f4_00000003",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model000001660c30c86c_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model000001660c3c03f4_00000003Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"text-align: center;\"><span style=\"font-size: 14px;\" class=\"color3\">AVG CLTV&nbsp;</span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "AVG CLTV"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id2019662321",
+                    "itemId" : "Telco_Churn_3.CLTV",
+                    "itemLabel" : "CLTV",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "number",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "maximumFractionDigits" : 0,
+                        "minimumFractionDigits" : 0,
+                        "useGrouping" : false
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a50036b8e_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id2019662321" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColor1192E8"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "colorPalette",
+                "value" : "colorPalette7"
+              }, {
+                "id" : "valueColor",
+                "value" : 2
+              }, {
+                "id" : "axisTitleFontColor",
+                "value" : {
+                  "a" : 0.6,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "legendTitleColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "legendBodyColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisLabelColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisLineColor",
+                "value" : {
+                  "a" : 0.25,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisGridLineColor",
+                "value" : {
+                  "a" : 0.05,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "elementsLabelColor",
+                "value" : {
+                  "a" : 0.6,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "repeatLabelColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "fillColor" : "color1",
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model000001660c3e7a03_00000000",
+          "style" : {
+            "width" : "49.5%",
+            "height" : "65.99999999999999%",
+            "left" : "50.5%",
+            "top" : "34%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model000001660c3e7a03_00000000",
+              "visId" : "com.ibm.vis.rave2bundlecolumn",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model000001660c3e7a03_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model000001660c3e7a03_00000000Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><span style=\"font-size: 14px;\" class=\"color3\">Churn by Contract</span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Churn by Contract"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id1318841945",
+                    "itemId" : "Telco_Churn_2.Contract",
+                    "itemLabel" : "Contract",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_2139204553",
+                    "itemId" : "Telco_Churn_2.Count_",
+                    "itemLabel" : "Count",
+                    "aggregate" : "sum",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id2049803163",
+                    "itemId" : "Telco_Churn_3.Churn_Label",
+                    "itemLabel" : "Churn Label",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model000001660c3ea8bd_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id1318841945" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_2139204553" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "repeatHorizontal",
+                  "dataItems" : [ "id2049803163" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "itemAxis.title",
+                "value" : {
+                  "translationTable" : {
+                    "Default" : "Churn?"
+                  }
+                }
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "optimizeSize",
+                "value" : true
+              }, {
+                "id" : "defaultPaletteIndex",
+                "value" : 1
+              }, {
+                "id" : "contColorPalette",
+                "value" : "colorPalette5"
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model000001660c4159ba_00000000",
+          "style" : {
+            "width" : "49.5%",
+            "height" : "65.99999999999999%",
+            "left" : "0%",
+            "top" : "34%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES" ],
+              "toggleEnabled" : false
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model000001660c4159ba_00000000",
+              "visId" : "com.ibm.vis.rave2bundletiledmap",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model000001660c4159ba_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model000001660c4159ba_00000000Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><span style=\"font-size: 14px;\" class=\"color3\">Churn by Zip Code</span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Churn by Zip Code"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_83376530",
+                    "itemId" : "Telco_Churn_1.Country",
+                    "itemLabel" : "Country",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id875045910",
+                    "itemId" : "Telco_Churn_1.State_",
+                    "itemLabel" : "State",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id1951710355",
+                    "itemId" : "Telco_Churn_1.Zip_Code",
+                    "itemLabel" : "Zip Code",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id412952408",
+                    "itemId" : "Telco_Churn_1.Count_",
+                    "itemLabel" : "Count",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model000001660c416f13_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "locations",
+                  "dataItems" : [ "id_83376530", "id875045910", "id1951710355" ],
+                  "layerId" : "data.region"
+                }, {
+                  "name" : "locationColor",
+                  "dataItems" : [ "id412952408" ],
+                  "layerId" : "data.region"
+                } ],
+                "layers" : [ {
+                  "type" : "data.region",
+                  "id" : "data.region",
+                  "dataViewId" : "model000001660c416f13_00000001"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "customData" : {
+                "selected" : [ ]
+              },
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "map.style.2",
+                "value" : "custom"
+              }, {
+                "id" : "map.style.url",
+                "value" : "mapbox://styles/ibmrave/cke8fq5tw50eo19l44pdkgyoo"
+              }, {
+                "id" : "interactivityState",
+                "value" : {
+                  "svc" : 1,
+                  "sub" : [ {
+                    "i" : 0,
+                    "s" : {
+                      "version" : 1,
+                      "boundingBox" : [ [ -128.97871550005854, 30.87698647577595 ], [ -107.32571081780584, 42.995292598982616 ] ],
+                      "pitch" : 0,
+                      "bearing" : 0
+                    }
+                  } ],
+                  "ltc" : null,
+                  "lts" : null,
+                  "ltid" : "GridLayouter"
+                }
+              }, {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "contColorPalette_data.region",
+                "value" : "colorPalette6"
+              }, {
+                "id" : "region.transparency",
+                "value" : 0.08
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model000001661c37eece_00000002",
+          "from" : "model000001661c36b467_00000003",
+          "style" : {
+            "width" : "19.2%",
+            "height" : "22%",
+            "left" : "20.2%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model000001661c37eece_00000002",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model000001660c30c86c_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model000001661c37eece_00000002Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p style=\"text-align: center;\"><span style=\"font-size: 14px;\" class=\"color3\">Total Customers</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Total Customers"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id1483465590",
+                    "itemId" : "i_Churn",
+                    "itemLabel" : "% Churn",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "maximumFractionDigits" : 1,
+                        "minimumFractionDigits" : 1,
+                        "convertPercent" : false,
+                        "useGrouping" : false
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a4ffa05b9_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id1483465590" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "color7"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "colorPalette",
+                "value" : "colorPalette5"
+              }, {
+                "id" : "valueColor",
+                "value" : 14
+              }, {
+                "id" : "axisTitleFontColor",
+                "value" : {
+                  "a" : 0.6,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "legendTitleColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "legendBodyColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisLabelColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisLineColor",
+                "value" : {
+                  "a" : 0.25,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "axisGridLineColor",
+                "value" : {
+                  "a" : 0.05,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "elementsLabelColor",
+                "value" : {
+                  "a" : 0.6,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "repeatLabelColor",
+                "value" : {
+                  "a" : 0.5,
+                  "r" : 0,
+                  "g" : 0,
+                  "b" : 0
+                }
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "fillColor" : "color1",
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016f66dea38b_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "10%",
+            "width" : "100%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016f66dea38b_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Telco Churn Analysis"
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-color1\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016f66dea38b_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"font-size: 68px; overflow-wrap: normal;\"><p style=\"text-align: left;\">Telco Churn Analysis</p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "fillColor" : "color1",
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    }, {
+      "id" : "model000001661634a02f_00000000",
+      "css" : "fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Churn Reason"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model000001661634a030_00000000",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model000001661634a031_00000000",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model000001661636069d_00000004",
+          "from" : "model00000166161bd11c_00000000",
+          "style" : {
+            "width" : "53.99860523573048%",
+            "height" : "88.99863760217984%",
+            "left" : "46.05787505364478%",
+            "top" : "10.899182561307901%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model000001661636069d_00000004",
+              "visId" : "com.ibm.vis.rave2bundlebar",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model00000166161bd11c_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model000001661636069d_00000004Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><span style=\"font-size: 14px;\" class=\"color3\">Churn Reason</span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Churn Reason"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_705158531",
+                    "itemId" : "Telco_Churn_3.Churn_Reason",
+                    "itemLabel" : "Churn Reason",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_396394218",
+                    "itemId" : "Telco_Churn_3.Count_",
+                    "itemLabel" : "Count",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000166161bed46_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id_705158531" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_396394218" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES" ]
+              },
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "defaultPaletteIndex",
+                "value" : 1
+              }, {
+                "id" : "contColorPalette",
+                "value" : "carbonColorPalette0"
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016616366ed5_00000004",
+          "from" : "model000001661636069d_00000004",
+          "style" : {
+            "width" : "45%",
+            "height" : "55%",
+            "left" : "0%",
+            "top" : "45%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016616366ed5_00000004",
+              "visId" : "com.ibm.vis.rave2bundlebar",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div title=\"\" class=\"widgetTitle titleShown\" aria-labelledby=\"model00000166161bd11c_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model0000016616366ed5_00000004Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><span class=\"color3\" style=\"font-size: 14px;\">Churn Category</span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Churn Category"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id1850876663",
+                    "itemId" : "Telco_Churn_3.Churn_Category",
+                    "itemLabel" : "Churn Category",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_396394218",
+                    "itemId" : "Telco_Churn_3.Count_",
+                    "itemLabel" : "Count",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000166161bed46_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id1850876663" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_396394218" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES" ]
+              },
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : true
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "defaultPaletteIndex",
+                "value" : 1
+              }, {
+                "id" : "colorPalette",
+                "value" : "colorPalette0"
+              }, {
+                "id" : "contColorPalette",
+                "value" : "carbonColorPalette0"
+              }, {
+                "id" : "word.orientation",
+                "value" : "both"
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model00000166161bd11c_00000000",
+          "style" : {
+            "width" : "45%",
+            "height" : "32.99962574850299%",
+            "left" : "0%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000166161bd11c_00000000",
+              "visId" : "com.ibm.vis.rave2bundlewordcloud",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model00000166161bd11c_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model00000166161bd11c_00000000Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><span style=\"font-size: 14px;\" class=\"color3\">Top Churn Reasons</span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Top Churn Reasons"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_705158531",
+                    "itemId" : "Telco_Churn_3.Churn_Reason",
+                    "itemLabel" : "Churn Reason",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_396394218",
+                    "itemId" : "Telco_Churn_3.Count_",
+                    "itemLabel" : "Count",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_1686857191",
+                    "itemId" : "Telco_Churn_3.Count_",
+                    "itemLabel" : "Count",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000166161bed46_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id_705158531" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "size",
+                  "dataItems" : [ "id_396394218" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "color",
+                  "dataItems" : [ "id_1686857191" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ ]
+              },
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "word.orientation",
+                "value" : "horizontal"
+              }, {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "contColorPalette",
+                "value" : "carbonColorPalette2"
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016f66e3f017_00000000",
+          "from" : "model0000016f66dea38b_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "10%",
+            "width" : "100%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "id" : "model0000016f66e3f017_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Telco Churn Analysis"
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-color1\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016f66e3f017_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 42px;\"><p style=\"text-align: left;\">Telco Churn Analysis</p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "fillColor" : "color1",
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    }, {
+      "id" : "model0000016616774b43_00000000",
+      "css" : "fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Churn Score"
+        }
+      },
+      "templateName" : "Template1",
+      "clones" : 1,
+      "items" : [ {
+        "id" : "model0000016616774b43_00000001",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model0000016616774b44_00000000",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model00000166167ce58d_00000002",
+          "style" : {
+            "width" : "99.99873689130001%",
+            "height" : "89%",
+            "left" : "0%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000166167ce58d_00000002",
+              "visId" : "com.ibm.vis.rave2line",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model00000166167ce58d_00000002Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model00000166167ce58d_00000002Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><span style=\"font-size: 14px;\" class=\"color3\">Number of Customers by Churn Score Category</span><span class=\"color3\">﻿</span><br></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Number of Customers by Churn Score Category"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_2117689500",
+                    "itemId" : "Telco_Churn_3.Churn_Score_Category",
+                    "itemLabel" : "Churn Score Category",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id2049803163",
+                    "itemId" : "Telco_Churn_3.Churn_Label",
+                    "itemLabel" : "Churn Label",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_396394218",
+                    "itemId" : "Telco_Churn_3.Count_",
+                    "itemLabel" : "Count",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000166167ce58d_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id_2117689500" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "series",
+                  "dataItems" : [ "id2049803163" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_396394218" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ ]
+              },
+              "properties" : [ {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "valueAxis.title",
+                "value" : {
+                  "translationTable" : {
+                    "Default" : "Number of Customers"
+                  }
+                }
+              }, {
+                "id" : "valueAxis.title.visible",
+                "value" : true
+              }, {
+                "id" : "lineWithPoints.symbol",
+                "value" : "donut"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016f66e87aba_00000000",
+          "from" : "model0000016f66e3f017_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "10%",
+            "width" : "100%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "id" : "model0000016f66e87aba_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Telco Churn Analysis"
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-color1\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016f66e87aba_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 42px;\"><p style=\"text-align: left;\">Telco Churn Analysis</p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "fillColor" : "color1",
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    }, {
+      "id" : "model0000016616d7d647_00000000",
+      "from" : "model0000016616774b43_00000000",
+      "css" : "fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "CLTV"
+        }
+      },
+      "templateName" : "Template1",
+      "clones" : 0,
+      "items" : [ {
+        "id" : "model0000016616d7d647_00000001",
+        "from" : "model0000016616774b43_00000001",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model0000016616d7d647_00000002",
+          "from" : "model0000016616774b44_00000000",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model0000016616d7d643_00000004",
+          "from" : "model00000166167ce58d_00000002",
+          "style" : {
+            "width" : "100%",
+            "height" : "89%",
+            "left" : "0%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 2,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016616d7d643_00000004",
+              "visId" : "com.ibm.vis.rave2line",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model0000016616d7d643_00000004Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model0000016616d7d643_00000004Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><span class=\"color2\"><span style=\"font-size: 14px;\" class=\"color3\">Number of Customers by Category</span><br></span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Number of Customers by Category"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id1321228204",
+                    "itemId" : "Telco_Churn_3.CLTV_Category",
+                    "itemLabel" : "CLTV Category",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id2049803163",
+                    "itemId" : "Telco_Churn_3.Churn_Label",
+                    "itemLabel" : "Churn Label",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_396394218",
+                    "itemId" : "Telco_Churn_3.Count_",
+                    "itemLabel" : "Count",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000166167ce58d_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id1321228204" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "series",
+                  "dataItems" : [ "id2049803163" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_396394218" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ ]
+              },
+              "properties" : [ {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "valueAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "lineWithPoints.symbol",
+                "value" : "donutPlus"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016f66f609c6_00000000",
+          "from" : "model0000016f66e87aba_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "10%",
+            "width" : "100%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "id" : "model0000016f66f609c6_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Telco Churn Analysis"
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-color1\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016f66f609c6_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 42px;\"><p style=\"text-align: left;\">Telco Churn Analysis</p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "fillColor" : "color1",
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    }, {
+      "id" : "model000001661761a1ff_00000000",
+      "css" : "fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Tenure"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model000001661761a201_00000000",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model000001661761a201_00000001",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model0000016a124e327d_00000000",
+          "style" : {
+            "width" : "49.5%",
+            "height" : "89%",
+            "left" : "50.5%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a124e327d_00000000",
+              "visId" : "com.ibm.vis.rave2bundlebar",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model0000016a124e327d_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model0000016a124e327d_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span style=\"font-size: 14px;\" class=\"color3\">Average Tenure (Months) by Contract</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Average Tenure (Months) by Contract"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id110870944",
+                    "itemId" : "Telco_Churn_2.Tenure_in_Months",
+                    "itemLabel" : "Tenure in Months",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "number",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "maximumFractionDigits" : 1,
+                        "minimumFractionDigits" : 1,
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id1318841945",
+                    "itemId" : "Telco_Churn_2.Contract",
+                    "itemLabel" : "Contract",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id2049803163",
+                    "itemId" : "Telco_Churn_3.Churn_Label",
+                    "itemLabel" : "Churn Label",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a124e8dd6_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id1318841945" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id110870944" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "color",
+                  "dataItems" : [ "id2049803163" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ "AVERAGE" ],
+                "toggleEnabled" : true
+              },
+              "properties" : [ {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.labels.layoutMode",
+                "value" : "stagger"
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016ac5cc4338_00000000",
+          "style" : {
+            "height" : "89%",
+            "width" : "49.8152177230992%",
+            "top" : "11%",
+            "left" : "0%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "VisKeyDrivers" : {
+              "possibleKeyDrivers" : {
+                "Telco_Churn_2.Tenure_in_Months" : {
+                  "recommendedDrivers" : [ {
+                    "fieldIDForExpression" : "Telco_Churn_2.Total_Revenue",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Total_Revenue",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Number_of_Referrals",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Number_of_Referrals",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Multiple_Lines",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Multiple_Lines",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Total_Refunds",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Total_Refunds",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Total_Charges",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Total_Charges",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Total_Extra_Data_Charges",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Total_Extra_Data_Charges",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_1.City",
+                    "tableID" : "Telco_Churn_1",
+                    "fieldID" : "City",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_1.Lat_Long",
+                    "tableID" : "Telco_Churn_1",
+                    "fieldID" : "Lat_Long",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Avg_Monthly_GB_Download",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Avg_Monthly_GB_Download",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Total_Long_Distance_Charges",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Total_Long_Distance_Charges",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_1.Zip_Code",
+                    "tableID" : "Telco_Churn_1",
+                    "fieldID" : "Zip_Code",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_1.Latitude",
+                    "tableID" : "Telco_Churn_1",
+                    "fieldID" : "Latitude",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_1.Longitude",
+                    "tableID" : "Telco_Churn_1",
+                    "fieldID" : "Longitude",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_3.Customer_Status",
+                    "tableID" : "Telco_Churn_3",
+                    "fieldID" : "Customer_Status",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Phone_Service",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Phone_Service",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Device_Protection_Plan",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Device_Protection_Plan",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn.Number_of_Dependents",
+                    "tableID" : "Telco_Churn",
+                    "fieldID" : "Number_of_Dependents",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Contract",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Contract",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Monthly_Charge",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Monthly_Charge",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Offer",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Offer",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Online_Backup",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Online_Backup",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Online_Security",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Online_Security",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Payment_Method",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Payment_Method",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Premium_Tech_Support",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Premium_Tech_Support",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Referred_a_Friend",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Referred_a_Friend",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Streaming_Movies",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Streaming_Movies",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Streaming_Music",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Streaming_Music",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Streaming_TV",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Streaming_TV",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Avg_Monthly_Long_Distance_Charges",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Avg_Monthly_Long_Distance_Charges",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Internet_Service",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Internet_Service",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Internet_Type",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Internet_Type",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Paperless_Billing",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Paperless_Billing",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_2.Unlimited_Data",
+                    "tableID" : "Telco_Churn_2",
+                    "fieldID" : "Unlimited_Data",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn.Age",
+                    "tableID" : "Telco_Churn",
+                    "fieldID" : "Age",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn.Gender",
+                    "tableID" : "Telco_Churn",
+                    "fieldID" : "Gender",
+                    "selected" : true
+                  }, {
+                    "fieldIDForExpression" : "Telco_Churn_3.Churn_Value",
+                    "tableID" : "Telco_Churn_3",
+                    "fieldID" : "Churn_Value",
+                    "selected" : true
+                  } ],
+                  "nonRecommendedDrivers" : [ ],
+                  "messages" : {
+                    "fpdWarnings" : [ ],
+                    "fpdErrors" : [ ]
+                  }
+                }
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016ac5cc4338_00000000",
+              "visId" : "com.ibm.vis.decisiontree",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model0000016ac5cc4338_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model0000016ac5cc4338_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span style=\"font-size: 14px;\" class=\"color3\">Factors Associated to Tenure (Months)</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Factors Associated to Tenure (Months)"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id110870944",
+                    "itemId" : "Telco_Churn_2.Tenure_in_Months",
+                    "itemLabel" : "Tenure in Months",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016ac5cc651f_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "values",
+                  "dataItems" : [ "id110870944" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "customData" : {
+                "selected" : [ {
+                  "id" : "0",
+                  "value" : true
+                } ]
+              },
+              "properties" : [ {
+                "id" : "treeMode",
+                "value" : "full"
+              }, {
+                "id" : "widget.legend.size",
+                "value" : "13.9%"
+              }, {
+                "id" : "contColorPalette",
+                "value" : "carbonColorPalette2"
+              }, {
+                "id" : "interactivityState",
+                "value" : {
+                  "smc" : 1,
+                  "sub" : [ {
+                    "i" : 0,
+                    "s" : {
+                      "version" : 1,
+                      "rules" : null,
+                      "tree" : {
+                        "relativeCenter" : {
+                          "x" : 0.0012195121951219512,
+                          "y" : 0.0012406947890818859
+                        }
+                      },
+                      "table" : {
+                        "targetMember" : -1
+                      }
+                    }
+                  } ]
+                }
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ]
+            }
+          }
+        }, {
+          "id" : "model0000016f66f7906b_00000000",
+          "from" : "model0000016f66f609c6_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "10%",
+            "width" : "100%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "id" : "model0000016f66f7906b_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Telco Churn Analysis"
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-color1\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016f66f7906b_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 42px;\"><p style=\"text-align: left;\">Telco Churn Analysis</p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "fillColor" : "color1",
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    }, {
+      "id" : "model0000016a121d385a_00000000",
+      "css" : "fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Satisfaction"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model0000016a121d385b_00000000",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model0000016a121d385b_00000001",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model0000016a121da74d_00000000",
+          "style" : {
+            "width" : "57.00000000000001%",
+            "height" : "44%",
+            "left" : "0%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a121da74d_00000000",
+              "visId" : "com.ibm.vis.rave2bundlecolumn",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div title=\"\" class=\"widgetTitle titleShown\" aria-labelledby=\"model0000016a121da74d_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model0000016a121da74d_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"color3\" style=\"font-size: 14px;\">Churn by Contract and Average Satisfaction Score</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Churn by Contract and Average Satisfaction Score"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id1318841945",
+                    "itemId" : "Telco_Churn_2.Contract",
+                    "itemLabel" : "Contract",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id614412261",
+                    "itemId" : "Telco_Churn_3.Satisfaction_Score",
+                    "itemLabel" : "Satisfaction Score",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "number",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "maximumFractionDigits" : 1,
+                        "minimumFractionDigits" : 1,
+                        "useGrouping" : false
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id2049803163",
+                    "itemId" : "Telco_Churn_3.Churn_Label",
+                    "itemLabel" : "Churn Label",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a121dc8ed_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id1318841945" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id614412261" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "repeatHorizontal",
+                  "dataItems" : [ "id2049803163" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ ]
+              },
+              "properties" : [ {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "valueAxis.title.visible",
+                "value" : true
+              }, {
+                "id" : "valueAxis.gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.visible",
+                "value" : false
+              }, {
+                "id" : "maintainAxisScales",
+                "value" : false
+              }, {
+                "id" : "defaultPaletteIndex",
+                "value" : 1
+              }, {
+                "id" : "contColorPalette",
+                "value" : "carbonColorPalette2"
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016a1240fb91_00000004",
+          "from" : "model000001660c4159ba_00000000",
+          "style" : {
+            "width" : "42%",
+            "height" : "89%",
+            "left" : "57.99999999999999%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a1240fb91_00000004",
+              "visId" : "com.ibm.vis.rave2bundletiledmap",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model000001660c4159ba_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model0000016a1240fb91_00000004Title\"><p class=\"responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><span style=\"font-size: 14px;\" class=\"color3\">Average Satisfaction Score by Zip Code</span></p></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Average Satisfaction Score by Zip Code"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_83376530",
+                    "itemId" : "Telco_Churn_1.Country",
+                    "itemLabel" : "Country",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id875045910",
+                    "itemId" : "Telco_Churn_1.State_",
+                    "itemLabel" : "State",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id1951710355",
+                    "itemId" : "Telco_Churn_1.Zip_Code",
+                    "itemLabel" : "Zip Code",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id614412261",
+                    "itemId" : "Telco_Churn_3.Satisfaction_Score",
+                    "itemLabel" : "Satisfaction Score",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "number",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "maximumFractionDigits" : 1,
+                        "minimumFractionDigits" : 1,
+                        "useGrouping" : false
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model000001660c416f13_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "locations",
+                  "dataItems" : [ "id_83376530", "id875045910", "id1951710355" ],
+                  "layerId" : "data.region"
+                }, {
+                  "name" : "locationColor",
+                  "dataItems" : [ "id614412261" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data.region"
+                } ],
+                "layers" : [ {
+                  "type" : "data.region",
+                  "id" : "data.region",
+                  "dataViewId" : "model000001660c416f13_00000001"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ "AVERAGE" ],
+                "toggleEnabled" : false
+              },
+              "customData" : {
+                "selected" : [ ]
+              },
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "map.style.2",
+                "value" : "custom"
+              }, {
+                "id" : "map.style.url",
+                "value" : "mapbox://styles/ibmrave/cke8fq5tw50eo19l44pdkgyoo"
+              }, {
+                "id" : "interactivityState",
+                "value" : {
+                  "svc" : 1,
+                  "sub" : [ {
+                    "i" : 0,
+                    "s" : {
+                      "version" : 1,
+                      "boundingBox" : [ [ -127.90273795185075, 32.36065062484607 ], [ -111.43880804814964, 42.16223488313497 ] ],
+                      "pitch" : 0,
+                      "bearing" : 0
+                    }
+                  } ],
+                  "ltc" : null,
+                  "lts" : null,
+                  "ltid" : "GridLayouter"
+                }
+              }, {
+                "id" : "optimizeSize",
+                "value" : false
+              }, {
+                "id" : "contColorPalette_data.region",
+                "value" : "colorPalette6"
+              }, {
+                "id" : "region.transparency",
+                "value" : 0.08
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016a50698feb_00000008",
+          "from" : "model0000016a121da74d_00000000",
+          "style" : {
+            "width" : "57.00000000000001%",
+            "height" : "44%",
+            "left" : "0%",
+            "top" : "55.99999999999999%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a50698feb_00000008",
+              "visId" : "com.ibm.vis.rave2bundlestackedcolumn",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div title=\"\" class=\"widgetTitle titleShown\" aria-labelledby=\"model0000016a121da74d_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model0000016a50698feb_00000008Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"color3\" style=\"font-size: 14px;\">Churn by Contract and Satisfaction Score</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Churn by Contract and Satisfaction Score"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id1318841945",
+                    "itemId" : "Telco_Churn_2.Contract",
+                    "itemLabel" : "Contract",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id783016442",
+                    "itemId" : "Telco_Churn_3.Satisfaction_Score_Label",
+                    "itemLabel" : "Satisfaction Score Label",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_396394218",
+                    "itemId" : "Telco_Churn_3.Count_",
+                    "itemLabel" : "Count",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_574142625",
+                    "itemId" : "Telco_Churn_3.Churn_Label",
+                    "itemLabel" : "Churn Label",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a121dc8ed_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id1318841945" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "color",
+                  "dataItems" : [ "id783016442" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_396394218" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "repeatHorizontal",
+                  "dataItems" : [ "id_574142625" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ ]
+              },
+              "properties" : [ {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.title.visible",
+                "value" : true
+              }, {
+                "id" : "valueAxis.gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "contColorPalette",
+                "value" : "carbonColorPalette2"
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016f66fa6c10_00000000",
+          "from" : "model0000016f66f7906b_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "10%",
+            "width" : "100%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "id" : "model0000016f66fa6c10_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Telco Churn Analysis"
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-color1\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016f66fa6c10_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 42px;\"><p style=\"text-align: left;\">Telco Churn Analysis</p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "fillColor" : "color1",
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    }, {
+      "id" : "model0000016a2763bb3c_00000000",
+      "css" : "fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Revenue"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model0000016a2763bb3c_00000001",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model0000016a2763bb3c_00000002",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model0000016a2767eae9_00000002",
+          "from" : "model0000016a2764bcce_00000002",
+          "style" : {
+            "width" : "32.5%",
+            "height" : "22.414650589626554%",
+            "left" : "33.99999999999999%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a2767eae9_00000002",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div title=\"\" class=\"widgetTitle titleShown\" aria-labelledby=\"model0000016a2764bcce_00000002Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model0000016a2767eae9_00000002Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"color2\"><span style=\"font-size: 14px;\" class=\"color3\">Total Extra Data Charges Lost</span><br></span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Total Extra Data Charges Lost"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_1766259525",
+                    "itemId" : "Telco_Churn_2.Total_Extra_Data_Charges",
+                    "itemLabel" : "Total Extra Data Charges",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "decimalFormatLength" : "short",
+                        "currencyDisplay" : "symbol",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a55505d88_00000001"
+                } ]
+              },
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id_1766259525" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColor319BD4"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016a55486281_00000000",
+          "style" : {
+            "height" : "89%",
+            "width" : "33%",
+            "top" : "11%",
+            "left" : "0%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a55486281_00000000",
+              "visId" : "com.ibm.vis.rave2bundlecolumn",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model0000016a55486281_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model0000016a55486281_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"color3\" style=\"font-size: 14px;\">﻿Total Monthly Revenue</span><br></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Total Monthly Revenue"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_1500303078",
+                    "itemId" : "Telco_Churn_2.Total_Revenue",
+                    "itemLabel" : "Total Revenue",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "decimalFormatLength" : "short",
+                        "currencyDisplay" : "symbol",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id2049803163",
+                    "itemId" : "Telco_Churn_3.Churn_Label",
+                    "itemLabel" : "Churn Label",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_574142625",
+                    "itemId" : "Telco_Churn_3.Churn_Label",
+                    "itemLabel" : "Churn Label",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 1,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a5548c847_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id2049803163" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_1500303078" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "color",
+                  "dataItems" : [ "id_574142625" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES" ]
+              },
+              "properties" : [ {
+                "id" : "widget.legend.position",
+                "value" : "top"
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016a5551fcce_00000001",
+          "from" : "model0000016a2767eae9_00000002",
+          "style" : {
+            "width" : "32.5%",
+            "height" : "22.572536933563008%",
+            "left" : "67.5%",
+            "top" : "11%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a5551fcce_00000001",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div title=\"\" class=\"widgetTitle titleShown\" aria-labelledby=\"model0000016a2764bcce_00000002Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" id=\"model0000016a5551fcce_00000001Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"color3\" style=\"font-size: 14px;\">Total Long Distance Lost</span><br></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Total Long Distance Lost"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id668907990",
+                    "itemId" : "Telco_Churn_2.Total_Long_Distance_Charges",
+                    "itemLabel" : "Total Long Distance Charges",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "decimalFormatLength" : "short",
+                        "currencyDisplay" : "symbol",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a5552798d_00000000"
+                } ]
+              },
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id668907990" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColor319BD4"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016a55555cd8_00000000",
+          "from" : "model0000016a5553e16f_00000004",
+          "style" : {
+            "height" : "66.58%",
+            "width" : "32.5%",
+            "top" : "33.42%",
+            "left" : "67.5%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a55555cd8_00000000",
+              "visId" : "com.ibm.vis.rave2bundlepie",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model0000016a55486281_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"color2\">Total Long Distance Charges</span><br></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "noTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Total Long Distance Charges"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id2049803163",
+                    "itemId" : "Telco_Churn_3.Churn_Label",
+                    "itemLabel" : "Churn Label",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id668907990",
+                    "itemId" : "Telco_Churn_2.Total_Long_Distance_Charges",
+                    "itemLabel" : "Total Long Distance Charges",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "decimalFormatLength" : "short",
+                        "currencyDisplay" : "symbol",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a5548c847_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id2049803163" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id668907990" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES" ]
+              },
+              "properties" : [ {
+                "id" : "widget.legend.position",
+                "value" : "top"
+              }, {
+                "id" : "contrast.label.color",
+                "value" : true
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016a5553e16f_00000004",
+          "from" : "model0000016a55486281_00000000",
+          "style" : {
+            "height" : "66.74%",
+            "width" : "32.5%",
+            "top" : "33.26%",
+            "left" : "33.99999999999999%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a5553e16f_00000004",
+              "visId" : "com.ibm.vis.rave2bundlepie",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"\" aria-labelledby=\"model0000016a55486281_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"color2\">Total Extra Data Charges</span><br></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "noTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Total Extra Data Charges"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model000001660c2fe7c9_00000001",
+                  "dataItems" : [ {
+                    "id" : "id2049803163",
+                    "itemId" : "Telco_Churn_3.Churn_Label",
+                    "itemLabel" : "Churn Label",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_1766259525",
+                    "itemId" : "Telco_Churn_2.Total_Extra_Data_Charges",
+                    "itemLabel" : "Total Extra Data Charges",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en-us",
+                        "decimalFormatLength" : "short",
+                        "currencyDisplay" : "symbol",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a5548c847_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id2049803163" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_1766259525" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "annotations" : {
+                "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES" ]
+              },
+              "properties" : [ {
+                "id" : "widget.legend.position",
+                "value" : "top"
+              }, {
+                "id" : "contrast.label.color",
+                "value" : true
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016f6729d494_00000000",
+          "from" : "model0000016f66fa6c10_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "10%",
+            "width" : "100%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "Models_internal" : {
+              "id" : "model0000016f6729d494_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Telco Churn Analysis"
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-color1\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016f6729d494_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 42px;\"><p style=\"text-align: left;\">Telco Churn Analysis</p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "fillColor" : "color1",
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    }, {
+      "id" : "model00000176ac83f2de_00000000",
+      "css" : "fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "About"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model00000176ac83f2de_00000002",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model00000176ac83f2de_00000004",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model00000176ac843527_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "100%",
+            "width" : "67.4259267761068%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "Models_internal" : {
+              "id" : "model00000176ac843527_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Summary\n \n This sample dashboard tracks a fictional Telco company's customer churn based on a variety of factors. The Churn label column highlights whether the customer left within the last month. Other columns include location, monthly charges, services, and customer lifetime value.  \n \n \n Features\n \n This sample dashboard provides a comprehensive overview of customer churn across multiple tabs of related information - which customers have left, stayed, or signed up. A wide variety of data visualizations (e.g. Summary, Map, Column, Stacked Column, Bar, Pie, Line, Word Cloud, and Decision Tree) are demonstrated. On the first tab, five Summary widgets provide an effective overview of the current state of customer churn \n \n  Interacting with the Data \n The data visualizations on the dashboard provide an excellent launching point for creating an Exploration. For example, on the Overview tab, the Map visualization shows that ten Zip Codes in the San Diego area have higher churn values than the others (they are the darkest purple). An Exploration can be launched directly from the Map visualization to gain further insight. To launch an Exploration, click the map, select Explore in the context toolbar, and select New exploration.\n Hovering over data on a visualization will display a tooltip.\n Zoom in on the map. Click and drag the map to move across the state of California. Click on one of the Zip Code data points (regions). All of the visualizations on the tab will be filtered by the selected Zip Code. Click on the data point again to remove the filter.\n Similarly, click on any data point on any visualization and all of the visualizations on the tab will be filtered by the selected value. Click on the data point again to remove the filter."
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"true\" id=\"model00000176ac843527_00000000Editable\" style=\"padding: 10px;\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamily\" style=\"\" data-inner-margins=\"10px 10px 10px 10px\"><p><b><span style=\"font-size: 14px;\"><span class=\"customColor1192E8\" style=\"font-size: 18px;\">Summary</span><span style=\"font-size: 18px;\">\n</span></span></b></p><p><span style=\"font-size: 18px;\">\n</span></p><p><span style=\"font-size: 18px;\">This sample dashboard tracks a fictional Telco company's customer churn based on a variety of factors. The Churn label column highlights whether the customer left within the last month. Other columns include location, monthly charges, services, and customer lifetime value.</span></p><p><br></p><p><span style=\"font-size: 18px;\">\n</span></p><p><span style=\"font-size: 18px;\">\n</span></p><p><span style=\"font-size: 18px;\">\n</span></p><p><b><span style=\"font-size: 14px;\"><span class=\"customColor1192E8\" style=\"font-size: 18px;\">Features</span><span style=\"font-size: 18px;\">\n</span></span></b></p><p><span style=\"font-size: 18px;\">\n</span></p><ul><li class=\"color14 rt_fontFamilyPlex-Regular\" style=\"font-size: 18px;\"><span style=\"font-size: 18px;\" class=\"color14 rt_fontFamilyPlex-Regular\">This sample dashboard provides a comprehensive overview of customer churn across multiple tabs of related information - which customers have left, stayed, or signed up.</span></li><li class=\"color14 rt_fontFamilyPlex-Regular\" style=\"font-size: 18px;\"><span style=\"caret-color: hsla(var(--text-02-h, 0), var(--text-02-s, 0%), var(--text-02-l, 32.1569%), 1); background-color: transparent; font-size: 18px;\" class=\"color14 rt_fontFamilyPlex-Regular\">A wide variety of data visualizations (e.g. Summary, Map, Column, Stacked Column, Bar, Pie, Line, Word Cloud, and Decision Tree) are demonstrated.</span><br class=\"color14 rt_fontFamilyPlex-Regular\" style=\"font-size: 14px;\"></li><li class=\"color14 rt_fontFamilyPlex-Regular\" style=\"font-size: 18px;\"><span style=\"font-size: 18px;\" class=\"color14 rt_fontFamilyPlex-Regular\">On the first tab, five Summary widgets provide an effective overview of the current state of customer churn</span></li></ul><p><span style=\"font-size: 18px;\">\n</span></p><p><span style=\"font-size: 18px;\">\n</span></p><p><br></p><p><b style=\"font-size: 14px; text-decoration-line: inherit; letter-spacing: 0px; caret-color: hsla(var(--text-02-h, 0), var(--text-02-s, 0%), var(--text-02-l, 32.1569%), 1); background-color: transparent;\"><span class=\"customColor1192E8\" style=\"font-size: 18px;\">Interacting with the Data</span></b><br></p><p><span style=\"font-size: 18px;\">\n</span></p><ul><li class=\"color14 rt_fontFamilyPlex-Regular\" style=\"font-size: 18px;\"><span style=\"font-size: 18px;\" class=\"color14 rt_fontFamilyPlex-Regular\">The data visualizations on the dashboard provide an excellent launching point for creating an Exploration. For example, on the Overview tab, the Map visualization shows that ten Zip Codes in the San Diego area have higher churn values than the others (they are the darkest purple). An Exploration can be launched directly from the Map visualization to gain further insight. To launch an Exploration, click the map, select Explore in the context toolbar, and select New exploration.\n</span></li><li class=\"color14 rt_fontFamilyPlex-Regular\" style=\"font-size: 18px;\"><span style=\"font-size: 18px;\" class=\"color14 rt_fontFamilyPlex-Regular\">Hovering over data on a visualization will display a tooltip.\n</span></li><li class=\"color14 rt_fontFamilyPlex-Regular\" style=\"font-size: 18px;\"><span style=\"font-size: 18px;\" class=\"color14 rt_fontFamilyPlex-Regular\">Zoom in on the map. Click and drag the map to move across the state of California. Click on one of the Zip Code data points (regions). All of the visualizations on the tab will be filtered by the selected Zip Code. Click on the data point again to remove the filter.\n</span></li><li class=\"color14 rt_fontFamilyPlex-Regular\" style=\"font-size: 18px;\"><span style=\"font-size: 18px;\" class=\"color14 rt_fontFamilyPlex-Regular\">Similarly, click on any data point on any visualization and all of the visualizations on the tab will be filtered by the selected value. Click on the data point again to remove the filter.</span></li></ul></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : false,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Click to edit text"
+              },
+              "visTypeLocked" : true,
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "content67f12fc7-c6f6-4ab9-b795-b7ad35cc5f14",
+          "style" : {
+            "top" : "23.319082782743877%",
+            "left" : "69.4111962992355%",
+            "width" : "28.209912574685355%",
+            "height" : "6.879129420909444%"
+          },
+          "type" : "linkWidget",
+          "relatedLayouts" : "",
+          "properties" : {
+            "label" : "Blog: Interesting Scenarios",
+            "style" : "coachmark2",
+            "target" : "https://community.ibm.com/community/user/businessanalytics/blogs/steven-macko/2019/07/11/telco-customer-churn-1113",
+            "url" : "https://community.ibm.com/community/user/businessanalytics/blogs/steven-macko/2019/07/11/telco-customer-churn-1113"
+          }
+        }, {
+          "id" : "model00000180dc8ff16c_00000000",
+          "style" : {
+            "height" : "18.460940536338903%",
+            "width" : "32.11497554758329%",
+            "top" : "0%",
+            "left" : "67.88087071153582%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "Models_internal" : {
+              "id" : "model00000180dc8ff16c_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "For more information about the data and usage scenarios, please visit this Blog post:"
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" dir=\"auto\" style=\"border-radius: 0px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model00000180dc8ff16c_00000000Editable\" style=\"padding: 10px;\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamily\" style=\"overflow-wrap: normal; font-size: 18px;\" data-inner-margins=\"10px 10px 10px 10px\"><p>For more information about the data and usage scenarios, please visit this Blog post:</p></span></div></div></div></div>"
+                }
+              },
+              "borderRadius" : 0,
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Click to edit text"
+              },
+              "visTypeLocked" : true
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    } ]
+  },
+  "features" : {
+    "DataSources" : [ {
+      "id" : "model000001660c2fe7c9_00000001",
+      "assetId" : "i3E6CA9D7C7ED4997A903A800C4FA1F14",
+      "type" : "module",
+      "name" : "Telco customer churn",
+      "shaping" : {
+        "references" : { },
+        "embeddedModuleUpToDate" : false
+      }
+    } ],
+    "MetadataLoader" : {
+      "metadataSubsetIds" : {
+        "model000001660c2fe7c9_00000001" : [ "Telco_Churn_3.Churn_Label", "Telco_Churn_2.Phone_Service", "Telco_Churn_2.Internet_Service", "Telco_Churn_3.Churn_Score", "Telco_Churn_3.Customer_ID", "Telco_Churn_2.Monthly_Charge", "Telco_Churn_3.CLTV", "Telco_Churn_2.Contract", "Telco_Churn_2.Count_", "Telco_Churn_1.Country", "Telco_Churn_1.State_", "Telco_Churn_1.Zip_Code", "Telco_Churn_1.Count_", "i_Churn", "Telco_Churn_3.Churn_Reason", "Telco_Churn_3.Count_", "Telco_Churn_3.Churn_Category", "Telco_Churn_3.Churn_Score_Category", "Telco_Churn_3.CLTV_Category", "Telco_Churn_2.Tenure_in_Months", "Telco_Churn_3.Satisfaction_Score", "Telco_Churn_3.Satisfaction_Score_Label", "Telco_Churn_2.Total_Extra_Data_Charges", "Telco_Churn_2.Total_Revenue", "Telco_Churn_2.Total_Long_Distance_Charges" ]
+      }
+    },
+    "LocalDataStore" : {
+      "cacheTableRowLimit" : 300000,
+      "cacheTableOverallSizeLimit" : 100000000,
+      "dataStoreDefinitions" : [ {
+        "isEnabled" : true,
+        "instanceNumber" : 1,
+        "id" : "id_1265663664",
+        "dataSourceId" : "model000001660c2fe7c9_00000001",
+        "columns" : [ {
+          "columnId" : "Telco_Churn_1.Count_",
+          "aggregation" : "count",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_1.Country",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_1.State_",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_1.Zip_Code",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_2.Contract",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_2.Count_",
+          "aggregation" : "sum",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_2.Monthly_Charge",
+          "aggregation" : "avg",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_2.Tenure_in_Months",
+          "aggregation" : "avg",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_2.Total_Extra_Data_Charges",
+          "aggregation" : "sum",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_2.Total_Long_Distance_Charges",
+          "aggregation" : "sum",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_2.Total_Revenue",
+          "aggregation" : "sum",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_3.CLTV",
+          "aggregation" : "avg",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_3.Churn_Label",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Churn_Score",
+          "aggregation" : "avg",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_3.Count_",
+          "aggregation" : "count",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_3.Satisfaction_Score",
+          "aggregation" : "avg",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_3.Satisfaction_Score_Label",
+          "type" : "attribute"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ ],
+          "localFilterSpecList" : [ ]
+        },
+        "calculations" : [ ]
+      }, {
+        "isEnabled" : true,
+        "instanceNumber" : 2,
+        "id" : "id_1265663663",
+        "dataSourceId" : "model000001660c2fe7c9_00000001",
+        "columns" : [ {
+          "columnId" : "Telco_Churn_3.Churn_Category",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Churn_Reason",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Count_",
+          "aggregation" : "count",
+          "type" : "fact"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ ],
+          "localFilterSpecList" : [ ]
+        },
+        "calculations" : [ ]
+      }, {
+        "isEnabled" : true,
+        "instanceNumber" : 3,
+        "id" : "id803003212",
+        "dataSourceId" : "model000001660c2fe7c9_00000001",
+        "columns" : [ {
+          "columnId" : "Telco_Churn_3.Churn_Label",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Churn_Score_Category",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Count_",
+          "aggregation" : "count",
+          "type" : "fact"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ ],
+          "localFilterSpecList" : [ ]
+        },
+        "calculations" : [ ]
+      }, {
+        "isEnabled" : true,
+        "instanceNumber" : 4,
+        "id" : "id2146306097",
+        "dataSourceId" : "model000001660c2fe7c9_00000001",
+        "columns" : [ {
+          "columnId" : "Telco_Churn_3.CLTV_Category",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Churn_Label",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Count_",
+          "aggregation" : "count",
+          "type" : "fact"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ ],
+          "localFilterSpecList" : [ ]
+        },
+        "calculations" : [ ]
+      }, {
+        "isEnabled" : true,
+        "instanceNumber" : 5,
+        "id" : "id_1843927167",
+        "dataSourceId" : "model000001660c2fe7c9_00000001",
+        "columns" : [ {
+          "columnId" : "Telco_Churn_3.Churn_Category",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Churn_Reason",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Count_",
+          "aggregation" : "count",
+          "type" : "fact"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ {
+            "id" : "[\"Telco_Churn_3.Churn_Label\"]",
+            "contentType" : "widget.live",
+            "dataSourceId" : "model000001660c2fe7c9_00000001",
+            "valueList" : [ {
+              "label" : "Yes",
+              "value" : "Telco_Churn_3.Churn_Label->[Yes]"
+            } ],
+            "columnId" : "Telco_Churn_3.Churn_Label"
+          } ],
+          "localFilterSpecList" : [ {
+            "id" : "Telco_Churn_3.Churn_Label",
+            "columnId" : "Telco_Churn_3.Churn_Label",
+            "values" : [ {
+              "d" : "Yes",
+              "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+            } ],
+            "excludedValues" : [ ],
+            "operator" : "in",
+            "type" : null,
+            "readOnly" : false
+          } ]
+        },
+        "calculations" : [ ]
+      } ],
+      "tableInstanceCounter" : 6,
+      "autogenerateOnSave" : true
+    },
+    "Parameters" : {
+      "params" : { }
+    },
+    "LayoutSets" : {
+      "layoutSetList" : [ ],
+      "activeLayoutSets" : { }
+    },
+    "Bookmarks" : {
+      "bookmarkList" : [ ],
+      "activeBookmarks" : { }
+    },
+    "ContentStoreReferences" : [ {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Telecommunications']/folder[@name='Data']/module[@name='Telco customer churn']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FTelecommunications%2FData%2FTelco%2Bcustomer%2Bchurn"
+            },
+            "smarts_modules" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/i3E6CA9D7C7ED4997A903A800C4FA1F14/smarts_modules"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/objects/i3E6CA9D7C7ED4997A903A800C4FA1F14"
+            }
+          }
+        },
+        "id" : "i3E6CA9D7C7ED4997A903A800C4FA1F14",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E/items"
+              }
+            }
+          },
+          "id" : "i17701C0C8B5C4A64ABE884168FF9973E",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD/items"
+              }
+            }
+          },
+          "id" : "iC06CB3E847294181AA38AFB29437FCDD",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F/items"
+              }
+            }
+          },
+          "id" : "i724413B30E824B5E8CE060957233674F",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iB04228A5F7064F2782321A695D72B669"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iB04228A5F7064F2782321A695D72B669/items"
+              }
+            }
+          },
+          "id" : "iB04228A5F7064F2782321A695D72B669",
+          "type" : "folder",
+          "defaultName" : "Telecommunications"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i155C8E5B819348F4BCF23A17856637D9"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i155C8E5B819348F4BCF23A17856637D9/items"
+              }
+            }
+          },
+          "id" : "i155C8E5B819348F4BCF23A17856637D9",
+          "type" : "folder",
+          "defaultName" : "Data"
+        } ],
+        "type" : "module",
+        "defaultName" : "Telco customer churn"
+      } ],
+      "name" : {
+        "en-us" : "i76CD5F49CBA44B0E8403A39DB4BD835D"
+      }
+    }, {
+      "objects" : null,
+      "name" : {
+        "en-us" : "i5F044DBF6B4841258C3B4A722976D7B5"
+      }
+    } ]
+  }
+}

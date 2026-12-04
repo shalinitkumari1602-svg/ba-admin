@@ -1,0 +1,1020 @@
+<report xmlns="http://developer.cognos.com/schemas/report/16.1/" expressionLocale="en-us" useStyleVersion="latest">
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/15.6/" to "http://developer.cognos.com/schemas/report/16.0/" at 2021-7-5. 10:13:19-->
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/14.0/" to "http://developer.cognos.com/schemas/report/15.0/" at 2018-9-28. 8:49:37-->
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/13.3/" to "http://developer.cognos.com/schemas/report/14.0/" at 2017-1-26. 15:28:50-->
+  				
+				
+  <drillBehavior/>
+  				
+				
+  <layouts>
+    					
+    <layout>
+      						
+      <reportPages>
+        							
+        <page name="Page1">
+          <style>
+            <defaultStyles>
+              <defaultStyle refStyle="pg"/>
+            </defaultStyles>
+          </style>
+          								
+          <pageBody>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="pb"/>
+              </defaultStyles>
+            </style>
+            									
+            <contents>
+              										
+									
+              <table>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="width:100%;border-spacing:0;height:100%"/>
+                </style>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <table>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tb"/>
+                              </defaultStyles>
+                              <CSS value="border-collapse:collapse"/>
+                            </style>
+                            <tableRows>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <table>
+                                        <style>
+                                          <defaultStyles>
+                                            <defaultStyle refStyle="tb"/>
+                                          </defaultStyles>
+                                          <CSS value="border-collapse:collapse;width:100%"/>
+                                        </style>
+                                        <tableRows>
+                                          <tableRow>
+                                            <tableCells>
+                                              <tableCell>
+                                                <contents>
+                                                  <vizControl name="Pie" type="com.ibm.vis.pie">
+                                                    <vcDataSets>
+                                                      <vcDataSet idDataSet="data" refDataStore="dataStore">
+                                                        <vcSlots>
+                                                          <vcSlotData idSlot="categories">
+                                                            <vcSlotDsColumns>
+                                                              <vcSlotDsColumn dsSort="ascending" refDsColumn="Contract"/>
+                                                            </vcSlotDsColumns>
+                                                          </vcSlotData>
+                                                          <vcSlotData idSlot="values">
+                                                            <vcSlotDsColumns>
+                                                              <vcSlotDsColumn refDsColumn="Count" rollupMethod="total"/>
+                                                            </vcSlotDsColumns>
+                                                          </vcSlotData>
+                                                        </vcSlots>
+                                                      </vcDataSet>
+                                                    </vcDataSets>
+                                                    <vizPropertyValues>
+                                                      <vizPropertyLengthValue name="vcWidth">330px</vizPropertyLengthValue>
+                                                      <vizPropertyLengthValue name="vcHeight">200px</vizPropertyLengthValue>
+                                                      <vizPropertyEnumValue name="widget.legend.position">left</vizPropertyEnumValue>
+                                                      <vizPropertyCSSFontValue name="widget.legend.font">font-family:Arial;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                                      <vizPropertyCSSFontValue name="widget.legend.titleFont">font-family:Arial;font-size:8pt;font-weight:bold;font-style:normal</vizPropertyCSSFontValue>
+                                                    </vizPropertyValues>
+                                                  </vizControl>
+                                                </contents>
+                                                <style>
+                                                  <CSS value="text-align:left;vertical-align:top"/>
+                                                </style>
+                                              </tableCell>
+                                              <tableCell>
+                                                <contents>
+                                                  <vizControl name="Pie1" type="com.ibm.vis.pie">
+                                                    <vcDataSets>
+                                                      <vcDataSet idDataSet="data" refDataStore="dataStore1">
+                                                        <vcSlots>
+                                                          <vcSlotData idSlot="categories">
+                                                            <vcSlotDsColumns>
+                                                              <vcSlotDsColumn dsSort="ascending" refDsColumn="Internet Service"/>
+                                                            </vcSlotDsColumns>
+                                                          </vcSlotData>
+                                                          <vcSlotData idSlot="values">
+                                                            <vcSlotDsColumns>
+                                                              <vcSlotDsColumn refDsColumn="Count" rollupMethod="total"/>
+                                                            </vcSlotDsColumns>
+                                                          </vcSlotData>
+                                                        </vcSlots>
+                                                      </vcDataSet>
+                                                    </vcDataSets>
+                                                    <vizPropertyValues>
+                                                      <vizPropertyLengthValue name="vcWidth">350px</vizPropertyLengthValue>
+                                                      <vizPropertyLengthValue name="vcHeight">200px</vizPropertyLengthValue>
+                                                      <vizPropertyEnumValue name="widget.legend.position">left</vizPropertyEnumValue>
+                                                      <vizPropertyCSSFontValue name="widget.legend.font">font-family:Arial;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                                      <vizPropertyCSSFontValue name="widget.legend.titleFont">font-family:Arial;font-size:8pt;font-weight:bold;font-style:normal</vizPropertyCSSFontValue>
+                                                    </vizPropertyValues>
+                                                  </vizControl>
+                                                </contents>
+                                                <style>
+                                                  <CSS value="text-align:center;vertical-align:top;padding-left:20px;border-left:3pt solid #CECECE;border-right:3pt solid #CECECE"/>
+                                                </style>
+                                              </tableCell>
+                                              <tableCell>
+                                                <contents>
+                                                  <viz name="Clustered column" outputType="static" type="rave-library-column,clusteredcolumn">
+                                                    <XMLAttributes>
+                                                      <XMLAttribute name="supportsDefaultDataFormatting" output="no" value="true"/>
+                                                    </XMLAttributes>
+                                                    <vizPropertyValues>
+                                                      <vizPropertyIntegerValue name="width">300</vizPropertyIntegerValue>
+                                                      <vizPropertyIntegerValue name="height">200</vizPropertyIntegerValue>
+                                                      <vizPropertyBooleanValue name="legend.display">false</vizPropertyBooleanValue>
+                                                      <vizPropertyBooleanValue name="axis.x.labels.display">false</vizPropertyBooleanValue>
+                                                      <vizPropertyBooleanValue name="axis.x.title.display">false</vizPropertyBooleanValue>
+                                                      <vizPropertyCSSFontValue name="axis.y.title.style.font">font-family:Arial;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                                      <vizPropertyCSSFontValue name="axis.y.labels.style.font">font-family:Arial;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                                      <vizPropertyStringValue name="axis.y.title.text">Tenure (Months)</vizPropertyStringValue>
+                                                    </vizPropertyValues>
+                                                    <vizDataSets>
+                                                      <vizDataSet idDataSet="data" name="Clustered column: Tabular data set" refQuery="List_query">
+                                                        <vizCategories>
+                                                          <vizCategoryEdge refEdge="xEdge">
+                                                            <vizCategoryLevels>
+                                                              <vizCategoryLevel>
+                                                                <vizCategoryField idField="x" valueRange="all">
+                                                                  <vizCategoryDataItems>
+                                                                    <vizCategoryDataItem refDataItem="Customer Id">
+                                                                      <sortList>
+                                                                        <sortItem refDataItem="Tenure" sortOrder="descending"/>
+                                                                      </sortList>
+                                                                    </vizCategoryDataItem>
+                                                                  </vizCategoryDataItems>
+                                                                </vizCategoryField>
+                                                              </vizCategoryLevel>
+                                                            </vizCategoryLevels>
+                                                          </vizCategoryEdge>
+                                                          <vizCategoryEdge refEdge="colorEdge">
+                                                            <vizCategoryLevels>
+                                                              <vizCategoryLevel>
+                                                                <vizCategoryField idField="color" valueRange="all"/>
+                                                              </vizCategoryLevel>
+                                                            </vizCategoryLevels>
+                                                          </vizCategoryEdge>
+                                                        </vizCategories>
+                                                        <vizValues>
+                                                          <vizValue idField="y" refDataItem="Tenure" rollupMethod="average">
+                                                            <vizValueRange>
+                                                              <vizValueRangeComputed rangeData="all"/>
+                                                            </vizValueRange>
+                                                          </vizValue>
+                                                        </vizValues>
+                                                      </vizDataSet>
+                                                    </vizDataSets>
+                                                  </viz>
+                                                </contents>
+                                                <style>
+                                                  <CSS value="text-align:right;vertical-align:top"/>
+                                                </style>
+                                              </tableCell>
+                                            </tableCells>
+                                          </tableRow>
+                                        </tableRows>
+                                      </table>
+                                    </contents>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <list horizontalPagination="true" name="List1" refQuery="List_query" rowsPerPage="9000">
+                                        			
+			
+			
+			
+                                        <noDataHandler>
+                                          				
+                                          <contents>
+                                            					
+                                            <block>
+                                              						
+                                              <contents>
+                                                							
+                                                <textItem>
+                                                  								
+                                                  <dataSource>
+                                                    									
+                                                    <staticValue>No Data Available</staticValue>
+                                                    								
+                                                  </dataSource>
+                                                  								
+                                                  <style>
+                                                    									
+                                                    <CSS value="padding:10px 18px;"/>
+                                                    								
+                                                  </style>
+                                                  							
+                                                </textItem>
+                                                						
+                                              </contents>
+                                              					
+                                            </block>
+                                            				
+                                          </contents>
+                                          			
+                                        </noDataHandler>
+                                        			
+                                        <style>
+                                          				
+                                          <CSS value="border-collapse:collapse;width:100%;height:300px"/>
+                                          				
+                                          <defaultStyles>
+                                            					
+                                            <defaultStyle refStyle="ls"/>
+                                            				
+                                          </defaultStyles>
+                                          			
+                                        </style>
+                                        		
+                                        <listColumns>
+                                          <listColumn>
+                                            <listColumnTitle>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lt"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:left;color:black"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <staticValue>Customer ID</staticValue>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnTitle>
+                                            <listColumnBody>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lc"/>
+                                                </defaultStyles>
+                                                <CSS value="width:120px;text-align:left"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemValue refDataItem="Customer Id"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnBody>
+                                          </listColumn>
+                                          <listColumn>
+                                            <listColumnTitle>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lt"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:left;color:black"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemLabel refDataItem="Contract"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnTitle>
+                                            <listColumnBody>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lc"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:left"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemValue refDataItem="Contract"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnBody>
+                                          </listColumn>
+                                          <listColumn>
+                                            <listColumnTitle>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lt"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:left;color:black"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemLabel refDataItem="Phone Service"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnTitle>
+                                            <listColumnBody>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lc"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:left"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemValue refDataItem="Phone Service"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnBody>
+                                          </listColumn>
+                                          <listColumn>
+                                            <listColumnTitle>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lt"/>
+                                                </defaultStyles>
+                                                <CSS value="color:black;text-align:left"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemLabel refDataItem="Internet Service"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnTitle>
+                                            <listColumnBody>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lc"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:left"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemValue refDataItem="Internet Service"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnBody>
+                                          </listColumn>
+                                          <listColumn>
+                                            <listColumnTitle>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lt"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:right;color:black"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <staticValue>Tenure (Months)</staticValue>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnTitle>
+                                            <listColumnBody>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lm"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:right"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemValue refDataItem="Tenure"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnBody>
+                                          </listColumn>
+                                          <listColumn>
+                                            <listColumnTitle>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lt"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:center;color:black"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemLabel refDataItem="Satisfaction Score"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnTitle>
+                                            <listColumnBody>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lm"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:center"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemValue refDataItem="Satisfaction Score"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnBody>
+                                          </listColumn>
+                                          <listColumn>
+                                            <listColumnTitle>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lt"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:right;color:black"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemLabel refDataItem="CLTV"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnTitle>
+                                            <listColumnBody>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lm"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:right"/>
+                                                <dataFormat>
+                                                  <numberFormat decimalSize="0" useGrouping="false"/>
+                                                </dataFormat>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemValue refDataItem="CLTV"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnBody>
+                                          </listColumn>
+                                          <listColumn>
+                                            <listColumnTitle>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lt"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:center;color:black"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemLabel refDataItem="Churn Score"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnTitle>
+                                            <listColumnBody>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lm"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:center"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemValue refDataItem="Churn Score"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnBody>
+                                          </listColumn>
+                                          <listColumn>
+                                            <listColumnTitle>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lt"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:left;color:black"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemLabel refDataItem="Churn Reason"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnTitle>
+                                            <listColumnBody>
+                                              <style>
+                                                <defaultStyles>
+                                                  <defaultStyle refStyle="lc"/>
+                                                </defaultStyles>
+                                                <CSS value="text-align:left"/>
+                                              </style>
+                                              <contents>
+                                                <textItem>
+                                                  <dataSource>
+                                                    <dataItemValue refDataItem="Churn Reason"/>
+                                                  </dataSource>
+                                                </textItem>
+                                              </contents>
+                                            </listColumnBody>
+                                          </listColumn>
+                                        </listColumns>
+                                        <sortList>
+                                          <sortItem refDataItem="Tenure" sortOrder="descending"/>
+                                        </sortList>
+                                        <listColumnTitleStyle>
+                                          <style>
+                                            <CSS value="background-color:#CECECE"/>
+                                          </style>
+                                        </listColumnTitleStyle>
+                                      </list>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="GuidedLayoutTopPadding"/>
+                                      </defaultStyles>
+                                      <CSS value="padding-top:20px"/>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                            </tableRows>
+                          </table>
+                        </contents>
+                        <style>
+                          <CSS value="height:100%;width:100%"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ContentDataContainerBottomRowLeftTableCell"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+              </table>
+            </contents>
+            								
+          </pageBody>
+          								
+								
+          <pageFooter>
+            									
+            <contents>
+              										
+              <table>
+                											
+                <tableRows>
+                  												
+                  <tableRow>
+                    													
+                    <tableCells>
+                      														
+                      <tableCell>
+                        															
+                        <contents>
+                          																
+                          <date>
+                            																	
+                            <style>
+                              																		
+                              <dataFormat>
+                                																			
+                                <dateFormat/>
+                                																		
+                              </dataFormat>
+                              																	
+                            </style>
+                            																
+                          </date>
+                          															
+                        </contents>
+                        															
+                        <style>
+                          																
+                          <CSS value="width:25%;text-align:left;vertical-align:top"/>
+                          															
+                          <defaultStyles>
+                            <defaultStyle refStyle="FooterDateTableCell"/>
+                          </defaultStyles>
+                        </style>
+                        														
+                      </tableCell>
+                      														
+                      <tableCell>
+                        															
+                        <contents>
+                          																
+                          <pageNumber/>
+                          															
+                        </contents>
+                        															
+                        <style>
+                          																
+                          <CSS value="width:50%;text-align:center;vertical-align:top"/>
+                          															
+                          <defaultStyles>
+                            <defaultStyle refStyle="FooterPageNumberTableCell"/>
+                          </defaultStyles>
+                        </style>
+                        														
+                      </tableCell>
+                      														
+                      <tableCell>
+                        															
+                        <contents>
+                          																
+                          <time>
+                            																	
+                            <style>
+                              																		
+                              <dataFormat>
+                                																			
+                                <timeFormat/>
+                                																		
+                              </dataFormat>
+                              																	
+                            </style>
+                            																
+                          </time>
+                          															
+                        </contents>
+                        															
+                        <style>
+                          																
+                          <CSS value="width:25%;text-align:right;vertical-align:top"/>
+                          															
+                          <defaultStyles>
+                            <defaultStyle refStyle="FooterTimeTableCell"/>
+                          </defaultStyles>
+                        </style>
+                        														
+                      </tableCell>
+                      													
+                    </tableCells>
+                    												
+                  </tableRow>
+                  											
+                </tableRows>
+                											
+                <style>
+                  												
+                  <defaultStyles>
+                    													
+                    <defaultStyle refStyle="tb"/>
+                    												
+                  </defaultStyles>
+                  												
+                  <CSS value="width:100%;border-collapse:collapse;border-spacing:0px"/>
+                  											
+                </style>
+                										
+              </table>
+              									
+            </contents>
+            									
+            <style>
+              										
+										
+              <CSS value="padding:10px"/>
+              									
+              <defaultStyles>
+                <defaultStyle refStyle="FooterPageFooter"/>
+              </defaultStyles>
+            </style>
+            								
+          </pageFooter>
+          							
+          <pageHeader>
+            <contents>
+              <block>
+                			
+                <contents>
+                  <table>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="tb"/>
+                      </defaultStyles>
+                      <CSS value="border-collapse:collapse;width:100%"/>
+                    </style>
+                    <tableRows>
+                      <tableRow>
+                        <tableCells>
+                          <tableCell>
+                            <contents>
+                              <table>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="tb"/>
+                                  </defaultStyles>
+                                  <CSS value="border-collapse:collapse"/>
+                                </style>
+                                <tableRows>
+                                  <tableRow>
+                                    <tableCells>
+                                      <tableCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>Customer Churn by Zip Code: </staticValue>
+                                            </dataSource>
+                                            <style>
+                                              <CSS value="color:black"/>
+                                            </style>
+                                          </textItem>
+                                        </contents>
+                                        <style>
+                                          <CSS value="text-align:left;vertical-align:middle"/>
+                                        </style>
+                                      </tableCell>
+                                      <tableCell>
+                                        <contents>
+                                          <selectValue autoSubmit="true" hideAdornments="true" parameter="para_zipcode" refQuery="Prompt_query" required="false">
+                                            <useItem refDataItem="Zip Code"/>
+                                            <headerText>
+                                              <defaultText/>
+                                            </headerText>
+                                            <defaultSelections>
+                                              <defaultSimpleSelection>92028</defaultSimpleSelection>
+                                            </defaultSelections>
+                                            <style>
+                                              <CSS value="background-color:white;color:black"/>
+                                            </style>
+                                          </selectValue>
+                                        </contents>
+                                        <style>
+                                          <CSS value="text-align:left;vertical-align:middle;padding-top:7px"/>
+                                        </style>
+                                      </tableCell>
+                                    </tableCells>
+                                  </tableRow>
+                                </tableRows>
+                              </table>
+                            </contents>
+                            <style>
+                              <CSS value="text-align:left"/>
+                            </style>
+                          </tableCell>
+                          <tableCell>
+                            <contents>
+                              <table>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="tb"/>
+                                  </defaultStyles>
+                                  <CSS value="border-collapse:collapse"/>
+                                </style>
+                                <tableRows>
+                                  <tableRow>
+                                    <tableCells>
+                                      <tableCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>Number of Customers: </staticValue>
+                                            </dataSource>
+                                            <style>
+                                              <CSS value="font-family:Helvetica;font-size:10pt;font-weight:normal;font-style:normal;color:black"/>
+                                            </style>
+                                          </textItem>
+                                        </contents>
+                                      </tableCell>
+                                      <tableCell>
+                                        <contents>
+                                          <singleton name="Singleton1" refQuery="List_query">
+                                            			
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <dataItemValue refDataItem="Count"/>
+                                                </dataSource>
+                                                <style>
+                                                  <CSS value="color:black;font-family:Helvetica;font-size:10pt;font-weight:normal;font-style:normal"/>
+                                                </style>
+                                              </textItem>
+                                            </contents>
+                                            		
+                                          </singleton>
+                                        </contents>
+                                      </tableCell>
+                                    </tableCells>
+                                  </tableRow>
+                                </tableRows>
+                              </table>
+                            </contents>
+                            <style>
+                              <CSS value="text-align:right"/>
+                            </style>
+                          </tableCell>
+                        </tableCells>
+                      </tableRow>
+                    </tableRows>
+                  </table>
+                </contents>
+                		
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="HeaderReportTitleTableCell"/>
+                  </defaultStyles>
+                  <CSS value="padding:20px;text-align:left;height:20px;background-color:#CECECE"/>
+                </style>
+              </block>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="ph"/>
+              </defaultStyles>
+            </style>
+          </pageHeader>
+          <XMLAttributes>
+            <XMLAttribute name="RS_legacyDrillDown" output="no" value="0"/>
+          </XMLAttributes>
+        </page>
+        						
+      </reportPages>
+      					
+    </layout>
+    				
+  </layouts>
+  			
+  <XMLAttributes>
+    <XMLAttribute name="RS_CreateExtendedDataItems" output="no" value="true"/>
+    <XMLAttribute name="listSeparator" output="no" value=","/>
+    <XMLAttribute name="decimalSeparator" output="no" value="."/>
+    <XMLAttribute name="RS_modelModificationTime" output="no" value="2022-02-03T18:02:46.770Z"/>
+  </XMLAttributes>
+  <reportStylesRef inclusion="runTime">
+    <reportPath path="/content/folder[@name='Templates']/folder[@name='Style Reference Reports']/report[@name='Cool blue']">
+      <XMLAttributes>
+        <XMLAttribute name="ReportName" output="no" value="Cool blue"/>
+      </XMLAttributes>
+    </reportPath>
+  </reportStylesRef>
+  <queries>
+    <query name="List_query">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Customer Id" rollupAggregate="none">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_3].[Customer_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Contract" rollupAggregate="none">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_2].[Contract]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="average" name="Churn Score">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_3].[Churn_Score]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="9"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Churn Reason" rollupAggregate="none">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_3].[Churn_Reason]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="average" name="Tenure">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_2].[Tenure_in_Months]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="9"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="average" name="CLTV">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_3].[CLTV]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="9"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Phone Service" rollupAggregate="none">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_2].[Phone_Service]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Internet Service" rollupAggregate="none">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_2].[Internet_Type]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="average" name="Satisfaction Score">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_3].[Satisfaction_Score]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="9"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="total" name="Count">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_3].[Count_]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+      </selection>
+      <detailFilters>
+        <detailFilter use="optional">
+          <filterExpression>[C].[C_Telco_Customer_Churn].[Telco_Churn_1].[Zip_Code] = ?para_zipcode?</filterExpression>
+        </detailFilter>
+        <detailFilter>
+          <filterExpression>[C].[C_Telco_Customer_Churn].[Telco_Churn_3].[Churn_Label] = 'Yes'</filterExpression>
+        </detailFilter>
+      </detailFilters>
+    </query>
+    <query name="Prompt_query">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Zip Code">
+          <expression>[C].[C_Telco_Customer_Churn].[Telco_Churn_1].[Zip_Code]</expression>
+        </dataItem>
+      </selection>
+    </query>
+  </queries>
+  <classStyles>
+    <classStyle name="GuidedLayoutLeftPadding">
+      <CSS value="padding-left:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutTopPadding">
+      <CSS value="padding-top:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutRightPadding">
+      <CSS value="padding-right:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutBottomPadding">
+      <CSS value="padding-bottom:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutMargin">
+      <CSS value="margin-bottom:10px"/>
+    </classStyle>
+  </classStyles>
+  <modelPath type="module">/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Telecommunications']/folder[@name='Data']/module[@name='Telco customer churn']</modelPath>
+  <reportName>Customer churn information by zip code</reportName>
+  <reportDataStores>
+    <reportDataStore name="dataStore">
+      <dsSource>
+        <dsV5ListQuery refQuery="List_query">
+          <dsV5DataItems>
+            <dsV5DataItem dsColumnType="indexed" refDataItem="Contract"/>
+            <dsV5DataItem dsColumnType="value" refDataItem="Count"/>
+          </dsV5DataItems>
+        </dsV5ListQuery>
+      </dsSource>
+    </reportDataStore>
+    <reportDataStore name="dataStore1">
+      <dsSource>
+        <dsV5ListQuery refQuery="List_query">
+          <dsV5DataItems>
+            <dsV5DataItem dsColumnType="indexed" refDataItem="Internet Service"/>
+            <dsV5DataItem dsColumnType="value" refDataItem="Count"/>
+          </dsV5DataItems>
+        </dsV5ListQuery>
+      </dsSource>
+    </reportDataStore>
+    <reportDataStore name="dataStore3">
+      <dsSource>
+        <dsV5ListQuery refQuery="List_query">
+          <dsV5DataItems>
+            <dsV5DataItem dsColumnType="indexed" refDataItem="Churn Reason"/>
+            <dsV5DataItem dsColumnType="value" refDataItem="Count"/>
+          </dsV5DataItems>
+        </dsV5ListQuery>
+      </dsSource>
+    </reportDataStore>
+  </reportDataStores>
+</report>
