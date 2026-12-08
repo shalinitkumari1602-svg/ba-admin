@@ -1,0 +1,1568 @@
+{
+  "container" : "C",
+  "calculation" : [ ],
+  "identifier" : "C_NLA_Customer_Loyalty_Card_Summary",
+  "propertyOverride" : [ "property._MUI_diagramZoomAndPan", "identifier", "label", "refActiveParameterValueSet" ],
+  "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
+  "expressionLocale" : "en-us",
+  "drillGroup" : [ {
+    "identifier" : "Province_or_State_City",
+    "propertyOverride" : [ "NEW" ],
+    "idForExpression" : "Province_or_State_City",
+    "segment" : [ {
+      "identifier" : "Province_or_State",
+      "ref" : "LoyaltyCardCustomers_csv.Province_or_State",
+      "label" : "Province or State"
+    }, {
+      "identifier" : "City",
+      "ref" : "LoyaltyCardCustomers_csv.City",
+      "label" : "City"
+    } ],
+    "label" : "Province or State - City"
+  } ],
+  "label" : "NLA customer loyalty card summary",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M1",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Travel and Transportation']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='CustomerLoyaltyCardSummary.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iC431D421B6AD4D6AB9E078EEFC55760A",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i61723111A55741FF8531C8107DACEEF5",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iA1730AABC3F14F8EBB8DA764FEAE82C2",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i4E2435B41F7B4E618086CBA2EB9779F1",
+      "defaultName" : "Travel and transportation"
+    }, {
+      "storeID" : "i3B78055E2E634C9D8C6159D0F2780AFA",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i612DEA74EE564D8F8146767E17B5A878",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M3",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Travel and Transportation']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='LoyaltyCardSegmentationSummary.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i3E3AA3E6F3E545518451CEBD1B00DE83",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i61723111A55741FF8531C8107DACEEF5",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iA1730AABC3F14F8EBB8DA764FEAE82C2",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i4E2435B41F7B4E618086CBA2EB9779F1",
+      "defaultName" : "Travel and transportation"
+    }, {
+      "storeID" : "i3B78055E2E634C9D8C6159D0F2780AFA",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i612DEA74EE564D8F8146767E17B5A878",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M4",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Travel and Transportation']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='MonthNameLookup.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iE9F2BE4717874A678F8BBCE11105BF99",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i61723111A55741FF8531C8107DACEEF5",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iA1730AABC3F14F8EBB8DA764FEAE82C2",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i4E2435B41F7B4E618086CBA2EB9779F1",
+      "defaultName" : "Travel and transportation"
+    }, {
+      "storeID" : "i3B78055E2E634C9D8C6159D0F2780AFA",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i612DEA74EE564D8F8146767E17B5A878",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M5",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Travel and Transportation']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Cancellation Dates.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i5F5858ED0402498699645C725D9FFF3E",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i61723111A55741FF8531C8107DACEEF5",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iA1730AABC3F14F8EBB8DA764FEAE82C2",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i4E2435B41F7B4E618086CBA2EB9779F1",
+      "defaultName" : "Travel and transportation"
+    }, {
+      "storeID" : "i3B78055E2E634C9D8C6159D0F2780AFA",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i612DEA74EE564D8F8146767E17B5A878",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M6",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Travel and Transportation']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Enrollment Dates.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i57CCC802D73E45E1B39D5341B48ED12E",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i61723111A55741FF8531C8107DACEEF5",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iA1730AABC3F14F8EBB8DA764FEAE82C2",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i4E2435B41F7B4E618086CBA2EB9779F1",
+      "defaultName" : "Travel and transportation"
+    }, {
+      "storeID" : "i3B78055E2E634C9D8C6159D0F2780AFA",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i612DEA74EE564D8F8146767E17B5A878",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M7",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Travel and Transportation']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='LoyaltyCardCustomers.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iEF05381175184A64AC8ABA16ADE6F075",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i61723111A55741FF8531C8107DACEEF5",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iA1730AABC3F14F8EBB8DA764FEAE82C2",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i4E2435B41F7B4E618086CBA2EB9779F1",
+      "defaultName" : "Travel and transportation"
+    }, {
+      "storeID" : "i3B78055E2E634C9D8C6159D0F2780AFA",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i612DEA74EE564D8F8146767E17B5A878",
+      "defaultName" : "Source files"
+    } ]
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "RESERVED_DefaultParameterValueSet",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "CustomerLoyaltyCardSummary_csv",
+    "ref" : [ "M1.CustomerLoyaltyCardSummary_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "Month_1",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "CASE ( Month_ )\nWHEN 1 THEN ('Jan')\nWHEN 2 THEN ('Feb')\nWHEN 3 THEN ('Mar')\nWHEN 4 THEN ('Apr')\nWHEN 5 THEN ('May')\nWHEN 6 THEN ('Jun')\nWHEN 7 THEN ('Jul')\nWHEN 8 THEN ('Aug')\nWHEN 9 THEN ('Sep')\nWHEN 10 THEN ('Oct')\nWHEN 11 THEN ('Nov')\nELSE ('Dec')\nEND\n",
+        "nullable" : true,
+        "datatype" : "VARCHAR(3)",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"14.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_facetDefinition",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "Month_",
+              "nullPlacement" : "last",
+              "order" : "ascending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "Month"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Loyalty",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Loyalty",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Loyalty #"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Year_",
+        "expression" : "Year_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_label", "label" ],
+        "expression" : "Month_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_label",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month Number",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "YearMonthDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "YearMonthDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "YearMonthDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NumFlights",
+        "propertyOverride" : [ "label" ],
+        "expression" : "NumFlights",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "No of Flights"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NumFlightsWithCompanions",
+        "propertyOverride" : [ "label" ],
+        "expression" : "NumFlightsWithCompanions",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "No of Flights w/ Travel Companions"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "DistanceKM",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "DistanceKM",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Distance Travelled (KM)"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PointsAccumulated",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "PointsAccumulated",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Points Accumulated"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PointsRedeemed",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "PointsRedeemed",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Points Redeemed"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "DollarCostPointsRedeemed",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "DollarCostPointsRedeemed",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Dollar Cost Points Redeemed"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":310.4964063750713,\"y\":316.60610810641174}"
+    } ],
+    "label" : "Customer Loyalty Card Summary"
+  }, {
+    "identifier" : "LoyaltyCardSegmentationSummary_csv",
+    "ref" : [ "M3.LoyaltyCardSegmentationSummary_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Year_",
+        "expression" : "Year_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_",
+        "expression" : "Month_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Customer_Type",
+        "expression" : "Customer_Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Customer Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PercentSplit",
+        "propertyOverride" : [ "format", "property._MUI_format", "label" ],
+        "expression" : "PercentSplit",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"percentFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Segment %"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":559.0806447744263,\"y\":315.8798957567072}"
+    } ],
+    "label" : "Loyalty Card Segmentation Summary"
+  }, {
+    "identifier" : "Sheet1",
+    "ref" : [ "M4.Sheet1" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_",
+        "expression" : "Month_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "MonthName",
+        "expression" : "MonthName",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "MonthName",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":447.20954316394784,\"y\":145.19210953307578}"
+    } ],
+    "label" : "Month Names"
+  }, {
+    "identifier" : "Cancellation_Dates_csv",
+    "ref" : [ "M5.Cancellation_Dates_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Cancellation_Date",
+        "expression" : "Cancellation_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Cancellation Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Date_ID",
+        "expression" : "Date_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Date ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Day_of_Week",
+        "expression" : "Day_of_Week",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Day of Week",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDay",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week_ID",
+        "expression" : "Week_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week ID",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cWeek",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week_Code",
+        "expression" : "Week_Code",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cWeek",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week_Desc",
+        "expression" : "Week_Desc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week Desc",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cWeek",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_ID",
+        "expression" : "Month_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month ID",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_Desc",
+        "expression" : "Month_Desc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month Desc",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter_ID",
+        "expression" : "Quarter_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter ID",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter_Code",
+        "expression" : "Quarter_Code",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter_Desc",
+        "expression" : "Quarter_Desc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter Desc",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Year_",
+        "expression" : "Year_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":320.4251692226378,\"y\":-89.07618842024107}"
+    } ],
+    "label" : "Cancellation Dates"
+  }, {
+    "identifier" : "Enrollment_Dates_csv",
+    "ref" : [ "M6.Enrollment_Dates_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Enrollment_Date",
+        "expression" : "Enrollment_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Enrollment Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Date_ID",
+        "expression" : "Date_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Date ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Day_of_Week",
+        "expression" : "Day_of_Week",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Day of Week",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDay",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week_ID",
+        "expression" : "Week_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week ID",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cWeek",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week_Code",
+        "expression" : "Week_Code",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cWeek",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week_Desc",
+        "expression" : "Week_Desc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week Desc",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cWeek",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_ID",
+        "expression" : "Month_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month ID",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_Desc",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_facetDefinition", "facetDefinition" ],
+        "expression" : "Month_Desc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_facetDefinition",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "Month_ID",
+              "nullPlacement" : "last",
+              "order" : "ascending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "Month Desc",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter_ID",
+        "expression" : "Quarter_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter ID",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter_Code",
+        "expression" : "Quarter_Code",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter_Desc",
+        "expression" : "Quarter_Desc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter Desc",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Year_",
+        "expression" : "Year_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":97.29009976047723,\"y\":-86.93829955402293}"
+    } ],
+    "label" : "Enrollment Dates"
+  }, {
+    "identifier" : "LoyaltyCardCustomers_csv",
+    "ref" : [ "M7.LoyaltyCardCustomers_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Loyalty",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Loyalty",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Loyalty #"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "First_Name",
+        "expression" : "First_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "First Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Last_Name",
+        "expression" : "Last_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Last Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Customer_Name",
+        "expression" : "Customer_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Customer Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Country",
+        "expression" : "Country",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Country",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCountry",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Province_or_State",
+        "expression" : "Province_or_State",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Province or State",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "City",
+        "expression" : "City",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "City",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Latitude",
+        "expression" : "Latitude",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Latitude",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cLatitude",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Longitude",
+        "expression" : "Longitude",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Longitude",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cLongitude",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Postal_code",
+        "expression" : "Postal_code",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Postal code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cPostalCode",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Gender",
+        "expression" : "Gender",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Gender"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Education",
+        "expression" : "Education",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Education"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Location_Code",
+        "expression" : "Location_Code",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Location Code"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Income",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate", "property._MUI_propertySetByUser_usage", "usage" ],
+        "expression" : "Income",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Income"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Income_Bracket",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "case\nwhen Income >= 0 and Income < 20000 then '0-20K'\nwhen Income >= 20000 and Income < 50000 then '20K-50K'\nwhen Income >= 50000 and Income < 70000 then '50K-70K'\nwhen Income >= 70000 and Income < 90000 then '70K-90K'\nwhen Income >= 90000 then '90K+'\nelse 'Not specified'\nend",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Income Bracket"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Marital_Status",
+        "expression" : "Marital_Status",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Marital Status"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "LoyaltyStatus",
+        "propertyOverride" : [ "label" ],
+        "expression" : "LoyaltyStatus",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Loyalty Status"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "EnrollmentDateOpening",
+        "propertyOverride" : [ "label" ],
+        "expression" : "EnrollmentDateOpening",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Enrollment Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "CancellationDate",
+        "propertyOverride" : [ "label" ],
+        "expression" : "CancellationDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Cancellation Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Customer_Lifetime_Value",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate", "property._MUI_propertySetByUser_usage", "usage" ],
+        "expression" : "Customer_Lifetime_Value",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "attribute",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Customer Lifetime Value"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Months_as_Member",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "_months_between ( coalesce (CancellationDate, current_date ), EnrollmentDateOpening  ) ",
+        "nullable" : false,
+        "datatype" : "INTEGER",
+        "usage" : "attribute",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Months as Member"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "EnrollmentType",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "EnrollmentType",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Enrollment Type"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":193.85768595882672,\"y\":103.11855210684014}"
+    } ],
+    "label" : "Loyalty Card Customers"
+  } ],
+  "property" : [ {
+    "name" : "_MUI_diagramZoomAndPan",
+    "value" : "{\"scale\":1,\"translate\":[-9,134.99999237060547]}"
+  } ],
+  "relationship" : [ {
+    "identifier" : "Sheet1_LoyaltyCardSegmentationSummary_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Sheet1",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Sheet1_LoyaltyCardSegmentationSummary_csv",
+    "link" : [ {
+      "leftRef" : "Month_",
+      "rightRef" : "Month_"
+    } ],
+    "right" : {
+      "ref" : "LoyaltyCardSegmentationSummary_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Sheet1<-->LoyaltyCardSegmentationSummary_csv"
+  }, {
+    "identifier" : "Sheet1_CustomerLoyaltyCardSummary_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Sheet1",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Sheet1_CustomerLoyaltyCardSummary_csv",
+    "link" : [ {
+      "leftRef" : "Month_",
+      "rightRef" : "Month_"
+    } ],
+    "right" : {
+      "ref" : "CustomerLoyaltyCardSummary_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Sheet1<-->CustomerLoyaltyCardSummary_csv"
+  }, {
+    "identifier" : "LoyaltyCardCustomers_csv_CustomerLoyaltyCardSummary_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "LoyaltyCardCustomers_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "LoyaltyCardCustomers_csv_CustomerLoyaltyCardSummary_csv",
+    "link" : [ {
+      "leftRef" : "Loyalty",
+      "rightRef" : "Loyalty"
+    } ],
+    "right" : {
+      "ref" : "CustomerLoyaltyCardSummary_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "LoyaltyCardCustomers_csv<-->CustomerLoyaltyCardSummary_csv"
+  }, {
+    "identifier" : "Enrollment_Dates_csv_LoyaltyCardCustomers_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Enrollment_Dates_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Enrollment_Dates_csv_LoyaltyCardCustomers_csv",
+    "link" : [ {
+      "leftRef" : "Enrollment_Date",
+      "rightRef" : "EnrollmentDateOpening"
+    } ],
+    "right" : {
+      "ref" : "LoyaltyCardCustomers_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Enrollment_Dates_csv<-->LoyaltyCardCustomers_csv"
+  }, {
+    "identifier" : "Cancellation_Dates_csv_LoyaltyCardCustomers_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Cancellation_Dates_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Cancellation_Dates_csv_LoyaltyCardCustomers_csv",
+    "link" : [ {
+      "leftRef" : "Cancellation_Date",
+      "rightRef" : "CancellationDate"
+    } ],
+    "right" : {
+      "ref" : "LoyaltyCardCustomers_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Cancellation_Dates_csv<-->LoyaltyCardCustomers_csv"
+  } ],
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "ref" : "LoyaltyCardCustomers_csv"
+    }, {
+      "ref" : "Enrollment_Dates_csv"
+    }, {
+      "ref" : "Cancellation_Dates_csv"
+    }, {
+      "ref" : "Sheet1"
+    }, {
+      "ref" : "CustomerLoyaltyCardSummary_csv"
+    }, {
+      "ref" : "LoyaltyCardSegmentationSummary_csv"
+    } ]
+  } ]
+}
