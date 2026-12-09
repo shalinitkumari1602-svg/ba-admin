@@ -1,0 +1,3387 @@
+{
+  "name" : "Quarterly churn update",
+  "theme" : "carbonGrey10",
+  "version" : 3700,
+  "eventGroups" : [ {
+    "id" : "model00000169a64e8776_00000001:1",
+    "widgetIds" : [ "model00000169a68a666a_00000000", "model00000169a68baab9_00000002", "model00000169a694a9ba_00000000", "model00000169ca27513b_00000000" ]
+  }, {
+    "id" : "model00000169bac9a3b3_00000000:1",
+    "widgetIds" : [ "model00000169bacf30ac_00000000", "model00000169c55afd47_00000000", "model00000169ca3dae32_00000000" ]
+  }, {
+    "id" : "model0000016a0e1ec351_00000000:1",
+    "widgetIds" : [ "model0000016a0e221bf2_00000000", "model0000016a137715a2_00000000", "model0000016a138434f7_00000000", "model0000016a1350b46e_00000000", "model0000016a13656f2a_00000000" ]
+  }, {
+    "id" : "model00000169a6504b09_00000000:1",
+    "widgetIds" : [ "model00000169a6a2f420_00000000" ]
+  } ],
+  "properties" : {
+    "dashboardColorSet" : "userPaletteColor",
+    "customColors" : {
+      "colors" : [ "#2A2A2A", "#696969", "#DA1E28", "#DFDFDF", "#808080", "#002D9C", "#DF7700", "#FFFFFF", "#1192E8" ]
+    },
+    "defaultLocale" : "Default",
+    "fredIsRed" : false,
+    "responsiveLayoutPaddings" : {
+      "horizontal" : 0,
+      "vertical" : 0
+    },
+    "responsiveLayoutMargins" : {
+      "vertical" : 0,
+      "horizontal" : 0
+    },
+    "showFooter" : false
+  },
+  "drillThrough" : [ {
+    "id" : "model00000176e42262a4_00000000",
+    "name" : "Customer churn information by zip code",
+    "type" : "report",
+    "assetId" : "i81E0C07441454257AF6A7F2B32E1B13D",
+    "assetSearchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Telecommunications']/folder[@name='Reports']/report[@name='Customer churn information by zip code']",
+    "scope" : "visualization",
+    "modelRefs" : [ "model00000169a64ede7e_00000001" ],
+    "mappings" : [ {
+      "name" : "para_zipcode",
+      "modelFilterItem" : "[C].[C_Telco_Customer_Churn].[Telco_Churn_1].[Zip_Code]",
+      "type" : "xsdLong",
+      "capabilities" : [ "discreteValue", "optional" ],
+      "mapTo" : "Telco_Churn_1.Zip_Code"
+    } ],
+    "ownerId" : "model00000169bacf30ac_00000000",
+    "perspective" : "authoring",
+    "eventGroupId" : "model00000169bac9a3b3_00000000:1"
+  } ],
+  "fredIsRed" : {
+    "id" : "model00000169a64e8774_00000000",
+    "colorMap" : {
+      "Month-to-month" : {
+        "v" : 0,
+        "s" : 43
+      },
+      "One year" : {
+        "v" : 1,
+        "s" : 43
+      },
+      "Two year" : {
+        "v" : 2,
+        "s" : 43
+      },
+      "Cable" : {
+        "v" : 3,
+        "s" : 43
+      },
+      "DSL" : {
+        "v" : 4,
+        "s" : 43
+      },
+      "Fiber optic" : {
+        "v" : 5,
+        "s" : 43
+      },
+      "No" : {
+        "v" : 6,
+        "s" : 43
+      }
+    },
+    "saveId" : 111
+  },
+  "pageContext" : [ {
+    "origin" : "visualization",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model00000169a64ede7e_00000001",
+    "hierarchies" : [ {
+      "hierarchyUniqueName" : "Telco_Churn_3.Churn_Reason"
+    } ],
+    "scope" : "model0000016a0e1ec351_00000000",
+    "hierarchyUniqueNames" : [ "Telco_Churn_3.Churn_Reason" ],
+    "eventSourceId" : "model0000016a138434f7_00000000",
+    "eventGroupId" : "model0000016a0e1ec351_00000000:1"
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model00000169a64ede7e_00000001",
+    "scope" : "model00000169a64e8776_00000001",
+    "hierarchyNames" : [ "Gender" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn.Gender" ],
+    "exclude" : false,
+    "isNamedSet" : false,
+    "tupleSet" : "{}"
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model00000169a64ede7e_00000001",
+    "scope" : "model00000169a64e8776_00000001",
+    "hierarchyNames" : [ "Phone Service" ],
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Phone_Service" ],
+    "exclude" : false,
+    "isNamedSet" : false,
+    "tupleSet" : "{}"
+  }, {
+    "origin" : "visualization",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model00000169a64ede7e_00000001",
+    "hierarchies" : [ {
+      "hierarchyUniqueName" : "Telco_Churn_2.Contract"
+    } ],
+    "scope" : "model0000016a0e1ec351_00000000",
+    "hierarchyUniqueNames" : [ "Telco_Churn_2.Contract" ],
+    "eventSourceId" : "model0000016a138434f7_00000000",
+    "eventGroupId" : "model0000016a0e1ec351_00000000:1"
+  } ],
+  "dataSources" : {
+    "version" : "1.0",
+    "sources" : [ {
+      "id" : "model00000169a64ede7e_00000001",
+      "assetId" : "i3E6CA9D7C7ED4997A903A800C4FA1F14",
+      "type" : "module",
+      "name" : "Telco customer churn",
+      "shaping" : {
+        "references" : { },
+        "embeddedModuleUpToDate" : false
+      }
+    } ]
+  },
+  "timeline" : {
+    "id" : "timeline_f684307a-c6ad-492a-a6b3-362c59a1617e",
+    "episodes" : [ {
+      "id" : "model00000169a65f6bb3_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169a65f6bbb_00000000",
+        "timer" : 0,
+        "action" : "show"
+      }, {
+        "id" : "model00000169a65f6bbb_00000001",
+        "timer" : 4700,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169a687e7b1_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169a687e7b4_00000000",
+        "timer" : 0,
+        "action" : "slideInLeft"
+      }, {
+        "id" : "model00000169a687e7b4_00000001",
+        "timer" : 4700,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169c55f22ee_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169c55f22f8_00000000",
+        "timer" : 400,
+        "action" : "slideInLeft"
+      }, {
+        "id" : "model00000169c55f22f9_00000000",
+        "timer" : 4700,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169ca015a0b_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169ca015a46_00000000",
+        "timer" : 1100,
+        "action" : "slideInTop"
+      }, {
+        "id" : "model00000169ca015a46_00000001",
+        "timer" : 4700,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169a694a9ba_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169a694a9bf_00000000",
+        "timer" : 1800,
+        "action" : "slideInLeft"
+      }, {
+        "id" : "model00000169a694a9bf_00000001",
+        "timer" : 4700,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169ca27513b_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169ca27516b_00000000",
+        "timer" : 1800,
+        "action" : "slideInLeft"
+      }, {
+        "id" : "model00000169ca27516b_00000001",
+        "timer" : 4700,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169ca23bc3b_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169ca23bc3e_00000000",
+        "timer" : 3150.0000000000005,
+        "action" : "slideInBottom"
+      }, {
+        "id" : "model00000169ca23bc3e_00000001",
+        "timer" : 4700,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169a68baab9_00000002",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169a68baabb_00000000",
+        "timer" : 1800,
+        "action" : "slideInRight"
+      }, {
+        "id" : "model00000169a68baabb_00000001",
+        "timer" : 4700,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169a68a666a_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169a68a6670_00000000",
+        "timer" : 1800,
+        "action" : "slideInRight"
+      }, {
+        "id" : "model00000169a68a6671_00000000",
+        "timer" : 4700,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169a6a2f420_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169a6a2f45c_00000000",
+        "timer" : 0,
+        "action" : "show"
+      }, {
+        "id" : "model00000169a6a2f45d_00000000",
+        "timer" : 6750,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169a6a9eb53_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169a6a9eb81_00000000",
+        "timer" : 100,
+        "action" : "show"
+      }, {
+        "id" : "model00000169a6a9eb81_00000001",
+        "timer" : 1800.0000000000002,
+        "action" : "scaleOut"
+      } ]
+    }, {
+      "id" : "title_34a244ad-c030-4558-bc90-8671773f87e4",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169bac9a3c6_00000000",
+        "timer" : 300.00000000000006,
+        "action" : "show"
+      }, {
+        "id" : "model00000169bac9a3c6_00000001",
+        "timer" : 4100.000000000001,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169bacf30ac_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169bacf30b9_00000000",
+        "timer" : 2400.0000000000005,
+        "action" : "slideInBottom"
+      }, {
+        "id" : "model00000169bacf30b9_00000001",
+        "timer" : 4100.000000000001,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169c0eed97c_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169c0eed98d_00000000",
+        "timer" : 1700.0000000000002,
+        "action" : "scaleIn"
+      }, {
+        "id" : "model00000169c0eed98d_00000001",
+        "timer" : 6750.000000000001,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169c4a115e9_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169c4a115f0_00000000",
+        "timer" : 3150.0000000000005,
+        "action" : "pivotIn"
+      }, {
+        "id" : "model00000169c4a115f1_00000000",
+        "timer" : 6750,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169c4a354c8_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169c4a354ce_00000000",
+        "timer" : 4550,
+        "action" : "pivotIn"
+      }, {
+        "id" : "model00000169c4a354ce_00000001",
+        "timer" : 6750,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169c55afd47_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169c55afd53_00000000",
+        "timer" : 1300,
+        "action" : "slideInLeft"
+      }, {
+        "id" : "model00000169c55afd54_00000000",
+        "timer" : 4100.000000000001,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model00000169ca3dae32_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model00000169ca3dae39_00000000",
+        "timer" : 1300,
+        "action" : "slideInRight"
+      }, {
+        "id" : "model00000169ca3dae39_00000001",
+        "timer" : 4100.000000000001,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "title_add93fd2-051c-41f7-820d-d0d940271004",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a0e1ec355_00000000",
+        "timer" : 1050,
+        "action" : "show"
+      }, {
+        "id" : "model0000016a0e1ec355_00000001",
+        "timer" : 29500.000000000004,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016a0e221bf2_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a0e221bfa_00000000",
+        "timer" : 2500,
+        "action" : "slideInLeft"
+      }, {
+        "id" : "model0000016a0e221bfb_00000000",
+        "timer" : 14400,
+        "action" : "scaleOut"
+      }, {
+        "id" : "model0000016a2c29e106_00000000",
+        "timer" : 5052.219040801718,
+        "action" : "highlight",
+        "payload" : [ {
+          "columnId" : "Telco_Churn_2.Contract",
+          "columnLabel" : "Contract",
+          "id" : "Telco_Churn_2.Contract",
+          "values" : [ {
+            "u" : "Telco_Churn_2.Contract->[Month-to-Month]",
+            "d" : "Month-to-Month"
+          } ],
+          "operator" : "in"
+        } ]
+      } ]
+    }, {
+      "id" : "model0000016a0e43c5b5_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a0e43c5b9_00000000",
+        "timer" : 4200,
+        "action" : "slideInRight"
+      }, {
+        "id" : "model0000016a0e43c5b9_00000001",
+        "timer" : 8650,
+        "action" : "scaleOut"
+      } ]
+    }, {
+      "id" : "model0000016a0e31e43b_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a0e31e452_00000000",
+        "timer" : 4200,
+        "action" : "slideInRight"
+      }, {
+        "id" : "model0000016a0e31e453_00000000",
+        "timer" : 8650,
+        "action" : "scaleOut"
+      } ]
+    }, {
+      "id" : "model0000016a21beebdf_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a21beec8d_00000000",
+        "timer" : 8650,
+        "action" : "scaleIn"
+      }, {
+        "id" : "model0000016a21beec8d_00000001",
+        "timer" : 14400,
+        "action" : "scaleOut"
+      } ]
+    }, {
+      "id" : "model0000016a21beebdc_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a21beec8d_00000002",
+        "timer" : 8650,
+        "action" : "scaleIn"
+      }, {
+        "id" : "model0000016a21beec8d_00000003",
+        "timer" : 14400,
+        "action" : "scaleOut"
+      } ]
+    }, {
+      "id" : "model0000016a13656f2a_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a13656f32_00000000",
+        "timer" : 10450.000000000002,
+        "action" : "scaleIn"
+      }, {
+        "id" : "model0000016a13656f33_00000000",
+        "timer" : 14400.000000000002,
+        "action" : "scaleOut"
+      } ]
+    }, {
+      "id" : "model0000016a1350b46e_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a1350b47e_00000000",
+        "timer" : 10450,
+        "action" : "scaleIn"
+      }, {
+        "id" : "model0000016a1350b47e_00000001",
+        "timer" : 14400.000000000002,
+        "action" : "scaleOut"
+      } ]
+    }, {
+      "id" : "model0000016a138434f7_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a13843504_00000000",
+        "timer" : 14400,
+        "action" : "slideInLeft"
+      }, {
+        "id" : "model0000016a13843504_00000001",
+        "timer" : 29600,
+        "action" : "hide"
+      }, {
+        "id" : "model0000016a2c870dab_00000000",
+        "timer" : 14522.405153901218,
+        "action" : "highlight",
+        "payload" : [ {
+          "columnId" : "Telco_Churn_3.Churn_Reason",
+          "columnLabel" : "Churn Reason",
+          "id" : "Telco_Churn_3.Churn_Reason",
+          "values" : [ ]
+        }, {
+          "columnId" : "Telco_Churn_2.Contract",
+          "columnLabel" : "Contract",
+          "id" : "Telco_Churn_2.Contract",
+          "values" : [ ]
+        } ]
+      }, {
+        "id" : "model0000016a2c87b563_00000000",
+        "timer" : 17698.49677881174,
+        "action" : "highlight",
+        "payload" : [ {
+          "columnId" : "Telco_Churn_3.Churn_Reason",
+          "columnLabel" : "Churn Reason",
+          "id" : "Telco_Churn_3.Churn_Reason",
+          "values" : [ {
+            "u" : "Telco_Churn_3.Churn_Reason->[Competitor had better devices]",
+            "d" : "Competitor had better devices"
+          }, {
+            "u" : "Telco_Churn_3.Churn_Reason->[Competitor made better offer]",
+            "d" : "Competitor made better offer"
+          }, {
+            "u" : "Telco_Churn_3.Churn_Reason->[Attitude of support person]",
+            "d" : "Attitude of support person"
+          } ],
+          "operator" : "in"
+        }, {
+          "columnId" : "Telco_Churn_2.Contract",
+          "columnLabel" : "Contract",
+          "id" : "Telco_Churn_2.Contract",
+          "values" : [ ]
+        } ]
+      } ]
+    }, {
+      "id" : "model0000016a2bcc6641_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a2bcc6664_00000000",
+        "timer" : 17500,
+        "action" : "slideInRight"
+      }, {
+        "id" : "model0000016a2bcc6664_00000001",
+        "timer" : 29600,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016a22230353_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a222303ad_00000000",
+        "timer" : 17500,
+        "action" : "slideInRight"
+      }, {
+        "id" : "model0000016a222303ad_00000001",
+        "timer" : 29600,
+        "action" : "expandOut"
+      } ]
+    }, {
+      "id" : "model0000016a137715a2_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a137715a8_00000000",
+        "timer" : 20250,
+        "action" : "slideInLeft"
+      }, {
+        "id" : "model0000016a137715a8_00000001",
+        "timer" : 29600,
+        "action" : "hide"
+      }, {
+        "id" : "model0000016a2c88c00a_00000000",
+        "timer" : 22845.95561918397,
+        "action" : "highlight",
+        "payload" : [ {
+          "columnId" : "Telco_Churn_2.Contract",
+          "columnLabel" : "Contract",
+          "id" : "Telco_Churn_2.Contract",
+          "values" : [ {
+            "u" : "Telco_Churn_2.Contract->[Month-to-Month]",
+            "d" : "Month-to-Month"
+          } ],
+          "operator" : "in"
+        } ]
+      } ]
+    }, {
+      "id" : "model0000016a2bc6c2d0_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a2bc6c2de_00000000",
+        "timer" : 22700.000000000004,
+        "action" : "slideInRight"
+      }, {
+        "id" : "model0000016a2bc6c2de_00000001",
+        "timer" : 29600,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016a2216e7a8_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016a2216e7b0_00000000",
+        "timer" : 22700.000000000004,
+        "action" : "slideInRight"
+      }, {
+        "id" : "model0000016a2216e7b0_00000001",
+        "timer" : 29600,
+        "action" : "expandOut"
+      } ]
+    } ],
+    "playThrough" : false,
+    "refreshData" : true
+  },
+  "layout" : {
+    "id" : "model00000169a64e8776_00000000",
+    "css" : " fill-customColorFFFFFF",
+    "style" : {
+      "height" : "100%"
+    },
+    "type" : "slideshow",
+    "fillColor" : "customColorFFFFFF",
+    "snapGrid" : true,
+    "pageSize" : {
+      "width" : 1280,
+      "height" : 720
+    },
+    "layoutPositioning" : "relative",
+    "transition" : "animatedPath",
+    "items" : [ {
+      "id" : "model00000169a64e8776_00000001",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Introduction"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model00000169a64e8776_00000002",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model00000169a64e8777_00000000",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model00000169a65f6bb3_00000000",
+          "style" : {
+            "width" : "100%",
+            "height" : "100%",
+            "left" : "0%",
+            "top" : "0%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000169a65f6bb3_00000000",
+              "type" : "image",
+              "imageLink" : "https://public.dhe.ibm.com/software/data/sw-library/cognos/mobile/images/Telco_churn.png",
+              "altText" : {
+                "translationTable" : { }
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : { }
+              }
+            }
+          }
+        }, {
+          "id" : "model00000169a687e7b1_00000000",
+          "style" : {
+            "width" : "50.107030873130725%",
+            "height" : "18.140644262207214%",
+            "top" : "2.036769041110575%",
+            "left" : "3.5576459237819584%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 2,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000169a687e7b1_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model00000169a687e7b1_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 76px;\"><p><span class=\"customColor2A2A2A\">﻿</span><span class=\"customColor2A2A2A\">﻿</span><span class=\"customColor2A2A2A\">Quarterly Churn Update</span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Quarterly Churn Update"
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model00000169c55f22ee_00000000",
+          "style" : {
+            "width" : "95.48721659430777%",
+            "height" : "13.756230905290238%",
+            "top" : "14.04298654660449%",
+            "left" : "3.798842257597684%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000169c55f22ee_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model00000169c55f22ee_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 54px;\"><p style=\"text-align: left;\"><span class=\"color2\"><span class=\"customColor2A2A2A\">It costs </span><b><span class=\"customColor2A2A2A\">much less</span></b><span class=\"customColor2A2A2A\"> to retain an existing customer than it does to find a new one!</span></span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "It costs much less to retain an existing customer than it does to find a new one!"
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model00000169ca015a0b_00000000",
+          "from" : "model00000169a687e7b1_00000000",
+          "style" : {
+            "width" : "93.42739990352146%",
+            "height" : "11.160743956691856%",
+            "top" : "42.66495149273731%",
+            "left" : "3.0149541726965747%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000169ca015a0b_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model00000169ca015a0b_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 87px;\"><p style=\"text-align: center;\"><span class=\"customColor2A2A2A\">Q3 California</span><span class=\"customColor696969\"></span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Q3 California"
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model00000169a68baab9_00000002",
+          "style" : {
+            "width" : "19.25048239266763%",
+            "height" : "24.466741705526076%",
+            "left" : "55.35455861070911%",
+            "top" : "53.92078040413786%",
+            "opacity" : 0.6,
+            "transform" : "rotate(0deg)",
+            "-webkit-transform" : "rotate(0deg)"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000169a68baab9_00000002",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Total Customers\" aria-labelledby=\"model00000169a68baab9_00000002Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model00000169a68baab9_00000002Title\" contenteditable=\"true\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p style=\"text-align: center;\"><span class=\"customColor2A2A2A\">Total Customers</span><br></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Total Customers"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model00000169a64ede7e_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_1410406334",
+                    "itemId" : "Telco_Churn.Customer_ID",
+                    "itemLabel" : "Customer ID",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a55c7aea0_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id_1410406334" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "borderColor" : "color2",
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColor1192E8"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model00000169a694a9ba_00000000",
+          "style" : {
+            "width" : "18.998733719247465%",
+            "height" : "24.372943131264403%",
+            "left" : "3.979739507959479%",
+            "top" : "54.02797877472262%",
+            "opacity" : 0.6,
+            "transform" : "rotate(0deg)",
+            "-webkit-transform" : "rotate(0deg)"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000169a694a9ba_00000000",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"% Churned in Q2\" aria-labelledby=\"model00000169a694a9ba_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model00000169a694a9ba_00000000Title\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p style=\"text-align: center;\"><span class=\"customColor2A2A2A\">% Churned in Q2</span><br></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "% Churned in Q2"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model00000169a64ede7e_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_650880242",
+                    "itemId" : "PQ_Churn",
+                    "itemLabel" : "PQ Churn",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en",
+                        "maximumFractionDigits" : 1,
+                        "minimumFractionDigits" : 1,
+                        "convertPercent" : false,
+                        "useGrouping" : false
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a5a8987c3_00000000"
+                } ]
+              },
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id_650880242" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "borderColor" : "color2",
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColor1192E8"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model00000169ca27513b_00000000",
+          "from" : "model00000169a694a9ba_00000000",
+          "style" : {
+            "width" : "19.060540279787748%",
+            "height" : "24.368869593182183%",
+            "left" : "24.96382054992764%",
+            "top" : "54.02797877472262%",
+            "opacity" : 0.6,
+            "transform" : "rotate(0deg)",
+            "-webkit-transform" : "rotate(0deg)"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000169ca27513b_00000000",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"% Churned in Q3\" aria-labelledby=\"model00000169a694a9ba_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model00000169ca27513b_00000000Title\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p style=\"text-align: center;\"><span class=\"customColor2A2A2A\">% Churned in Q3</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "% Churned in Q3"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model00000169a64ede7e_00000001",
+                  "dataItems" : [ {
+                    "id" : "id1483465590",
+                    "itemId" : "i_Churn",
+                    "itemLabel" : "% Churn",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Los_Angeles",
+                        "locale" : "en",
+                        "maximumFractionDigits" : 1,
+                        "minimumFractionDigits" : 1,
+                        "convertPercent" : false,
+                        "useGrouping" : false
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a55c53994_00000000"
+                } ]
+              },
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id1483465590" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "borderColor" : "color2",
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColorDA1E28"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "colorPalette",
+                "value" : "colorPalette5"
+              }, {
+                "id" : "valueColor",
+                "value" : 14
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model00000169ca23bc3b_00000000",
+          "style" : {
+            "width" : "8.928786782440906%",
+            "height" : "15.811759661253149%",
+            "left" : "45.10371442354076%",
+            "top" : "58.85190545103714%",
+            "transform" : "rotate(90deg)",
+            "-webkit-transform" : "rotate(90deg)"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000169ca23bc3b_00000000",
+              "type" : "shape",
+              "name" : "Left arrow",
+              "content" : "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" class=\"staticContent border-transparent fill-color11\" height=\"100%\" width=\"100%\" preserveAspectRatio=\"none\" viewBox=\"0 0 100 100\"><path xmlns=\"http://www.w3.org/2000/svg\" vector-effect=\"non-scaling-stroke\" d=\"M0 50L40 0v30h60v40H40v30z\"/></svg>",
+              "fillColor" : "customColorDA1E28",
+              "borderColor" : "transparent",
+              "visTypeLocked" : true,
+              "subType" : "shapesLeftArrow"
+            }
+          }
+        }, {
+          "id" : "model00000169a68a666a_00000000",
+          "style" : {
+            "width" : "19.07338398456343%",
+            "height" : "24.57394007611084%",
+            "left" : "76.94163048721659%",
+            "top" : "53.92078040413786%",
+            "opacity" : 0.6,
+            "transform" : "rotate(0deg)",
+            "-webkit-transform" : "rotate(0deg)"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000169a68a666a_00000000",
+              "visId" : "summary",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Lost Customers\" aria-labelledby=\"model00000169a68a666a_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model00000169a68a666a_00000000Title\" contenteditable=\"true\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p style=\"text-align: center;\"><span class=\"customColor2A2A2A\">Lost Customers</span><br></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Lost Customers"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model00000169a64ede7e_00000001",
+                  "dataItems" : [ {
+                    "id" : "id2059048472",
+                    "itemId" : "Telco_Churn_3.Churn_Value",
+                    "itemLabel" : "Churn Value",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a55c8da36_00000001"
+                } ]
+              },
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id2059048472" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "enableSlotDefinitionFormat" : false,
+              "borderColor" : "color2",
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColorDA1E28"
+              }, {
+                "id" : "showItemLabel",
+                "value" : false
+              }, {
+                "id" : "colorPalette",
+                "value" : "colorPalette5"
+              }, {
+                "id" : "valueColor",
+                "value" : 14
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        } ]
+      } ]
+    }, {
+      "id" : "model0000016a0e1ec351_00000000",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Body 1"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model0000016a0e1ec352_00000000",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model0000016a0e1ec352_00000001",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model0000016a0e221bf2_00000000",
+          "style" : {
+            "width" : "58.090312327252626%",
+            "height" : "81.67397580001229%",
+            "left" : "20.93698175787728%",
+            "top" : "14.249738959523372%",
+            "transform" : "rotate(0deg)",
+            "-webkit-transform" : "rotate(0deg)"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ "AVERAGE" ],
+              "toggleEnabled" : true
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a0e221bf2_00000000",
+              "visId" : "com.ibm.vis.rave2bundlecolumn",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Count by contract (Churn: Yes)\" aria-labelledby=\"model0000016a0e221bf2_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model0000016a0e221bf2_00000000Title\" contenteditable=\"true\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"customColor2A2A2A\" style=\"font-size: 18px;\">﻿Count by contract (Churn: Yes)</span><br></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Count by contract (Churn: Yes)"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model00000169a64ede7e_00000001",
+                  "dataItems" : [ {
+                    "id" : "id1318841945",
+                    "itemId" : "Telco_Churn_2.Contract",
+                    "itemLabel" : "Contract",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_2139204553",
+                    "itemId" : "Telco_Churn_2.Count_",
+                    "itemLabel" : "Count",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id130760007",
+                    "itemId" : "Telco_Churn_2.Contract",
+                    "itemLabel" : "Contract",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a0e225a81_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id1318841945" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_2139204553" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "color",
+                  "dataItems" : [ "id130760007" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : true
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "title_add93fd2-051c-41f7-820d-d0d940271004",
+          "style" : {
+            "width" : "97.99958540630182%",
+            "height" : "9.999385787113816%",
+            "top" : "2.211166390270868%",
+            "left" : "1.0364842454394694%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "title_add93fd2-051c-41f7-820d-d0d940271004",
+              "type" : "text",
+              "isResponsive" : true,
+              "placeholder" : {
+                "text" : "Enter your title here"
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll border-customColor808080 fill-customColorDFDFDF\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"title_add93fd2-051c-41f7-820d-d0d940271004Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 53px;\"><p style=\"text-align: center;\"><span class=\"customColor2A2A2A\">Which <span class=\"customColor002D9C\">Contract Type</span> has the highest churn?</span><br></p></span></div></div></div></div>"
+                }
+              },
+              "defaults" : {
+                "justifyCenter" : true,
+                "color" : "responsiveColor"
+              },
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Which Contract Type has the highest churn?"
+                }
+              },
+              "fillColor" : "customColorDFDFDF",
+              "borderColor" : "customColor808080",
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model0000016a137715a2_00000000",
+          "style" : {
+            "width" : "51.17240187949143%",
+            "height" : "37.4383637368712%",
+            "left" : "6.978993919292426%",
+            "top" : "60.43854800073706%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES", "PREDICTIVE_STRENGTH" ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a137715a2_00000000",
+              "visId" : "com.ibm.vis.rave2bundlebar",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Satisfaction score by contract (Churn: Yes)\" aria-labelledby=\"model0000016a137715a2_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model0000016a137715a2_00000000Title\" contenteditable=\"true\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"customColor2A2A2A\">Satisfaction score by contract (Churn: Yes)</span><br></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Satisfaction score by contract (Churn: Yes)"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model00000169a64ede7e_00000001",
+                  "dataItems" : [ {
+                    "id" : "id614412261",
+                    "itemId" : "Telco_Churn_3.Satisfaction_Score",
+                    "itemLabel" : "Satisfaction Score",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id1318841945",
+                    "itemId" : "Telco_Churn_2.Contract",
+                    "itemLabel" : "Contract",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id130760007",
+                    "itemId" : "Telco_Churn_2.Contract",
+                    "itemLabel" : "Contract",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a13775748_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "values",
+                  "dataItems" : [ "id614412261" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "categories",
+                  "dataItems" : [ "id1318841945" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "color",
+                  "dataItems" : [ "id130760007" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "borderColor" : "customColor808080",
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : true
+              }, {
+                "id" : "colorPalette",
+                "value" : "colorPalette0"
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016a138434f7_00000000",
+          "style" : {
+            "width" : "51.22650635710337%",
+            "height" : "44.581659603218476%",
+            "left" : "6.978993919292426%",
+            "top" : "14.126896382286102%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016a138434f7_00000000",
+              "visId" : "com.ibm.vis.rave2bundlestackedcolumn",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Top churn reasons by contract (Churn: Yes)\" aria-labelledby=\"model0000016a138434f7_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model0000016a138434f7_00000000Title\" contenteditable=\"true\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"customColor2A2A2A\">Top churn reasons by contract (Churn: Yes)</span><br></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Top churn reasons by contract (Churn: Yes)"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model00000169a64ede7e_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_705158531",
+                    "itemId" : "Telco_Churn_3.Churn_Reason",
+                    "itemLabel" : "Churn Reason",
+                    "selection" : [ {
+                      "operation" : "keep",
+                      "topBottom" : {
+                        "type" : "topcount",
+                        "value" : 5
+                      },
+                      "context" : [ {
+                        "itemId" : "Telco_Churn.Count_"
+                      } ]
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_396394218",
+                    "itemId" : "Telco_Churn_3.Count_",
+                    "itemLabel" : "Count",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id130760007",
+                    "itemId" : "Telco_Churn_2.Contract",
+                    "itemLabel" : "Contract",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016a138484ca_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id_705158531" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_396394218" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "color",
+                  "dataItems" : [ "id130760007" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "borderColor" : "customColor808080",
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "widget.legend.position",
+                "value" : "bottom"
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.title.visible",
+                "value" : true
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : true
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016a2248db5d_00000000",
+          "style" : {
+            "top" : "24.371090470903628%",
+            "left" : "45.033112582781456%",
+            "width" : "18.011059602649006%",
+            "height" : "21.696510460142672%"
+          },
+          "type" : "group",
+          "relatedLayouts" : "",
+          "items" : [ {
+            "id" : "model0000016a21beebdf_00000000",
+            "from" : "model0000016a1350b46e_00000000",
+            "style" : {
+              "width" : "99.9878676470588%",
+              "height" : "100.15380434782608%",
+              "left" : "0%",
+              "top" : "0%",
+              "transform" : "rotate(0deg)",
+              "-webkit-transform" : "rotate(0deg)"
+            },
+            "type" : "widget",
+            "relatedLayouts" : "",
+            "features" : {
+              "SelectionRouter" : {
+                "routerPlugins" : {
+                  "RouteToParameter" : {
+                    "supportsUseCodes" : false,
+                    "supportsCategoryExtraction" : false,
+                    "parameterValueOrList" : null,
+                    "useCodes" : false,
+                    "singleValue" : false,
+                    "categoryToExtract" : null,
+                    "isEnabled" : true
+                  }
+                },
+                "pluginUpgrader" : {
+                  "extId" : "_"
+                }
+              },
+              "Models_internal" : {
+                "id" : "model0000016a21beebdf_00000000",
+                "type" : "shape",
+                "name" : "Sticky note 1",
+                "content" : "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" class=\"staticContent border-transparent fill-customColorF5CE22\" height=\"100%\" width=\"100%\" preserveAspectRatio=\"none\" viewBox=\"0 0 32 32\"><path xmlns=\"http://www.w3.org/2000/svg\" d=\"M18.8 0c-.2 0-.4.1-.6.2-.2.2-.4.4-.4.8 0 .3 0 .6.2.9 0 .1.1.1.1.2 0 0 0 .1.1.1l.1.1.1.1.1.1h.1c.1 0 .1.1.2.1.2.1.4.1.6.1.2 0 .4-.1.6-.2.4-.4.4-1.2 0-1.8-.3-.4-.7-.7-1.2-.7zm-1.884 1.26c-.272-.01-.516.065-.816.14-.9.5-1.2 1.6-.7 2.6s1.6 1.4 2.5 1c.6-.3.9-.9.9-1.6-.3.2-.8.6-1.3.6-.4 0-.7-.2-.9-.6-.2-.3-.3-.7-.2-.9.1-.4.4-.8.8-1.1v-.1a1.347 1.347 0 0 0-.284-.04zm.484.84c-.1.2-.3.4-.3.5v.1c0 .1 0 .2.1.3.1.2.3.3.4.3h.1c.1 0 .3-.1.5-.2l.1-.1c-.3-.2-.5-.4-.7-.6-.1-.1-.1-.2-.2-.3zm12.7.3l-9.5.2c-.1.2-.1.3-.3.4h-.2c0 .1-.1.1-.2.1v.4h.2v-.1l9.1-.2.2 26.5c-6 .2-12.9.2-18 .3-3.8 0-6.8 0-8 .1-.4-4.6-.7-22.3-.7-26.4l11.7-.1v-.9l-12.6.2v.4c0 1.3 0 5.5.1 10.3-.2 6.9-.3 17.3-.3 18.4 3.9 0 13.5-.9 20.1-1.3 2.8 0 5.6-.1 8.3-.2h.4l-.3-28.1z\" vector-effect=\"non-scaling-stroke\"/></svg>",
+                "fillColor" : "customColorDF7700",
+                "borderColor" : "transparent",
+                "visTypeLocked" : true,
+                "subType" : "shapesStickynote1"
+              }
+            }
+          }, {
+            "id" : "model0000016a21beebdc_00000000",
+            "from" : "model0000016a13656f2a_00000000",
+            "style" : {
+              "width" : "81.62389705882353%",
+              "height" : "82.8983695652174%",
+              "left" : "11.029411764705882%",
+              "top" : "11.956521739130435%",
+              "transform" : "rotate(0deg)",
+              "-webkit-transform" : "rotate(0deg)"
+            },
+            "type" : "widget",
+            "relatedLayouts" : "",
+            "features" : {
+              "SelectionRouter" : {
+                "routerPlugins" : {
+                  "RouteToParameter" : {
+                    "supportsUseCodes" : false,
+                    "supportsCategoryExtraction" : false,
+                    "parameterValueOrList" : null,
+                    "useCodes" : false,
+                    "singleValue" : false,
+                    "categoryToExtract" : null,
+                    "isEnabled" : true
+                  }
+                },
+                "pluginUpgrader" : {
+                  "extId" : "_"
+                }
+              },
+              "Models_internal" : {
+                "id" : "model0000016a21beebdc_00000000",
+                "type" : "text",
+                "content" : {
+                  "translationTable" : {
+                    "Default" : "<div class=\"staticContent textFillNoScroll\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016a21beebdc_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 21px;\"><p><span class=\"customColor4B4B4B\">What is the primary reason for leaving for the customers on Month-to-month contracts?</span><br></p></span></div></div></div></div>"
+                  }
+                },
+                "isResponsive" : true,
+                "placeholder" : {
+                  "showIcon" : false,
+                  "text" : "Enter your text here"
+                },
+                "visTypeLocked" : true,
+                "name" : {
+                  "translationTable" : {
+                    "Default" : "What is the primary reason for leaving for the customers on Month-to-month contracts?"
+                  }
+                },
+                "borderRadius" : 5
+              }
+            }
+          } ]
+        }, {
+          "id" : "model0000016a2c817af8_00000000",
+          "style" : {
+            "top" : "56.98361250201621%",
+            "left" : "55.82781456953642%",
+            "width" : "29.0905298013245%",
+            "height" : "27.98943213004508%"
+          },
+          "type" : "group",
+          "relatedLayouts" : "",
+          "items" : [ {
+            "id" : "model0000016a2bc6c2d0_00000000",
+            "style" : {
+              "width" : "6.803348519362187%",
+              "height" : "99.88781512605041%",
+              "left" : "0%",
+              "top" : "0%",
+              "-webkit-transform" : "rotate( 270deg )",
+              "transform" : "rotate( 270deg )"
+            },
+            "type" : "widget",
+            "relatedLayouts" : "",
+            "clones" : 1,
+            "features" : {
+              "SelectionRouter" : {
+                "routerPlugins" : {
+                  "RouteToParameter" : {
+                    "supportsUseCodes" : false,
+                    "supportsCategoryExtraction" : false,
+                    "parameterValueOrList" : null,
+                    "useCodes" : false,
+                    "singleValue" : false,
+                    "categoryToExtract" : null,
+                    "isEnabled" : true
+                  }
+                },
+                "pluginUpgrader" : {
+                  "extId" : "_"
+                }
+              },
+              "Models_internal" : {
+                "id" : "model0000016a2bc6c2d0_00000000",
+                "type" : "shape",
+                "name" : "Triangle",
+                "content" : "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" class=\"staticContent border-transparent fill-color7\" height=\"100%\" width=\"100%\" preserveAspectRatio=\"none\" viewBox=\"0 0 100 100\"><path xmlns=\"http://www.w3.org/2000/svg\" vector-effect=\"non-scaling-stroke\" d=\"M50 0l50 100H0z\"/></svg>",
+                "fillColor" : "color7",
+                "borderColor" : "transparent",
+                "visTypeLocked" : true,
+                "subType" : "shapesTriangle"
+              }
+            }
+          }, {
+            "id" : "model0000016a2216e7a8_00000000",
+            "style" : {
+              "width" : "71.35922551252848%",
+              "height" : "74.65%",
+              "left" : "28.701594533029613%",
+              "top" : "18.907563025210084%"
+            },
+            "type" : "widget",
+            "relatedLayouts" : "",
+            "clones" : 1,
+            "features" : {
+              "SelectionRouter" : {
+                "routerPlugins" : {
+                  "RouteToParameter" : {
+                    "supportsUseCodes" : false,
+                    "supportsCategoryExtraction" : false,
+                    "parameterValueOrList" : null,
+                    "useCodes" : false,
+                    "singleValue" : false,
+                    "categoryToExtract" : null,
+                    "isEnabled" : true
+                  }
+                },
+                "pluginUpgrader" : {
+                  "extId" : "_"
+                }
+              },
+              "Models_internal" : {
+                "id" : "model0000016a2216e7a8_00000000",
+                "type" : "text",
+                "content" : {
+                  "translationTable" : {
+                    "Default" : "<div class=\"staticContent textFillNoScroll fill-color7\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016a2216e7a8_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 25px;\"><p>Month-to-month contracts had has the lowest satisfaction scores. We need to improve customer satisfaction.<br></p></span></div></div></div></div>"
+                  }
+                },
+                "isResponsive" : true,
+                "placeholder" : {
+                  "showIcon" : false,
+                  "text" : "Enter your text here"
+                },
+                "visTypeLocked" : true,
+                "name" : {
+                  "translationTable" : {
+                    "Default" : "Month-to-month contracts had has the lowest satisfaction scores. We need to improve customer satisfaction."
+                  }
+                },
+                "fillColor" : "color7",
+                "borderRadius" : 5
+              }
+            }
+          } ]
+        }, {
+          "id" : "model0000016a2c819161_00000000",
+          "style" : {
+            "top" : "10.072138287736491%",
+            "left" : "54.512045732952224%",
+            "width" : "29.898683135973865%",
+            "height" : "33.97422984438093%"
+          },
+          "type" : "group",
+          "relatedLayouts" : "",
+          "items" : [ {
+            "id" : "model0000016a22230353_00000000",
+            "from" : "model0000016a2216e7a8_00000000",
+            "style" : {
+              "width" : "65.5157697067987%",
+              "height" : "59.156065628063125%",
+              "left" : "34.484230293201314%",
+              "top" : "32.05016919818489%",
+              "transform" : "",
+              "-webkit-transform" : ""
+            },
+            "type" : "widget",
+            "relatedLayouts" : "",
+            "clones" : 0,
+            "features" : {
+              "SelectionRouter" : {
+                "routerPlugins" : {
+                  "RouteToParameter" : {
+                    "supportsUseCodes" : false,
+                    "supportsCategoryExtraction" : false,
+                    "parameterValueOrList" : null,
+                    "useCodes" : false,
+                    "singleValue" : false,
+                    "categoryToExtract" : null,
+                    "isEnabled" : true
+                  }
+                },
+                "pluginUpgrader" : {
+                  "extId" : "_"
+                }
+              },
+              "Models_internal" : {
+                "id" : "model0000016a22230353_00000000",
+                "type" : "text",
+                "content" : {
+                  "translationTable" : {
+                    "Default" : "<div class=\"staticContent textFillNoScroll fill-color7\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016a22230353_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 39px;\"><p>These are the three main reasons that customers gave for leaving us.<br></p></span></div></div></div></div>"
+                  }
+                },
+                "isResponsive" : true,
+                "placeholder" : {
+                  "showIcon" : false,
+                  "text" : "Enter your text here"
+                },
+                "visTypeLocked" : true,
+                "name" : {
+                  "translationTable" : {
+                    "Default" : "These are the three main reasons that customers gave for leaving us."
+                  }
+                },
+                "fillColor" : "color7",
+                "borderRadius" : 5
+              }
+            }
+          }, {
+            "id" : "model0000016a2bcc6641_00000000",
+            "from" : "model0000016a2bc6c2d0_00000000",
+            "style" : {
+              "width" : "7.212666979642354%",
+              "height" : "100%",
+              "left" : "0%",
+              "top" : "0%",
+              "-webkit-transform" : "rotate( 270deg )",
+              "transform" : "rotate( 270deg )"
+            },
+            "type" : "widget",
+            "relatedLayouts" : "",
+            "clones" : 0,
+            "features" : {
+              "SelectionRouter" : {
+                "routerPlugins" : {
+                  "RouteToParameter" : {
+                    "supportsUseCodes" : false,
+                    "supportsCategoryExtraction" : false,
+                    "parameterValueOrList" : null,
+                    "useCodes" : false,
+                    "singleValue" : false,
+                    "categoryToExtract" : null,
+                    "isEnabled" : true
+                  }
+                },
+                "pluginUpgrader" : {
+                  "extId" : "_"
+                }
+              },
+              "Models_internal" : {
+                "id" : "model0000016a2bcc6641_00000000",
+                "type" : "shape",
+                "name" : "Triangle",
+                "content" : "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" class=\"staticContent border-transparent fill-color7\" height=\"100%\" width=\"100%\" preserveAspectRatio=\"none\" viewBox=\"0 0 100 100\"><path xmlns=\"http://www.w3.org/2000/svg\" vector-effect=\"non-scaling-stroke\" d=\"M50 0l50 100H0z\"/></svg>",
+                "fillColor" : "color7",
+                "borderColor" : "transparent",
+                "visTypeLocked" : true,
+                "subType" : "shapesTriangle"
+              }
+            }
+          } ]
+        }, {
+          "id" : "model0000016a2c94bd4d_00000000",
+          "style" : {
+            "top" : "32.55328296787667%",
+            "left" : "42.01216141514649%",
+            "width" : "38.26236871199557%",
+            "height" : "24.294207972483264%"
+          },
+          "type" : "group",
+          "relatedLayouts" : "",
+          "items" : [ {
+            "id" : "model0000016a0e43c5b5_00000000",
+            "style" : {
+              "width" : "11.181688647777902%",
+              "height" : "82.04958360090409%",
+              "left" : "9.02962257983541%",
+              "top" : "11.124201712115774%",
+              "-webkit-transform" : "rotate(-90deg)",
+              "transform" : "rotate(-90deg)"
+            },
+            "type" : "widget",
+            "relatedLayouts" : "",
+            "features" : {
+              "SelectionRouter" : {
+                "routerPlugins" : {
+                  "RouteToParameter" : {
+                    "supportsUseCodes" : false,
+                    "supportsCategoryExtraction" : false,
+                    "parameterValueOrList" : null,
+                    "useCodes" : false,
+                    "singleValue" : false,
+                    "categoryToExtract" : null,
+                    "isEnabled" : true
+                  }
+                },
+                "pluginUpgrader" : {
+                  "extId" : "_"
+                }
+              },
+              "Models_internal" : {
+                "id" : "model0000016a0e43c5b5_00000000",
+                "type" : "shape",
+                "name" : "Triangle",
+                "content" : "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" class=\"staticContent fill-color7 border-color7\" height=\"100%\" width=\"100%\" preserveAspectRatio=\"none\" viewBox=\"0 0 100 100\"><path xmlns=\"http://www.w3.org/2000/svg\" vector-effect=\"non-scaling-stroke\" d=\"M50 0l50 100H0z\"/></svg>",
+                "fillColor" : "color7",
+                "borderColor" : "color7",
+                "visTypeLocked" : true,
+                "subType" : "shapesTriangle"
+              }
+            }
+          }, {
+            "id" : "model0000016a0e31e43b_00000000",
+            "style" : {
+              "width" : "71.25582184915835%",
+              "height" : "100%",
+              "left" : "28.7141998038766%",
+              "top" : "0%",
+              "opacity" : 1,
+              "transform" : "rotate(0deg)",
+              "-webkit-transform" : "rotate(0deg)"
+            },
+            "type" : "widget",
+            "relatedLayouts" : "",
+            "clones" : 1,
+            "features" : {
+              "SelectionRouter" : {
+                "routerPlugins" : {
+                  "RouteToParameter" : {
+                    "supportsUseCodes" : false,
+                    "supportsCategoryExtraction" : false,
+                    "parameterValueOrList" : null,
+                    "useCodes" : false,
+                    "singleValue" : false,
+                    "categoryToExtract" : null,
+                    "isEnabled" : true
+                  }
+                },
+                "pluginUpgrader" : {
+                  "extId" : "_"
+                }
+              },
+              "Models_internal" : {
+                "id" : "model0000016a0e31e43b_00000000",
+                "type" : "text",
+                "content" : {
+                  "translationTable" : {
+                    "Default" : "<div class=\"staticContent textFillNoScroll fill-color7 border-transparent\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016a0e31e43b_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 55px;\"><p>Month-to-month contract type has the highest churn. Why?<br></p></span></div></div></div></div>"
+                  }
+                },
+                "isResponsive" : true,
+                "placeholder" : {
+                  "showIcon" : false,
+                  "text" : "Enter your text here"
+                },
+                "visTypeLocked" : true,
+                "name" : {
+                  "translationTable" : {
+                    "Default" : "Month-to-month contract type has the highest churn. Why?"
+                  }
+                },
+                "fillColor" : "color7",
+                "borderColor" : "transparent",
+                "borderRadius" : 5
+              }
+            }
+          } ]
+        }, {
+          "id" : "model0000016a1350b46e_00000000",
+          "style" : {
+            "width" : "16.048543046357615%",
+            "height" : "19.932490902048233%",
+            "left" : "60%",
+            "top" : "50.0372630441258%",
+            "transform" : "rotate( 0deg )",
+            "-webkit-transform" : "rotate( 0deg )"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016a1350b46e_00000000",
+              "type" : "shape",
+              "name" : "Sticky note 1",
+              "content" : "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" class=\"staticContent border-transparent fill-color6\" height=\"100%\" width=\"100%\" preserveAspectRatio=\"none\" viewBox=\"0 0 32 32\"><path xmlns=\"http://www.w3.org/2000/svg\" d=\"M18.8 0c-.2 0-.4.1-.6.2-.2.2-.4.4-.4.8 0 .3 0 .6.2.9 0 .1.1.1.1.2 0 0 0 .1.1.1l.1.1.1.1.1.1h.1c.1 0 .1.1.2.1.2.1.4.1.6.1.2 0 .4-.1.6-.2.4-.4.4-1.2 0-1.8-.3-.4-.7-.7-1.2-.7zm-1.884 1.26c-.272-.01-.516.065-.816.14-.9.5-1.2 1.6-.7 2.6s1.6 1.4 2.5 1c.6-.3.9-.9.9-1.6-.3.2-.8.6-1.3.6-.4 0-.7-.2-.9-.6-.2-.3-.3-.7-.2-.9.1-.4.4-.8.8-1.1v-.1a1.347 1.347 0 0 0-.284-.04zm.484.84c-.1.2-.3.4-.3.5v.1c0 .1 0 .2.1.3.1.2.3.3.4.3h.1c.1 0 .3-.1.5-.2l.1-.1c-.3-.2-.5-.4-.7-.6-.1-.1-.1-.2-.2-.3zm12.7.3l-9.5.2c-.1.2-.1.3-.3.4h-.2c0 .1-.1.1-.2.1v.4h.2v-.1l9.1-.2.2 26.5c-6 .2-12.9.2-18 .3-3.8 0-6.8 0-8 .1-.4-4.6-.7-22.3-.7-26.4l11.7-.1v-.9l-12.6.2v.4c0 1.3 0 5.5.1 10.3-.2 6.9-.3 17.3-.3 18.4 3.9 0 13.5-.9 20.1-1.3 2.8 0 5.6-.1 8.3-.2h.4l-.3-28.1z\" vector-effect=\"non-scaling-stroke\"/></svg>",
+              "fillColor" : "customColorDF7700",
+              "borderColor" : "transparent",
+              "visTypeLocked" : true,
+              "subType" : "shapesStickynote1"
+            }
+          }
+        }, {
+          "id" : "model0000016a13656f2a_00000000",
+          "style" : {
+            "width" : "14.020993377483444%",
+            "height" : "18.368620396130293%",
+            "left" : "60.99337748344371%",
+            "top" : "51.56781461959318%",
+            "transform" : "rotate( 0deg )",
+            "-webkit-transform" : "rotate( 0deg )"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016a13656f2a_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016a13656f2a_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 24px;\"><p>Does customer satisfaction score have an impact on this result?<br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Does customer satisfaction score have an impact on this result?"
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ]
+    }, {
+      "id" : "model00000169bac9a3b3_00000000",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Body 2"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model00000169bac9a3b4_00000000",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model00000169bac9a3b5_00000000",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "title_34a244ad-c030-4558-bc90-8671773f87e4",
+          "style" : {
+            "width" : "100%",
+            "height" : "10.292608962553714%",
+            "top" : "0%",
+            "left" : "0%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "title_34a244ad-c030-4558-bc90-8671773f87e4",
+              "type" : "text",
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your title here"
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-customColorDFDFDF border-customColor808080\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"title_34a244ad-c030-4558-bc90-8671773f87e4Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 55px;\"><p style=\"text-align: center;\"><span style=\"\"><span style=\"\">Which <span class=\"customColor002D9C\">Zip Codes</span>&nbsp;have the highest churn?</span></span><span style=\"\"></span><br></p></span></div></div></div></div>"
+                }
+              },
+              "defaults" : {
+                "justifyCenter" : true,
+                "color" : "responsiveColor"
+              },
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Which Zip Codes have the highest churn?"
+                }
+              },
+              "fillColor" : "customColorDFDFDF",
+              "borderColor" : "customColor808080",
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model00000169bacf30ac_00000000",
+          "style" : {
+            "width" : "31.999128919860627%",
+            "height" : "80%",
+            "left" : "34.059233449477354%",
+            "top" : "13.5%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES" ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000169bacf30ac_00000000",
+              "visId" : "com.ibm.vis.rave2bundletiledmap",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Top 10 Zip Codes (Right-click to drill through)\" aria-labelledby=\"model00000169bacf30ac_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model00000169bacf30ac_00000000Title\" contenteditable=\"true\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"customColor2A2A2A\" style=\"font-size: 18px;\">Top 10 Zip Codes (</span><span class=\"customColor2A2A2A\" style=\"font-size: 18px;\">Right</span><span class=\"customColor2A2A2A\" style=\"font-size: 18px;\">-click to drill through)</span><span style=\"font-size: 18px;\" class=\"customColor2A2A2A\">﻿</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Top 10 Zip Codes (Right-click to drill through)"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model00000169a64ede7e_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_83376530",
+                    "itemId" : "Telco_Churn_1.Country",
+                    "itemLabel" : "Country",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id875045910",
+                    "itemId" : "Telco_Churn_1.State_",
+                    "itemLabel" : "State",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id1951710355",
+                    "itemId" : "Telco_Churn_1.Zip_Code",
+                    "itemLabel" : "Zip Code",
+                    "selection" : [ {
+                      "operation" : "keep",
+                      "topBottom" : {
+                        "type" : "topcount",
+                        "value" : 10
+                      },
+                      "context" : [ {
+                        "itemId" : "Telco_Churn.Count_"
+                      } ]
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id412952408",
+                    "itemId" : "Telco_Churn_1.Count_",
+                    "itemLabel" : "Count",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000169c97c640a_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "locations",
+                  "dataItems" : [ "id_83376530", "id875045910", "id1951710355" ],
+                  "layerId" : "data.region"
+                }, {
+                  "name" : "locationColor",
+                  "dataItems" : [ "id412952408" ],
+                  "layerId" : "data.region"
+                } ],
+                "layers" : [ {
+                  "type" : "data.point",
+                  "id" : "data.point",
+                  "dataViewId" : "model00000169baf6f8dc_00000001"
+                }, {
+                  "type" : "data.region",
+                  "id" : "data.region",
+                  "dataViewId" : "model00000169c97c640a_00000001"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "map.style.2",
+                "value" : "streets"
+              }, {
+                "id" : "map.style.url",
+                "value" : "mapbox://styles/ibmrave/cke8fq5tw50eo19l44pdkgyoo"
+              }, {
+                "id" : "interactivityState",
+                "value" : {
+                  "svc" : 1,
+                  "sub" : [ {
+                    "i" : 0,
+                    "s" : {
+                      "version" : 1,
+                      "boundingBox" : [ [ -117.70493782253726, 32.693083237566015 ], [ -116.78987299777015, 33.739266865832874 ] ],
+                      "pitch" : 0,
+                      "bearing" : 0
+                    }
+                  } ],
+                  "ltc" : null,
+                  "lts" : null,
+                  "ltid" : "GridLayouter"
+                }
+              }, {
+                "id" : "contColorPalette_data.region",
+                "value" : "colorPalette6"
+              }, {
+                "id" : "region.transparency",
+                "value" : 0
+              }, {
+                "id" : "contColorPalette_data.point",
+                "value" : "colorPalette5"
+              }, {
+                "id" : "point.transparency",
+                "value" : 0.06
+              }, {
+                "id" : "contColorPalette_data.latlong",
+                "value" : "colorPalette0"
+              }, {
+                "id" : "latLong.transparency",
+                "value" : 0.1
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "borderColor" : "color2",
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model00000169c55afd47_00000000",
+          "style" : {
+            "width" : "32%",
+            "height" : "80%",
+            "left" : "0%",
+            "top" : "13.5%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000169c55afd47_00000000",
+              "visId" : "JQGrid",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"All Customers Sorted by Highest Churn\" aria-labelledby=\"model00000169c55afd47_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model00000169c55afd47_00000000Title\" contenteditable=\"true\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"customColor2A2A2A\" style=\"font-size: 18px;\">All Customers Sorted by Highest Churn</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "All Customers Sorted by Highest Churn"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model00000169a64ede7e_00000001",
+                  "dataItems" : [ {
+                    "id" : "id22532820",
+                    "itemId" : "Telco_Churn_1.Zip_Code",
+                    "itemLabel" : "Zip Code",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_1078025104",
+                    "itemId" : "Telco_Churn_1.Count_",
+                    "itemLabel" : "Count",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000169c55b1451_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "grid_cols",
+                  "dataItems" : [ "id22532820", "id_1078025104" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "hideSummaries",
+                "value" : true
+              }, {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "borderColor" : "color2",
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model00000169ca3dae32_00000000",
+          "style" : {
+            "width" : "31.906077348066304%",
+            "height" : "80%",
+            "left" : "68.0939226519337%",
+            "top" : "13.505217925107427%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "properties" : {
+            "datagrid.viewOption" : "projectedAggregated"
+          },
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES" ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000169ca3dae32_00000000",
+              "visId" : "com.ibm.vis.rave2bundlebar",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Churn Reason\" aria-labelledby=\"model00000169ca3dae32_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model00000169ca3dae32_00000000Title\" contenteditable=\"true\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"customColor2A2A2A\" style=\"font-size: 18px;\">Churn Reason</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Churn Reason"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model00000169a64ede7e_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_705158531",
+                    "itemId" : "Telco_Churn_3.Churn_Reason",
+                    "itemLabel" : "Churn Reason",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_396394218",
+                    "itemId" : "Telco_Churn_3.Count_",
+                    "itemLabel" : "Count",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "desc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000169ca3dae31_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id_705158531" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_396394218" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "localFilters" : [ {
+                "id" : "Telco_Churn_3.Churn_Label",
+                "columnId" : "Telco_Churn_3.Churn_Label",
+                "values" : [ {
+                  "d" : "Yes",
+                  "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "bar.relativePadding",
+                "value" : 0.1
+              }, {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : true
+              }, {
+                "id" : "effect.entry.bar.type",
+                "value" : "grow"
+              }, {
+                "id" : "effect.entry.bar.stagger",
+                "value" : true
+              }, {
+                "id" : "colorPalette",
+                "value" : "colorPalette0"
+              } ],
+              "borderColor" : "color2",
+              "savedPrompts" : null
+            }
+          }
+        } ]
+      } ]
+    }, {
+      "id" : "model00000169a6504b09_00000000",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Conclusion"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model00000169a6504b09_00000001",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model00000169a6504b0a_00000000",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model00000169a6a2f420_00000000",
+          "from" : "model00000169a65f6bb3_00000000",
+          "style" : {
+            "width" : "100%",
+            "height" : "100%",
+            "left" : "0%",
+            "top" : "0%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000169a6a2f420_00000000",
+              "type" : "image",
+              "imageLink" : "https://public.dhe.ibm.com/software/data/sw-library/cognos/mobile/images/Telco_churn2.png",
+              "altText" : {
+                "translationTable" : { }
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : { }
+              }
+            }
+          }
+        }, {
+          "id" : "model00000169a6a9eb53_00000000",
+          "from" : "model00000169a687e7b1_00000000",
+          "style" : {
+            "width" : "100%",
+            "height" : "20%",
+            "top" : "0%",
+            "left" : "0%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000169a6a9eb53_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model00000169a6a9eb53_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 106px;\"><p style=\"text-align: center;\"><span class=\"customColor696969\">What should we focus on next quarter?</span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "What should we focus on next quarter?"
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model00000169c0eed97c_00000000",
+          "style" : {
+            "width" : "90.38940397350993%",
+            "height" : "16.04674025018396%",
+            "left" : "4.8344370860927155%",
+            "top" : "19.543782192788814%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000169c0eed97c_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model00000169c0eed97c_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 98px;\"><p style=\"text-align: center;\"><span class=\"customColor2A2A2A\">﻿</span><span class=\"customColor2A2A2A\">Conclusions:</span></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Conclusions:"
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model00000169c4a115e9_00000000",
+          "style" : {
+            "width" : "66.81298489179257%",
+            "height" : "9.632049362551609%",
+            "left" : "16.077991016741528%",
+            "top" : "39.10893335148133%",
+            "opacity" : 1
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000169c4a115e9_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-transparent\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model00000169c4a115e9_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 46px;\"><p style=\"text-align: center;\"><span class=\"customColor2A2A2A\">We should target the main reasons for leaving...</span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "We should target the main reasons for leaving..."
+                }
+              },
+              "fillColor" : "transparent",
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model00000169c4a354c8_00000000",
+          "style" : {
+            "width" : "97.45100040832993%",
+            "height" : "11.087337235152672%",
+            "left" : "0.8166598611678236%",
+            "top" : "53.89955083707636%",
+            "opacity" : 1
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000169c4a354c8_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-transparent\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model00000169c4a354c8_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 45px;\"><p style=\"text-align: center;\"><span class=\"customColor2A2A2A\">...and focus on the contracts and locations with the highest churn value.</span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "...and focus on the contracts and locations with the highest churn value."
+                }
+              },
+              "fillColor" : "transparent",
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ]
+    } ]
+  },
+  "features" : {
+    "DataSources" : [ {
+      "id" : "model00000169a64ede7e_00000001",
+      "assetId" : "i3E6CA9D7C7ED4997A903A800C4FA1F14",
+      "type" : "module",
+      "name" : "Telco customer churn",
+      "shaping" : {
+        "references" : { },
+        "embeddedModuleUpToDate" : false
+      }
+    } ],
+    "MetadataLoader" : {
+      "metadataSubsetIds" : {
+        "model00000169a64ede7e_00000001" : [ "Telco_Churn_3.Churn_Reason", "Telco_Churn.Gender", "Telco_Churn_2.Phone_Service", "Telco_Churn_2.Contract", "Telco_Churn.Customer_ID", "PQ_Churn", "i_Churn", "Telco_Churn_3.Churn_Value", "Telco_Churn_2.Count_", "Telco_Churn_3.Churn_Label", "Telco_Churn_3.Satisfaction_Score", "Telco_Churn_3.Count_", "Telco_Churn.Count_", "Telco_Churn_1.Country", "Telco_Churn_1.State_", "Telco_Churn_1.Zip_Code", "Telco_Churn_1.Count_" ]
+      }
+    },
+    "ContentStoreReferences" : [ {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Telecommunications']/folder[@name='Data']/module[@name='Telco customer churn']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FTelecommunications%2FData%2FTelco%2Bcustomer%2Bchurn"
+            },
+            "smarts_modules" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/i3E6CA9D7C7ED4997A903A800C4FA1F14/smarts_modules"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/objects/i3E6CA9D7C7ED4997A903A800C4FA1F14"
+            }
+          }
+        },
+        "id" : "i3E6CA9D7C7ED4997A903A800C4FA1F14",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E/items"
+              }
+            }
+          },
+          "id" : "i17701C0C8B5C4A64ABE884168FF9973E",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD/items"
+              }
+            }
+          },
+          "id" : "iC06CB3E847294181AA38AFB29437FCDD",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F/items"
+              }
+            }
+          },
+          "id" : "i724413B30E824B5E8CE060957233674F",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iB04228A5F7064F2782321A695D72B669"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iB04228A5F7064F2782321A695D72B669/items"
+              }
+            }
+          },
+          "id" : "iB04228A5F7064F2782321A695D72B669",
+          "type" : "folder",
+          "defaultName" : "Telecommunications"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i155C8E5B819348F4BCF23A17856637D9"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i155C8E5B819348F4BCF23A17856637D9/items"
+              }
+            }
+          },
+          "id" : "i155C8E5B819348F4BCF23A17856637D9",
+          "type" : "folder",
+          "defaultName" : "Data"
+        } ],
+        "type" : "module",
+        "defaultName" : "Telco customer churn"
+      } ],
+      "name" : {
+        "en-us" : "i76CD5F49CBA44B0E8403A39DB4BD835D"
+      }
+    }, {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Telecommunications']/folder[@name='Reports']/report[@name='Customer churn information by zip code']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.report+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FTelecommunications%2FReports%2FCustomer%2Bchurn%2Binformation%2Bby%2Bzip%2Bcode"
+            },
+            "versions" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/i81E0C07441454257AF6A7F2B32E1B13D/versions"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.report+json",
+              "url" : "/bi/v1/objects/i81E0C07441454257AF6A7F2B32E1B13D"
+            },
+            "histories" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/i81E0C07441454257AF6A7F2B32E1B13D/histories"
+            }
+          }
+        },
+        "id" : "i81E0C07441454257AF6A7F2B32E1B13D",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E/items"
+              }
+            }
+          },
+          "id" : "i17701C0C8B5C4A64ABE884168FF9973E",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD/items"
+              }
+            }
+          },
+          "id" : "iC06CB3E847294181AA38AFB29437FCDD",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F/items"
+              }
+            }
+          },
+          "id" : "i724413B30E824B5E8CE060957233674F",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iB04228A5F7064F2782321A695D72B669"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iB04228A5F7064F2782321A695D72B669/items"
+              }
+            }
+          },
+          "id" : "iB04228A5F7064F2782321A695D72B669",
+          "type" : "folder",
+          "defaultName" : "Telecommunications"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iC53BFFB441DE4D7BB4C9BCA31AD5C860"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iC53BFFB441DE4D7BB4C9BCA31AD5C860/items"
+              }
+            }
+          },
+          "id" : "iC53BFFB441DE4D7BB4C9BCA31AD5C860",
+          "type" : "folder",
+          "defaultName" : "Reports"
+        } ],
+        "type" : "report",
+        "defaultName" : "Customer churn information by zip code"
+      } ],
+      "name" : {
+        "en-us" : "i7962AE2024F04339BE40DB594F0156B3"
+      }
+    } ],
+    "Parameters" : {
+      "params" : { }
+    },
+    "LayoutSets" : {
+      "layoutSetList" : [ ],
+      "activeLayoutSets" : { }
+    },
+    "Bookmarks" : {
+      "bookmarkList" : [ ],
+      "activeBookmarks" : { }
+    },
+    "FilterDockRenderInfo" : {
+      "renderItemInfoMap" : {
+        "{\"origin\":\"filter\",\"sourceId\":\"model00000169a64ede7e_00000001\",\"scope\":\"model00000169a64e8776_00000001\",\"huns\":[\"Telco_Churn.Gender\"]}" : { },
+        "{\"origin\":\"filter\",\"sourceId\":\"model00000169a64ede7e_00000001\",\"scope\":\"model00000169a64e8776_00000001\",\"huns\":[\"Telco_Churn_2.Phone_Service\"]}" : { }
+      }
+    },
+    "LocalDataStore" : {
+      "cacheTableRowLimit" : 300000,
+      "cacheTableOverallSizeLimit" : 100000000,
+      "dataStoreDefinitions" : [ {
+        "isEnabled" : true,
+        "instanceNumber" : 1,
+        "id" : "id1781976421",
+        "dataSourceId" : "model00000169a64ede7e_00000001",
+        "columns" : [ {
+          "columnId" : "Telco_Churn.Customer_ID",
+          "aggregation" : "count",
+          "type" : "fact"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ ],
+          "localFilterSpecList" : [ ]
+        },
+        "calculations" : [ ]
+      }, {
+        "isEnabled" : true,
+        "instanceNumber" : 2,
+        "id" : "id1781976422",
+        "dataSourceId" : "model00000169a64ede7e_00000001",
+        "columns" : [ {
+          "columnId" : "Telco_Churn_3.Churn_Value",
+          "aggregation" : "sum",
+          "type" : "fact"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ ],
+          "localFilterSpecList" : [ ]
+        },
+        "calculations" : [ ]
+      }, {
+        "isEnabled" : true,
+        "instanceNumber" : 3,
+        "id" : "id1240513946",
+        "dataSourceId" : "model00000169a64ede7e_00000001",
+        "columns" : [ {
+          "columnId" : "Telco_Churn_2.Contract",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Satisfaction_Score",
+          "aggregation" : "avg",
+          "type" : "fact"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ {
+            "id" : "Telco_Churn_3.Churn_Label",
+            "contentType" : "widget.live",
+            "dataSourceId" : "model00000169a64ede7e_00000001",
+            "valueList" : [ {
+              "value" : "Telco_Churn_3.Churn_Label->[Yes]",
+              "label" : "Yes"
+            } ],
+            "exclude" : false,
+            "columnId" : "Telco_Churn_3.Churn_Label"
+          } ],
+          "localFilterSpecList" : [ {
+            "id" : "Telco_Churn_3.Churn_Label",
+            "columnId" : "Telco_Churn_3.Churn_Label",
+            "values" : [ {
+              "d" : "Yes",
+              "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+            } ],
+            "excludedValues" : [ ],
+            "operator" : "in",
+            "type" : null,
+            "isMissing" : false,
+            "readOnly" : false
+          } ]
+        },
+        "calculations" : [ ]
+      }, {
+        "isEnabled" : true,
+        "instanceNumber" : 4,
+        "id" : "id_309287499",
+        "dataSourceId" : "model00000169a64ede7e_00000001",
+        "columns" : [ {
+          "columnId" : "Telco_Churn_1.Count_",
+          "aggregation" : "count",
+          "type" : "fact"
+        }, {
+          "columnId" : "Telco_Churn_1.Zip_Code",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Churn_Reason",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Telco_Churn_3.Count_",
+          "aggregation" : "count",
+          "type" : "fact"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ {
+            "id" : "Telco_Churn_3.Churn_Label",
+            "contentType" : "widget.live",
+            "dataSourceId" : "model00000169a64ede7e_00000001",
+            "valueList" : [ {
+              "value" : "Telco_Churn_3.Churn_Label->[Yes]",
+              "label" : "Yes"
+            } ],
+            "exclude" : false,
+            "columnId" : "Telco_Churn_3.Churn_Label"
+          } ],
+          "localFilterSpecList" : [ {
+            "id" : "Telco_Churn_3.Churn_Label",
+            "columnId" : "Telco_Churn_3.Churn_Label",
+            "values" : [ {
+              "d" : "Yes",
+              "u" : "Telco_Churn_3.Churn_Label->[Yes]"
+            } ],
+            "excludedValues" : [ ],
+            "operator" : "in",
+            "type" : null,
+            "isMissing" : false,
+            "readOnly" : false
+          } ]
+        },
+        "calculations" : [ ]
+      } ],
+      "tableInstanceCounter" : 5,
+      "autogenerateOnSave" : true
+    }
+  }
+}

@@ -1,0 +1,1503 @@
+{
+  "container" : "C",
+  "calculation" : [ {
+    "identifier" : "i_Churn",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "_round ((aggregate ( Telco_Churn_3.Churn_Value )) / (aggregate( Telco_Churn_3.Count_ ))*100,1)",
+    "nullable" : false,
+    "datatype" : "DOUBLE",
+    "highlevelDatatype" : "decimal",
+    "usage" : "fact",
+    "regularAggregate" : "calculated",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"6.0\"}"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "label" : "% Churn"
+  }, {
+    "identifier" : "PQ_Churn",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "20.1",
+    "nullable" : false,
+    "datatype" : "DECIMAL(3,1)",
+    "highlevelDatatype" : "decimal",
+    "usage" : "fact",
+    "regularAggregate" : "calculated",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "label" : "PQ Churn"
+  } ],
+  "identifier" : "C_Telco_Customer_Churn",
+  "propertyOverride" : [ "refActiveParameterValueSet", "property._MUI_diagramZoomAndPan" ],
+  "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
+  "expressionLocale" : "en-us",
+  "label" : "Telco customer churn",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M1",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Telecommunications']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Telco_customer_churn_demographics.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i52F4DFF7699042ED8B5043D4D77853EB",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i173250C872EF49F4BD26B278F06519CF",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i8BDF52D1806F44CB93687D452A5B1DC4",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i391D5F94969C4915AF6782AF128055F8",
+      "defaultName" : "Telecommunications"
+    }, {
+      "storeID" : "i6B5AA0AB3FF2448BBF41831EF61365BF",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iD53D070293D943FCBC598A9876BE88F5",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M2",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Telecommunications']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Telco_customer_churn_location.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i77D95A93A5B944D59C60E64487A038E2",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i173250C872EF49F4BD26B278F06519CF",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i8BDF52D1806F44CB93687D452A5B1DC4",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i391D5F94969C4915AF6782AF128055F8",
+      "defaultName" : "Telecommunications"
+    }, {
+      "storeID" : "i6B5AA0AB3FF2448BBF41831EF61365BF",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iD53D070293D943FCBC598A9876BE88F5",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M3",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Telecommunications']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Telco_customer_churn_population.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iA6CA0EA78EBB475E9EFBEC6EFEC05A05",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i173250C872EF49F4BD26B278F06519CF",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i8BDF52D1806F44CB93687D452A5B1DC4",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i391D5F94969C4915AF6782AF128055F8",
+      "defaultName" : "Telecommunications"
+    }, {
+      "storeID" : "i6B5AA0AB3FF2448BBF41831EF61365BF",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iD53D070293D943FCBC598A9876BE88F5",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M4",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Telecommunications']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Telco_customer_churn_services.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iCE22C8D7DE3749F4A244EF0B216F9741",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i173250C872EF49F4BD26B278F06519CF",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i8BDF52D1806F44CB93687D452A5B1DC4",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i391D5F94969C4915AF6782AF128055F8",
+      "defaultName" : "Telecommunications"
+    }, {
+      "storeID" : "i6B5AA0AB3FF2448BBF41831EF61365BF",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iD53D070293D943FCBC598A9876BE88F5",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M5",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Telecommunications']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Telco_customer_churn_status.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iB5C96D4F7C97499A8F676C3D55BC5C5B",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i173250C872EF49F4BD26B278F06519CF",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i8BDF52D1806F44CB93687D452A5B1DC4",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i391D5F94969C4915AF6782AF128055F8",
+      "defaultName" : "Telecommunications"
+    }, {
+      "storeID" : "i6B5AA0AB3FF2448BBF41831EF61365BF",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iD53D070293D943FCBC598A9876BE88F5",
+      "defaultName" : "Source files"
+    } ]
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "RESERVED_DefaultParameterValueSet",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "Telco_Churn",
+    "ref" : [ "M1.Telco_Churn" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Customer_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Customer_ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Customer ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Count_",
+        "expression" : "Count_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Count"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Gender",
+        "expression" : "Gender",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Gender"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Age",
+        "expression" : "Age",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Age"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Under_30",
+        "expression" : "Under_30",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Under 30"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Senior_Citizen",
+        "expression" : "Senior_Citizen",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Senior Citizen"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Married",
+        "expression" : "Married",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Married"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Dependents",
+        "expression" : "Dependents",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Dependents"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Number_of_Dependents",
+        "expression" : "Number_of_Dependents",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Number of Dependents"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":451.7142468986932,\"y\":226.1539542091674}"
+    } ],
+    "label" : "Demographics"
+  }, {
+    "identifier" : "Telco_Churn_1",
+    "ref" : [ "M2.Telco_Churn" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Location_ID",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Location_ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Location ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Customer_ID",
+        "expression" : "Customer_ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Customer ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Count_",
+        "expression" : "Count_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "count",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Count"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Country",
+        "expression" : "Country",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Country",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCountry",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "State_",
+        "expression" : "State_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "State",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCounty",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "City",
+        "expression" : "City",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "City",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Zip_Code",
+        "expression" : "Zip_Code",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Zip Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cPostalCode",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Lat_Long",
+        "expression" : "Lat_Long",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Lat Long",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cPosition",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Latitude",
+        "expression" : "Latitude",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"decimalSize\":6}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Latitude",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cLatitude",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Longitude",
+        "expression" : "Longitude",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"decimalSize\":6}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Longitude",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cLongitude",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":459.66629645141484,\"y\":426.9727488484739}"
+    } ],
+    "label" : "Location"
+  }, {
+    "identifier" : "Population",
+    "ref" : [ "M3.Population" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ID",
+        "expression" : "ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Zip_Code",
+        "expression" : "Zip_Code",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Zip Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cPostalCode",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Population",
+        "expression" : "Population",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"true\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Population"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":463.417828342534,\"y\":532.8254995981861}"
+    } ],
+    "label" : "Population"
+  }, {
+    "identifier" : "Telco_Churn_2",
+    "ref" : [ "M4.Telco_Churn" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Service_ID",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Service_ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Service ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Customer_ID",
+        "expression" : "Customer_ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Customer ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Count_",
+        "expression" : "Count_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "count",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Count"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter",
+        "expression" : "Quarter",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Referred_a_Friend",
+        "expression" : "Referred_a_Friend",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Referred a Friend"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Number_of_Referrals",
+        "expression" : "Number_of_Referrals",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Number of Referrals"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Tenure_in_Months",
+        "propertyOverride" : [ "format", "property._MUI_format", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "Tenure_in_Months",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Tenure in Months"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Offer",
+        "expression" : "Offer",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Offer"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Phone_Service",
+        "expression" : "Phone_Service",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Phone Service"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Avg_Monthly_Long_Distance_Charges",
+        "propertyOverride" : [ "format", "property._MUI_format" ],
+        "expression" : "Avg_Monthly_Long_Distance_Charges",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Avg Monthly Long Distance Charges"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Multiple_Lines",
+        "expression" : "Multiple_Lines",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Multiple Lines"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Internet_Service",
+        "expression" : "Internet_Service",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Internet Service"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Internet_Type",
+        "expression" : "Internet_Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Internet Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Avg_Monthly_GB_Download",
+        "expression" : "Avg_Monthly_GB_Download",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Avg Monthly GB Download"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Online_Security",
+        "expression" : "Online_Security",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Online Security"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Online_Backup",
+        "expression" : "Online_Backup",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Online Backup"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Device_Protection_Plan",
+        "expression" : "Device_Protection_Plan",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Device Protection Plan"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Premium_Tech_Support",
+        "expression" : "Premium_Tech_Support",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Premium Tech Support"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Streaming_TV",
+        "expression" : "Streaming_TV",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Streaming TV"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Streaming_Movies",
+        "expression" : "Streaming_Movies",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Streaming Movies"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Streaming_Music",
+        "expression" : "Streaming_Music",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Streaming Music"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Unlimited_Data",
+        "expression" : "Unlimited_Data",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Unlimited Data"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Contract",
+        "expression" : "Contract",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Contract"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Paperless_Billing",
+        "expression" : "Paperless_Billing",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Paperless Billing"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Payment_Method",
+        "expression" : "Payment_Method",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Payment Method"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Monthly_Charge",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate", "format", "property._MUI_format" ],
+        "expression" : "Monthly_Charge",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Monthly Charge"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Total_Charges",
+        "propertyOverride" : [ "format", "property._MUI_format" ],
+        "expression" : "Total_Charges",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Total Charges"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Total_Refunds",
+        "propertyOverride" : [ "format", "property._MUI_format" ],
+        "expression" : "Total_Refunds",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Total Refunds"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Total_Extra_Data_Charges",
+        "propertyOverride" : [ "format", "property._MUI_format" ],
+        "expression" : "Total_Extra_Data_Charges",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Total Extra Data Charges"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Total_Long_Distance_Charges",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate", "format", "property._MUI_format" ],
+        "expression" : "Total_Long_Distance_Charges",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Total Long Distance Charges"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Total_Revenue",
+        "propertyOverride" : [ "format", "property._MUI_format" ],
+        "expression" : "Total_Revenue",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Total Revenue"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":770.6260511125845,\"y\":70.96122301527282}"
+    } ],
+    "label" : "Services"
+  }, {
+    "identifier" : "Telco_Churn_3",
+    "ref" : [ "M5.Telco_Churn" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Status_ID",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Status_ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Status ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Customer_ID",
+        "expression" : "Customer_ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Customer ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Count_",
+        "expression" : "Count_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "count",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Count"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter",
+        "expression" : "Quarter",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Satisfaction_Score",
+        "expression" : "Satisfaction_Score",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Satisfaction Score"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Satisfaction_Score_Label",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Case (Satisfaction_Score)\nWhen 1 then '1'\nWhen 2 then '2'\nWhen 3 then '3'\nWhen 4 then '4'\nElse '5'\nEnd",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"6.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Satisfaction Score Label"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Customer_Status",
+        "expression" : "Customer_Status",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Customer Status"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Churn_Label",
+        "expression" : "Churn_Label",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Churn Label"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Churn_Value",
+        "expression" : "Churn_Value",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Churn Value"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Churn_Score",
+        "expression" : "Churn_Score",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Churn Score"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Churn_Score_Category",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "case when ( Churn_Score ) <= 10 then ('0-10')\nwhen ( Churn_Score ) <= 20 then ('11-20')\nwhen ( Churn_Score ) <= 30 then ('21-30')\nwhen ( Churn_Score ) <= 40 then ('31-40')\nwhen ( Churn_Score ) <= 50 then ('41-50')\nwhen ( Churn_Score ) <= 60 then ('51-60')\nwhen ( Churn_Score ) <= 70 then ('61-70')\nwhen ( Churn_Score ) <= 80 then ('71-80')\nwhen ( Churn_Score ) <= 90 then ('81-90')\nelse ('91-100')\nend",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"6.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Churn Score Category"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "CLTV",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "CLTV",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "CLTV"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "CLTV_Category",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "case when ( CLTV ) <= 2500 then ('2000-2500')\nwhen ( CLTV ) <= 3000 then ('2501-3000')\nwhen ( CLTV ) <= 3500 then ('3001-3500')\nwhen ( CLTV ) <= 4000 then ('3501-4000')\nwhen ( CLTV ) <= 4500 then ('4001-4500')\nwhen ( CLTV ) <= 5000 then ('4501-5000')\nwhen ( CLTV ) <= 5500 then ('5001-5500')\nwhen ( CLTV ) <= 6000 then ('5501-6000')\nwhen ( CLTV ) <= 6500 then ('6001-6500')\nelse ('6501-7000')\nend",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"6.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "CLTV Category"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Churn_Category",
+        "expression" : "Churn_Category",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Churn Category"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Churn_Reason",
+        "expression" : "Churn_Reason",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Churn Reason"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":116.78518615451867,\"y\":74.27421050452949}"
+    } ],
+    "label" : "Status"
+  } ],
+  "property" : [ {
+    "name" : "_MUI_diagramZoomAndPan",
+    "value" : "{\"scale\":0.8705505632961241,\"translate\":[130.04175161628518,74.04520185311935]}"
+  } ],
+  "relationship" : [ {
+    "identifier" : "Population_Telco_Churn_1",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Population",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Population_Telco_Churn_1",
+    "link" : [ {
+      "leftRef" : "Zip_Code",
+      "rightRef" : "Zip_Code"
+    } ],
+    "right" : {
+      "ref" : "Telco_Churn_1",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Population<-->Telco_Churn_1"
+  }, {
+    "identifier" : "Telco_Churn_3_Telco_Churn",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Telco_Churn",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Telco_Churn_3_Telco_Churn",
+    "link" : [ {
+      "leftRef" : "Customer_ID",
+      "rightRef" : "Customer_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Telco_Churn_3",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "Telco_Churn<-->Telco_Churn_3"
+  }, {
+    "identifier" : "Telco_Churn_Telco_Churn_2",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Telco_Churn",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Telco_Churn_Telco_Churn_2",
+    "link" : [ {
+      "leftRef" : "Customer_ID",
+      "rightRef" : "Customer_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Telco_Churn_2",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "Telco_Churn<-->Telco_Churn_2"
+  }, {
+    "identifier" : "Telco_Churn_Telco_Churn_1",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Telco_Churn",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Telco_Churn_Telco_Churn_1",
+    "link" : [ {
+      "leftRef" : "Customer_ID",
+      "rightRef" : "Customer_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Telco_Churn_1",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "Telco_Churn<-->Telco_Churn_1"
+  }, {
+    "identifier" : "Telco_Churn_3_Telco_Churn_2",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Telco_Churn_3",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Telco_Churn_3_Telco_Churn_2",
+    "link" : [ {
+      "leftRef" : "Customer_ID",
+      "rightRef" : "Customer_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Telco_Churn_2",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "Telco_Churn_3<-->Telco_Churn_2"
+  }, {
+    "identifier" : "Telco_Churn_1_Telco_Churn_3",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Telco_Churn_1",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Telco_Churn_1_Telco_Churn_3",
+    "link" : [ {
+      "leftRef" : "Customer_ID",
+      "rightRef" : "Customer_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Telco_Churn_3",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "Telco_Churn_1<-->Telco_Churn_3"
+  }, {
+    "identifier" : "Telco_Churn_1_Telco_Churn_2",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Telco_Churn_1",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Telco_Churn_1_Telco_Churn_2",
+    "link" : [ {
+      "leftRef" : "Customer_ID",
+      "rightRef" : "Customer_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Telco_Churn_2",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "Telco_Churn_1<-->Telco_Churn_2"
+  } ],
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "ref" : "PQ_Churn"
+    }, {
+      "ref" : "i_Churn"
+    }, {
+      "ref" : "Telco_Churn"
+    }, {
+      "ref" : "Telco_Churn_1"
+    }, {
+      "ref" : "Population"
+    }, {
+      "ref" : "Telco_Churn_2"
+    }, {
+      "ref" : "Telco_Churn_3"
+    } ]
+  } ]
+}
