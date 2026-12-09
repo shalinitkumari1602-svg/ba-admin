@@ -1,6 +1,5 @@
 {
   "container" : "C",
-  "calculation" : [ ],
   "identifier" : "C_NLA_Customer_Loyalty_Card_Summary",
   "propertyOverride" : [ "property._MUI_diagramZoomAndPan", "identifier", "label", "refActiveParameterValueSet" ],
   "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
@@ -1449,6 +1448,7 @@
     "name" : "_MUI_diagramZoomAndPan",
     "value" : "{\"scale\":1,\"translate\":[-9,134.99999237060547]}"
   } ],
+  "lastModified" : "2026-12-09T06:18:52.332Z",
   "relationship" : [ {
     "identifier" : "Sheet1_LoyaltyCardSegmentationSummary_csv",
     "propertyOverride" : [ "NEW" ],

@@ -10421,9 +10421,6 @@
       "shaping" : {
         "shapingId" : "shaping0000016c00216df0_00000000",
         "references" : { },
-        "embeddedModuleId" : "iEB9CB1E9184A4B328611B5105ADB5FE0",
-        "embeddedModuleName" : "model0000016c001ee53a_00000001",
-        "embeddedModuleUpToDate" : true,
         "moserJSON" : {
           "version" : "9.0",
           "container" : "C",
@@ -13744,9 +13741,6 @@
       "shaping" : {
         "shapingId" : "shaping0000016c00216df0_00000000",
         "references" : { },
-        "embeddedModuleId" : "iEB9CB1E9184A4B328611B5105ADB5FE0",
-        "embeddedModuleName" : "model0000016c001ee53a_00000001",
-        "embeddedModuleUpToDate" : true,
         "moserJSON" : {
           "version" : "9.0",
           "container" : "C",
