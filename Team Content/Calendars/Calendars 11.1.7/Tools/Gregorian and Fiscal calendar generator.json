@@ -1,0 +1,432 @@
+{
+  "container" : "C",
+  "calculation" : [ ],
+  "identifier" : "C_Gregorian_Calendar_generator",
+  "propertyOverride" : [ "refActiveParameterValueSet", "identifier", "label" ],
+  "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
+  "expressionLocale" : "en-us",
+  "label" : "Gregorian and Fiscal calendar generator",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M1",
+    "searchPath" : "/content/folder[@name='Calendars']/folder[@name='Source files']/uploadedFile[@name='GregorianCalendar.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iAC123B8A766F4479955E86858020FD20",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i80D5042907BA449EB57D116409D04CA9",
+      "defaultName" : "Calendars"
+    }, {
+      "storeID" : "iF3184AA53A874BA7A0BE4ABF394DADE3",
+      "defaultName" : "Source files"
+    } ]
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "RESERVED_DefaultParameterValueSet",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "Calendar_Generator",
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "TheDate",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "TheDate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PD_TheDate",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "PD_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "PD_TheDate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ND_TheDate",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "ND_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ND_TheDate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "dYear",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "dYear",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "dYear"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PY_TheDate",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "PY_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "PY_TheDate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NY_TheDate",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "NY_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "NY_TheDate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "dQuarter",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "dQuarter",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "dQuarter"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PQ_TheDate",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "PQ_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "PQ_TheDate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NQ_TheDate",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "NQ_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "NQ_TheDate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "dMonth",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "dMonth",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "dMonth"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PM_TheDate",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "PM_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "PM_TheDate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NM_TheDate",
+        "propertyOverride" : [ "nullable", "datatype", "highlevelDatatype" ],
+        "expression" : "NM_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "NM_TheDate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "dWeek",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "dWeek",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "dWeek",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PW_TheDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "PW_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "PW_TheDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NW_TheDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "NW_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "NW_TheDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "label", "sqlQuery" ],
+    "sqlQuery" : {
+      "identifier" : "SQL1",
+      "sqlText" : "/* \nThe SQL below can be adjusted to create a Gregorian or Fiscal Calendar.\n\nFor Gregorian Calendar, use start date of Jan 1 for the year you wish to start the calendar, eg 2000-01-01.\nFor Fiscal Calendar, use the desired start date (must be first of a particular month) and calendar year, eg 2000-03-01\nAlso, the number of days in the calendar must be specified, taking into account leap years.\nFollow Steps 1-3 below to make the changes. \n*/\nwith\ngen_rows ( R ) as (\n  select c1 from ( values ( 0 ) )  t (c1)\n  union all\n  /* Step 1: set the total number days in calendar (account for leap years)*/\n  select R + 1 from gen_rows where  1094 >= R\n) ,\ndates ( D ) as  (\n   /* Step 2: set start date for the Calendar. \n     For Fiscal and Greogorian calendars, always use 1st of the month. \n     For Fiscal calendar, specify the desired starting month.\n   */\n   select _add_days ( date '2018-01-01' , R )  from gen_rows\n)\nselect\n  TheDate,\n  PD_TheDate, -- Previous day of TheDate\n  ND_TheDate, -- Next day for TheDate\n\n  dYear,  -- First day of year to which TheDate belongs\n  PY_TheDate, -- The date in previous year for TheDate\n  NY_TheDate, -- The date next year for TheDate\n\n  cast ( _make_timestamp( fiscal_year - 1 , startMonthInQuarter , 1 ) as date) as dQuarter, -- First day of quarter to which TheDate belongs\n  PQ_TheDate, -- Equivaluent date in previous quarter for TheDate\n  NQ_TheDate, -- Equivalent date in next quarter for TheDate\n\n  dMonth, -- First day of month in which TheDate belongs\n  PM_TheDate, -- Equivalent date previous month for TheDate\n  NM_TheDate, -- Equivalent date next month for TheDate,\n  \n\n  _add_days(TheDate, (dayOfWeek-1)*-1) as dWeek,\n  _add_days(TheDate, -7) as PW_TheDate,\n  _add_days(TheDate, 7) as NW_TheDate\n\nfrom (\nselect\n  TheDate,\n  PD_TheDate,\n  ND_TheDate,\n  dYear,\n  PY_TheDate,\n  NY_TheDate,\n  PQ_TheDate,\n  NQ_TheDate,\n  dMonth,\n  PM_TheDate,\n  NM_TheDate,\n  fiscal_month,\n  fiscal_year,\n  _day_of_week(TheDate, 1) as dayOfWeek,\n\n  case when (extract ( month from TheDate ) - mod (fiscal_month - 1 , 3)) > 0 then extract ( month from TheDate ) - mod  (fiscal_month - 1 , 3) \n       else (12 + extract ( month from TheDate ) - mod  (fiscal_month - 1 , 3)) \n       end as startMonthInQuarter\n\n  from (\n   select\n    TheDate,\n    fiscal_year,\n    cast ( _make_timestamp ( fiscal_year - 1 , fiscal_start_month, 1) as date) as dYear,\n\n    cast ( _make_timestamp( fiscal_year - 1 , extract ( month from TheDate ) - (cast(mod ( (case when calendar_month > ( fiscal_start_month  - 1 )  then calendar_month - ( fiscal_start_month - 1 ) else  calendar_month + ( 13 - fiscal_start_month ) end) -1 , 3)  as integer) ) , 1 ) as date) as dQuarter,\n \n    PD_TheDate,\n    ND_TheDate,\n    PY_TheDate,\n    NY_TheDate,\n    PQ_TheDate,\n    NQ_TheDate,\n    dMonth,\n    PM_TheDate,\n    NM_TheDate,\n    case when calendar_month > ( fiscal_start_month  - 1 )  then calendar_month - ( fiscal_start_month - 1 ) \n         else  calendar_month + ( 13 - fiscal_start_month ) \n         end as fiscal_month\n from  (\n        select\n            D as TheDate,\n        \n            _add_days ( D, -1 ) as PD_TheDate,\n            _add_days ( D , 1 ) as ND_TheDate,\n\n            _add_years ( D, -1 ) as PY_TheDate,\n            _add_years ( D, 1 ) as NY_TheDate,\n\n            _add_months ( D, -3 ) as PQ_TheDate,\n            _add_months ( D, 3 ) as NQ_TheDate,\n    \n            extract ( month from D ) as calendar_month,\n            _first_of_month ( D ) as dMonth,\n            _add_months ( D, -1 ) as PM_TheDate,\n            _add_months ( D, 1 ) as NM_TheDate,\n        \n            /* Step 3. Set start date for the Calendar in the 2 items below. The date must match that in Step 2. */\n            extract ( month from DATE '2018-01-01' ) fiscal_start_month,\n            case when extract ( month from D ) >=  extract( month from DATE '2018-01-01' )  then extract ( year from D ) + 1 \n                 else extract ( year from D ) end as fiscal_year\n        from dates\n    ) date_calcs1\n  ) date_calcs2\n) date_calcs3",
+      "sqlType" : "cognos",
+      "datasourceRef" : [ "Team content" ],
+      "label" : "SQL1",
+      "projectedItem" : [ {
+        "identifier" : "TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.TheDate",
+        "externalName" : "TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "TheDate"
+      }, {
+        "identifier" : "PD_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.PD_TheDate",
+        "externalName" : "PD_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "PD_TheDate"
+      }, {
+        "identifier" : "ND_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.ND_TheDate",
+        "externalName" : "ND_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "ND_TheDate"
+      }, {
+        "identifier" : "dYear",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.dYear",
+        "externalName" : "dYear",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "dYear"
+      }, {
+        "identifier" : "PY_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.PY_TheDate",
+        "externalName" : "PY_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "PY_TheDate"
+      }, {
+        "identifier" : "NY_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.NY_TheDate",
+        "externalName" : "NY_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "NY_TheDate"
+      }, {
+        "identifier" : "dQuarter",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.dQuarter",
+        "externalName" : "dQuarter",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "dQuarter"
+      }, {
+        "identifier" : "PQ_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.PQ_TheDate",
+        "externalName" : "PQ_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "PQ_TheDate"
+      }, {
+        "identifier" : "NQ_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.NQ_TheDate",
+        "externalName" : "NQ_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "NQ_TheDate"
+      }, {
+        "identifier" : "dMonth",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.dMonth",
+        "externalName" : "dMonth",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "dMonth"
+      }, {
+        "identifier" : "PM_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.PM_TheDate",
+        "externalName" : "PM_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "PM_TheDate"
+      }, {
+        "identifier" : "NM_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.NM_TheDate",
+        "externalName" : "NM_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "NM_TheDate"
+      }, {
+        "identifier" : "dWeek",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.dWeek",
+        "externalName" : "dWeek",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "dWeek"
+      }, {
+        "identifier" : "PW_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.PW_TheDate",
+        "externalName" : "PW_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "PW_TheDate"
+      }, {
+        "identifier" : "NW_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.NW_TheDate",
+        "externalName" : "NW_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "NW_TheDate"
+      } ]
+    },
+    "classifier" : "sqlQuerySubject",
+    "label" : "Calendar Generator"
+  } ],
+  "property" : [ {
+    "name" : "_MUI_propertySetByUser_comment",
+    "value" : "true"
+  } ],
+  "comment" : "Calendar generator",
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "ref" : "Calendar_Generator"
+    } ]
+  } ]
+}

@@ -1,0 +1,400 @@
+{
+  "container" : "C",
+  "calculation" : [ ],
+  "identifier" : "C_Retail_454_Calendar_2016_2022_generator",
+  "propertyOverride" : [ "identifier", "label", "refActiveParameterValueSet" ],
+  "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
+  "expressionLocale" : "en-us",
+  "label" : "Retail 4-5-4 calendar generator",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M1",
+    "searchPath" : "/content/folder[@name='Calendars']/folder[@name='Source files']/uploadedFile[@name='retailCalendar_454_2016_2022.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i0381B7DCF90145D893CFECB2FF455562",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i80D5042907BA449EB57D116409D04CA9",
+      "defaultName" : "Calendars"
+    }, {
+      "storeID" : "iF3184AA53A874BA7A0BE4ABF394DADE3",
+      "defaultName" : "Source files"
+    } ]
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "RESERVED_DefaultParameterValueSet",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "Retail_454_Calendar_2016_2022",
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "TheDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "TheDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "dYear",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "dYear",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "dYear",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PY_TheDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "PY_TheDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "PY_TheDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NY_TheDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "NY_TheDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "NY_TheDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "dQuarter",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "dQuarter",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "dQuarter",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PQ_TheDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "PQ_TheDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "PQ_TheDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NQ_TheDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "NQ_TheDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "NQ_TheDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "dMonth",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "dMonth",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "dMonth",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NM_TheDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "NM_TheDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "NM_TheDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "dWeek",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "dWeek",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "dWeek",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PW_TheDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "PW_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "PW_TheDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NW_TheDate",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "NW_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "NW_TheDate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "sqlQuery" : {
+      "identifier" : "SQL1",
+      "sqlText" : "--To add years to retail calendar follow Steps 1 to 5\r\n\r\n--To restate a calendar year to have only 52 weeks (364 days) follow Steps A and B.\r\n\r\nwith\r\n\r\ngen_rows ( R ) as (\r\n  select c1 from ( values ( 0 ) )  t (c1)\r\n  union all\r\n  /*Step 1 - Set number of years with 364 days and number of years with 371 days */\r\n  select R + 1 from gen_rows where  (6 * 364 + 1 * 371) >= R\r\n) ,\r\ndates ( D ) as  (\r\n  /*Step 2 - Specify beginning date for calendar */\r\n   select _add_days ( date '2016-01-31' , R )  from gen_rows\r\n)\r\nselect\r\n  TheDate,\r\n  dYear,  -- First day of year to which TheDate belongs\r\n  PY_TheDate,  -- The date in previous year for TheDate\r\n  NY_TheDate, -- The date next year for TheDate\r\n  dQuarter,\r\n  PQ_TheDate, -- Equivalent date in previous quarter for TheDate\r\n  NQ_TheDate, -- Equivalent date in next quarter for TheDate\r\n\r\n  -- dMonth\r\n  case when (numWeeksIntoQuarter >= 9) then _add_days (dQuarter, (9*7))\r\n       when (numWeeksIntoQuarter >= 4) then _add_days (dQuarter, (4*7))\r\n       else dQuarter end as dMonth,\r\n  \r\n  --NM_TheDate     \r\n  case when (numWeeksIntoQuarter = 13) then _add_days (TheDate, 34 - numDaysIntoWeek) --53rd week, go to last day of M1 of the following year\r\n       when (numDaysInCurrentYear = 371) and (numWeeksIntoQuarter >= 8) and (numDaysIntoYear > 273) then _add_days (TheDate, 35)--53 week year, month with 5 weeks, Q4, + 35 days (M12 has 35 days)\r\n       when (numWeeksIntoQuarter = 8) then _add_days (TheDate, 34 - numDaysIntoWeek)--Account for other months with 5 weeks, if in 5th week, go to last day of following month\r\n       when (numWeeksIntoQuarter >= 4 and numWeeksIntoQuarter < 8) then _add_days (TheDate, 35) --for the other 4 weeks of M2, need to add 7 days due to 5th week\r\n       else _add_days (TheDate, 28) end as NM_TheDate,\r\n\r\n  dWeek,\r\n  PW_TheDate,\r\n  NW_TheDate\r\n\r\n \r\nfrom (\r\nselect\r\n  \r\n  TheDate,\r\n  numDaysInCurrentYear,\r\n  numWeeksIntoQuarter,\r\n  --added below\r\n  numDaysIntoYear,\r\n  numDaysIntoWeek,\r\n  \r\n  dYear,  -- First day of year to which TheDate belongs\r\n  _add_days(dYear_PY, numDaysCappedIntoYear) as PY_TheDate,  -- The date in previous year for TheDate\r\n  _add_days(dYear_NY, numDaysCappedIntoYear) as NY_TheDate, -- The date next year for TheDate\r\n\r\n  _add_days(dYear, cast ((91 * numQuartersIntoYear) as integer)) as dQuarter,\r\n  PQ_TheDate, -- Equivalent date in previous quarter for TheDate\r\n  NQ_TheDate, -- Equivalent date in next quarter for TheDate\r\n\r\n  dWeek,\r\n  _add_days(TheDate, -7) as PW_TheDate,\r\n  _add_days(TheDate, 7) as NW_TheDate\r\n\r\n \r\nfrom (\r\nselect\r\n  TheDate,\r\n  dYear_PY,\r\n  dYear_NY,\r\n  numDaysInCurrentYear,\r\n  numDaysInPreviousYear,\r\n  numDaysIntoYear,\r\n  PD_TheDate,\r\n  ND_TheDate,\r\n  dYear,\r\n  PQ_TheDate,\r\n  NQ_TheDate,\r\n  numDaysIntoWeek,\r\n  numDaysCappedIntoYear,\r\n  numWeeksIntoQuarter,\r\n\r\n  floor (numDaysCappedIntoYear / 91) as numQuartersIntoYear,\r\n\r\n  _add_days(TheDate, numDaysIntoWeek*-1) as dWeek\r\nfrom (\r\nselect\r\n  TheDate,\r\n  dYear_PY,\r\n  dYear_NY,\r\n  numDaysInCurrentYear,\r\n  numDaysInPreviousYear,\r\n  numDaysIntoYear,\r\n  PD_TheDate,\r\n  ND_TheDate,\r\n  dYear,\r\n\r\n  case when ((numDaysIntoYear >= 364)) then _add_days (TheDate, -1 * (91 + mod ( numDaysIntoYear, 364) + 1))\r\n       when ((numDaysIntoYear < 91) and (numDaysInPreviousYear > 364) ) then _add_days ( TheDate, -98 )\r\n       else _add_days( TheDate, -91 ) end  as PQ_TheDate,\r\n     \r\n  case when ((numDaysIntoYear >= 364)) then _add_days (TheDate, (91 - mod ( numDaysIntoYear, 364) + 6))\r\n       when ((numDaysIntoYear >= 273) and (numDaysInCurrentYear > 364) ) then _add_days ( TheDate, 98 )\r\n       else _add_days( TheDate, 91 ) end as NQ_TheDate,\r\n\r\n  case when ((numDaysIntoYear <=363)) then floor (mod (numDaysIntoYear, 91) / 7)\r\n       else 13 end as numWeeksIntoQuarter, --accounts for 371 day year\r\n  \r\n  case when (numDaysIntoYear >= 363) then 363 else numDaysIntoYear end as numDaysCappedIntoYear,\r\n\r\n  mod (numDaysIntoYear, 7) as numDaysIntoWeek\r\n  \r\n  \r\n\r\n  from (\r\n   select\r\n    TheDate,\r\n    dYear_PY,\r\n    dYear_NY,\r\n     \r\n    _days_between(dYear_NY, dYear) as numDaysInCurrentYear,\r\n    _days_between(dYear, dYear_PY) as numDaysInPreviousYear,\r\n    _days_between(TheDate, dYear) as numDaysIntoYear,\r\n  \r\n    dYear,\r\n\r\n    PD_TheDate,\r\n    ND_TheDate\r\n\r\n\r\nfrom  (\r\n        select\r\n            D as TheDate,\r\n            _add_days ( D, -1 ) as PD_TheDate,\r\n            _add_days ( D , 1 ) as ND_TheDate,\r\n\r\n  /*Step 3 - dYear - The beginning date of the current retail calendar year\r\n  Add new 'when' clause for start date of added retail calendar year\r\n      */\r\n  \r\n            case when D >= '2022-01-30' then cast ('2022-01-30' as date)\r\n                 when D >= '2021-01-31' then cast ('2021-01-31' as date)\r\n                 when D >= '2020-02-02' then cast ('2020-02-02' as date)\r\n                 when D >= '2019-02-03' then cast ('2019-02-03' as date)\r\n                 when D >= '2018-02-04' then cast ('2018-02-04' as date)\r\n                 when D >= '2017-01-29' then cast ('2017-01-29' as date)\r\n                 when D >= '2016-01-31' then cast ('2016-01-31' as date)\r\n                 else null end as dYear,\r\n\t\t\t\t \r\n  /*Step 4 - dyear_PY - The beginning date of the previous retail calendar year\r\n  Add new 'when' clause for start date of added retail calendar year \r\n  and add_days the negative number of days in the previous retail calendar year */\r\n  \r\n  /*Step A - Restate 2017 with 52 weeks \r\n  Change number of days from -371 to -364 for calendar year starting 2018-02-04.  \r\n  This will reach dYear_PY of 2017 */\r\n        \r\n            case when D >= '2022-01-30' then  _add_days ( cast( '2022-01-30' as date), -364 )\r\n                 when D >= '2021-01-31' then  _add_days ( cast( '2021-01-31' as date), -364 )\r\n                 when D >= '2020-02-02' then _add_days ( cast( '2020-02-02' as date), -364 )\r\n                 when D >= '2019-02-03' then _add_days ( cast( '2019-02-03' as date), -364 )\r\n                 when D >= '2018-02-04' then _add_days ( cast( '2018-02-04' as date), -371 ) --Previous year 2017 had 53rd week so need to account for it -7 days\r\n                 when D >= '2017-01-29' then _add_days ( cast( '2017-01-29' as date), -364 )\r\n                 when D >= '2016-01-31' then _add_days ( cast( '2016-01-31' as date), -364 )\r\n                 else null end as dYear_PY,\r\n\t\t\t\t \r\n  /*Step 5 - dyear_NY - The beginning date of the next retail calendar year\r\n  Add new 'when' clause for start date of added retail calendar year \r\n  and add_days the number of days in the current retail calendar year */ \r\n  \r\n  /*Step B - Restate 2017 with 52 weeks \r\n  Change number of days from 371 to 364 for calendar year starting 2017-01-29.  \r\n  This will reach dYear_NY of 2018 */\r\n  \r\n            case when D >= '2022-01-30' then  _add_days ( cast( '2022-01-30' as date), 364 )\r\n                 when D >= '2021-01-31' then  _add_days ( cast( '2021-01-31' as date), 364 )\r\n                 when D >= '2020-02-02' then _add_days ( cast( '2020-02-02' as date),  364 )\r\n                 when D >= '2019-02-03' then _add_days ( cast( '2019-02-03' as date),  364 )\r\n                 when D >= '2018-02-04' then _add_days ( cast( '2018-02-04' as date),  364 )\r\n                 when D >= '2017-01-29' then _add_days ( cast( '2017-01-29' as date),  371 ) --2017 has 53rd week so need to account for +7 days\r\n                 when D >= '2016-01-31' then _add_days ( cast( '2016-01-31' as date),  364 )\r\n                 else null end as dYear_NY\r\n               \r\n        from dates\r\n    ) date_calcs1\r\n   ) date_calcs2\r\n  ) date_calcs3\r\n ) date_calcs4\r\n) date_calcs5",
+      "sqlType" : "cognos",
+      "datasourceRef" : [ "Team Content" ],
+      "label" : "SQL1",
+      "projectedItem" : [ {
+        "identifier" : "TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.TheDate",
+        "externalName" : "TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "TheDate"
+      }, {
+        "identifier" : "dYear",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.dYear",
+        "externalName" : "dYear",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "dYear"
+      }, {
+        "identifier" : "PY_TheDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.PY_TheDate",
+        "externalName" : "PY_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "PY_TheDate"
+      }, {
+        "identifier" : "NY_TheDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.NY_TheDate",
+        "externalName" : "NY_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "NY_TheDate"
+      }, {
+        "identifier" : "dQuarter",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.dQuarter",
+        "externalName" : "dQuarter",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "dQuarter"
+      }, {
+        "identifier" : "PQ_TheDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.PQ_TheDate",
+        "externalName" : "PQ_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "PQ_TheDate"
+      }, {
+        "identifier" : "NQ_TheDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.NQ_TheDate",
+        "externalName" : "NQ_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "NQ_TheDate"
+      }, {
+        "identifier" : "dMonth",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.dMonth",
+        "externalName" : "dMonth",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "dMonth"
+      }, {
+        "identifier" : "NM_TheDate",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.NM_TheDate",
+        "externalName" : "NM_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "NM_TheDate"
+      }, {
+        "identifier" : "dWeek",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.dWeek",
+        "externalName" : "dWeek",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "dWeek"
+      }, {
+        "identifier" : "PW_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.PW_TheDate",
+        "externalName" : "PW_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "PW_TheDate"
+      }, {
+        "identifier" : "NW_TheDate",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "highlevelDatatype" : "date",
+        "idForExpression" : "SQL1.NW_TheDate",
+        "externalName" : "NW_TheDate",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "label" : "NW_TheDate"
+      } ]
+    },
+    "classifier" : "sqlQuerySubject",
+    "label" : "Retail 454 Calendar 2016-2022"
+  } ],
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "ref" : "Retail_454_Calendar_2016_2022"
+    } ]
+  } ]
+}

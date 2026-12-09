@@ -1,0 +1,680 @@
+<report xmlns="http://developer.cognos.com/schemas/report/16.2/" expressionLocale="en-us" useStyleVersion="latest">
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/15.6/" to "http://developer.cognos.com/schemas/report/16.0/" at 2021-7-5. 10:26:51-->
+  				
+				
+  <drillBehavior/>
+  				
+  <layouts>
+    					
+    <layout>
+      						
+      <reportPages>
+        							
+        <page name="Page1">
+          								
+          <style>
+            									
+            <defaultStyles>
+              										
+              <defaultStyle refStyle="pg"/>
+              									
+            </defaultStyles>
+            								
+          </style>
+          								
+          <pageBody>
+            									
+            <style>
+              										
+              <defaultStyles>
+                											
+                <defaultStyle refStyle="pb"/>
+                										
+              </defaultStyles>
+              									
+            </style>
+            									
+            <contents>
+              <list horizontalPagination="true" name="List1" refQuery="Query1">
+                			
+			
+			
+			
+                <noDataHandler>
+                  				
+                  <contents>
+                    					
+                    <block>
+                      						
+                      <contents>
+                        							
+                        <textItem>
+                          								
+                          <dataSource>
+                            									
+                            <staticValue>No Data Available</staticValue>
+                            								
+                          </dataSource>
+                          							
+                        </textItem>
+                        						
+                      </contents>
+                      						
+                      <style>
+                        							
+                        <CSS value="padding:16px;"/>
+                        						
+                      </style>
+                      					
+                    </block>
+                    				
+                  </contents>
+                  			
+                </noDataHandler>
+                			
+                <style>
+                  				
+                  <CSS value="border-collapse:collapse"/>
+                  				
+                  <defaultStyles>
+                    					
+                    <defaultStyle refStyle="ls"/>
+                    				
+                  </defaultStyles>
+                  			
+                </style>
+                		
+                <listColumns>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="PD_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="PD_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="ND_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="ND_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="dYear"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="dYear"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="PY_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="PY_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="NY_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="NY_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="dQuarter"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="dQuarter"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="PQ_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="PQ_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="NQ_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="NQ_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="dMonth"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="dMonth"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="PM_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="PM_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="NM_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="NM_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="dWeek"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="dWeek"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="PW_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="PW_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                  <listColumn>
+                    <listColumnTitle>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lt"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemLabel refDataItem="NW_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnTitle>
+                    <listColumnBody>
+                      <style>
+                        <defaultStyles>
+                          <defaultStyle refStyle="lc"/>
+                        </defaultStyles>
+                      </style>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <dataItemValue refDataItem="NW_TheDate"/>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                    </listColumnBody>
+                  </listColumn>
+                </listColumns>
+                <sortList>
+                  <sortItem refDataItem="TheDate"/>
+                </sortList>
+              </list>
+            </contents>
+            								
+          </pageBody>
+          							
+          <XMLAttributes>
+            <XMLAttribute name="RS_legacyDrillDown" output="no" value="0"/>
+          </XMLAttributes>
+        </page>
+        						
+      </reportPages>
+      					
+    </layout>
+    				
+  </layouts>
+  			
+  <queries>
+    <query name="Query1">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="PD_TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[PD_TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="ND_TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[ND_TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="dYear" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[dYear]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="PY_TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[PY_TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="NY_TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[NY_TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="dQuarter" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[dQuarter]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="PQ_TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[PQ_TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="NQ_TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[NQ_TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="dMonth" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[dMonth]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="PM_TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[PM_TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="NM_TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[NM_TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="dWeek" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[dWeek]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="PW_TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[PW_TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="NW_TheDate" rollupAggregate="none">
+          <expression>[C].[C_Gregorian_Calendar_generator].[Calendar_Generator].[NW_TheDate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+      </selection>
+    </query>
+  </queries>
+  <XMLAttributes>
+    <XMLAttribute name="RS_CreateExtendedDataItems" output="no" value="true"/>
+    <XMLAttribute name="listSeparator" output="no" value=","/>
+    <XMLAttribute name="decimalSeparator" output="no" value="."/>
+    <XMLAttribute name="RS_modelModificationTime" output="no" value="2022-02-03T18:04:37.097Z"/>
+  </XMLAttributes>
+  <modelPath type="module">/content/folder[@name='Calendars']/folder[@name='Calendars 11.1.7']/folder[@name='Tools']/module[@name='Gregorian and Fiscal calendar generator']</modelPath>
+  <reportName>Gregorian and Fiscal calendar generator report</reportName>
+</report>
