@@ -1,0 +1,126 @@
+<report xmlns="http://developer.cognos.com/schemas/report/16.0/" expressionLocale="en-us" useStyleVersion="latest">
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/15.6/" to "http://developer.cognos.com/schemas/report/16.0/" at 2021-7-5. 10:9:36-->
+  				
+				
+  <drillBehavior/>
+  				
+  <layouts>
+    					
+    <layout>
+      						
+      <reportPages>
+        							
+        <page name="Page1">
+          								
+          <style>
+            									
+            <defaultStyles>
+              										
+              <defaultStyle refStyle="pg"/>
+              									
+            </defaultStyles>
+            								
+          </style>
+          								
+          <pageBody>
+            									
+            <style>
+              										
+              <defaultStyles>
+                											
+                <defaultStyle refStyle="pb"/>
+                										
+              </defaultStyles>
+              									
+            </style>
+            									
+            <contents/>
+            								
+          </pageBody>
+          							
+          <XMLAttributes>
+            <XMLAttribute name="RS_legacyDrillDown" output="no" value="0"/>
+          </XMLAttributes>
+        </page>
+        						
+      </reportPages>
+      					
+    </layout>
+    				
+  </layouts>
+  			
+  <XMLAttributes>
+    <XMLAttribute name="RS_CreateExtendedDataItems" output="no" value="true"/>
+    <XMLAttribute name="listSeparator" output="no" value=","/>
+    <XMLAttribute name="decimalSeparator" output="no" value="."/>
+  </XMLAttributes>
+  <classStyles>
+    <classStyle name="pg">
+      <CSS value="text-align:center"/>
+    </classStyle>
+    <classStyle name="lt">
+      <CSS value="background-color:#1165AD;color:white"/>
+    </classStyle>
+    <classStyle name="ih">
+      <CSS value="background-color:#BBE7F7"/>
+    </classStyle>
+    <classStyle name="if">
+      <CSS value="background-color:#BBE7F7"/>
+    </classStyle>
+    <classStyle name="is">
+      <CSS value="background-color:#BBE7F7"/>
+    </classStyle>
+    <classStyle name="oh">
+      <CSS value="background-color:#8DD4EE"/>
+    </classStyle>
+    <classStyle name="of">
+      <CSS value="background-color:#8DD4EE"/>
+    </classStyle>
+    <classStyle name="os">
+      <CSS value="background-color:#8DD4EE"/>
+    </classStyle>
+    <classStyle name="ml">
+      <CSS value="background-color:#1165AD;color:white"/>
+    </classStyle>
+    <classStyle name="cl">
+      <CSS value="background-color:#1165AD;color:white"/>
+    </classStyle>
+    <classStyle name="nl">
+      <CSS value="background-color:#BBE7F7"/>
+    </classStyle>
+    <classStyle name="xl">
+      <CSS value="background-color:#BBE7F7"/>
+    </classStyle>
+    <classStyle name="il">
+      <CSS value="background-color:#BBE7F7"/>
+    </classStyle>
+    <classStyle name="iv">
+      <CSS value="background-color:#BBE7F7"/>
+    </classStyle>
+    <classStyle name="ol">
+      <CSS value="background-color:#8DD4EE"/>
+    </classStyle>
+    <classStyle name="ov">
+      <CSS value="background-color:#8DD4EE"/>
+    </classStyle>
+    <classStyle name="ta">
+      <CSS value="text-align:center"/>
+    </classStyle>
+    <classStyle name="bp">
+      <CSS value="color:#1165AD;border:1.5pt solid #1165AD"/>
+    </classStyle>
+    <classStyle name="bph">
+      <CSS value="background-color:#1165AD;border:1pt solid #1183AD"/>
+    </classStyle>
+    <classStyle name="pds">
+      <CSS value="background-color:#1165AD"/>
+    </classStyle>
+    <classStyle name="pms">
+      <CSS value="background-color:#1165AD"/>
+    </classStyle>
+    <classStyle name="nv">
+      <CSS value="background-color:#BBE7F7"/>
+    </classStyle>
+  </classStyles>
+  <reportName>PS report style</reportName>
+</report>

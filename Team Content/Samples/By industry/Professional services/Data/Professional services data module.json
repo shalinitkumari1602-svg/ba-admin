@@ -1,0 +1,3128 @@
+{
+  "container" : "C",
+  "calculation" : [ {
+    "identifier" : "Resource_Utilization",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "Employee_Timesheet.Time_Hours / Dates.Available_Work_Hours",
+    "nullable" : false,
+    "highlevelDatatype" : "decimal",
+    "usage" : "fact",
+    "format" : "{\"formatGroup\":{\"percentFormat\":{\"decimalSize\":\"0\"}}}",
+    "label" : "Resource Utilization",
+    "datatype" : "DOUBLE",
+    "regularAggregate" : "calculated",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+    }, {
+      "name" : "_MUI_format",
+      "value" : "{\"advancedMode\":false}"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number"
+  }, {
+    "identifier" : "AVG_Billing_Employee",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "Employee_Timesheet.Total_USD_Billings / count(distinct Employee_Timesheet.Employee_ID)",
+    "nullable" : false,
+    "datatype" : "DOUBLE",
+    "highlevelDatatype" : "decimal",
+    "usage" : "fact",
+    "regularAggregate" : "calculated",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "label" : "AVG Billing/Employee"
+  }, {
+    "identifier" : "Variance_Amount",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : " General_Ledger.Reporting_Amount - Budget.Reporting_Amount",
+    "nullable" : true,
+    "datatype" : "DOUBLE",
+    "highlevelDatatype" : "decimal",
+    "usage" : "fact",
+    "regularAggregate" : "calculated",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "label" : "Variance Amount"
+  }, {
+    "identifier" : "Variance_",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "Variance_Amount / Budget.Reporting_Amount",
+    "nullable" : true,
+    "highlevelDatatype" : "decimal",
+    "usage" : "fact",
+    "format" : "{\"formatGroup\":{\"percentFormat\":{\"decimalSize\":\"1\"}}}",
+    "label" : "Variance %",
+    "datatype" : "DOUBLE",
+    "regularAggregate" : "calculated",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+    }, {
+      "name" : "_MUI_format",
+      "value" : "{\"advancedMode\":false}"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number"
+  }, {
+    "identifier" : "Profit_Loss",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "IF ( Chart_of_Accounts.Parent2 in ('Total Revenue', 'Total Expenses') )\nTHEN (General_Ledger.Reporting_Amount)\nELSE (0)",
+    "nullable" : true,
+    "datatype" : "DOUBLE",
+    "highlevelDatatype" : "decimal",
+    "usage" : "fact",
+    "regularAggregate" : "calculated",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "label" : "Profit/Loss"
+  }, {
+    "identifier" : "Profit_Margin",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "Profit_Loss / Revenue_subledger.Reporting_Amount",
+    "nullable" : true,
+    "datatype" : "DOUBLE",
+    "highlevelDatatype" : "decimal",
+    "usage" : "fact",
+    "regularAggregate" : "calculated",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "label" : "Profit Margin"
+  }, {
+    "identifier" : "Revenue_Variance_Amount",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "Revenue_subledger.Reporting_Amount - Budget.Sales_Target",
+    "nullable" : true,
+    "datatype" : "DOUBLE",
+    "highlevelDatatype" : "decimal",
+    "usage" : "fact",
+    "regularAggregate" : "calculated",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "label" : "Revenue Variance Amount"
+  }, {
+    "identifier" : "Revenue_Variance",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "Revenue_Variance_Amount / Budget.Sales_Target",
+    "nullable" : true,
+    "highlevelDatatype" : "decimal",
+    "usage" : "fact",
+    "format" : "{\"formatGroup\":{\"percentFormat\":{\"decimalSize\":\"1\"}}}",
+    "label" : "Revenue Variance %",
+    "datatype" : "DOUBLE",
+    "regularAggregate" : "calculated",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+    }, {
+      "name" : "_MUI_format",
+      "value" : "{\"advancedMode\":false}"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number"
+  } ],
+  "identifier" : "C_SMB_Data_Module",
+  "propertyOverride" : [ "property._MUI_diagramZoomControlPosition", "property._MUI_diagramZoomAndPan", "identifier", "label", "property._MUI_diagramLegendPosition", "refActiveParameterValueSet" ],
+  "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
+  "expressionLocale" : "en-us",
+  "drillGroup" : [ {
+    "identifier" : "Year_Quarter_Month_Week_Date",
+    "propertyOverride" : [ "NEW" ],
+    "segment" : [ {
+      "identifier" : "Calendar_Year_ID",
+      "ref" : "Dates.Calendar_Year_ID",
+      "label" : "Year"
+    }, {
+      "identifier" : "Calendar_Quarter_Name",
+      "ref" : "Dates.Calendar_Quarter_Name",
+      "label" : "Quarter"
+    }, {
+      "identifier" : "Month_Name",
+      "ref" : "Dates.Month_Name",
+      "label" : "Month"
+    }, {
+      "identifier" : "Week",
+      "ref" : "Dates.Week",
+      "label" : "Week"
+    }, {
+      "identifier" : "Date_",
+      "ref" : "Dates.Date_",
+      "label" : "Date"
+    } ],
+    "label" : "Year - Quarter - Month - Week - Date"
+  }, {
+    "identifier" : "Parent1_Account_Name",
+    "propertyOverride" : [ "NEW" ],
+    "segment" : [ {
+      "identifier" : "Parent1",
+      "ref" : "Chart_of_Accounts.Parent1",
+      "label" : "Parent1"
+    }, {
+      "identifier" : "Parent2",
+      "ref" : "Chart_of_Accounts.Parent2",
+      "label" : "Parent2"
+    }, {
+      "identifier" : "Parent3",
+      "ref" : "Chart_of_Accounts.Parent3",
+      "label" : "Parent3"
+    }, {
+      "identifier" : "Account_Code",
+      "ref" : "Chart_of_Accounts.Account_Code",
+      "label" : "Account Code"
+    }, {
+      "identifier" : "Account_Name",
+      "ref" : "Chart_of_Accounts.Account_Name",
+      "label" : "Account Name"
+    } ],
+    "label" : "Parent1 - Account Name"
+  } ],
+  "label" : "Professional services data module",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M1",
+    "searchPath" : "CAMID(\"IBMId:u:derek.mcintosh@ibm.com\")/folder[@name='My Folders']/folder[@name='SMB']/folder[@name='Data']/folder[@name='Source Files']/uploadedFile[@name='SMB_d_Chart_of_Accounts.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iB8A48538F1414093A850F284C26AA5AB",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i003724A1F79949D58542F08500158B53",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i97A0F5566CBA45A98627A01BFB379900",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i127EE8D5B5CE44948874481DA6CAF7BB",
+      "defaultName" : "Professional services"
+    }, {
+      "storeID" : "i1AB552150CBA40A5A185A7D68B43EA92",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE173615EBEE84C4BAFD17E15AA5D9D15",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M2",
+    "searchPath" : "CAMID(\"IBMId:u:derek.mcintosh@ibm.com\")/folder[@name='My Folders']/folder[@name='SMB']/folder[@name='Data']/folder[@name='Source Files']/uploadedFile[@name='SMB_d_Contacts.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i9BE5DAAB467E4DC6BE0204DA9FAB2FF4",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i003724A1F79949D58542F08500158B53",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i97A0F5566CBA45A98627A01BFB379900",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i127EE8D5B5CE44948874481DA6CAF7BB",
+      "defaultName" : "Professional services"
+    }, {
+      "storeID" : "i1AB552150CBA40A5A185A7D68B43EA92",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE173615EBEE84C4BAFD17E15AA5D9D15",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M3",
+    "searchPath" : "CAMID(\"IBMId:u:derek.mcintosh@ibm.com\")/folder[@name='My Folders']/folder[@name='SMB']/folder[@name='Data']/folder[@name='Source Files']/uploadedFile[@name='SMB_d_Dates.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i69F05B44C16347AA85B49EF67A5A5B96",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i003724A1F79949D58542F08500158B53",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i97A0F5566CBA45A98627A01BFB379900",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i127EE8D5B5CE44948874481DA6CAF7BB",
+      "defaultName" : "Professional services"
+    }, {
+      "storeID" : "i1AB552150CBA40A5A185A7D68B43EA92",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE173615EBEE84C4BAFD17E15AA5D9D15",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M4",
+    "searchPath" : "CAMID(\"IBMId:u:derek.mcintosh@ibm.com\")/folder[@name='My Folders']/folder[@name='SMB']/folder[@name='Data']/folder[@name='Source Files']/uploadedFile[@name='SMB_d_Employees.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iDEBEFC039D6841E390076EFDED73EA26",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i003724A1F79949D58542F08500158B53",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i97A0F5566CBA45A98627A01BFB379900",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i127EE8D5B5CE44948874481DA6CAF7BB",
+      "defaultName" : "Professional services"
+    }, {
+      "storeID" : "i1AB552150CBA40A5A185A7D68B43EA92",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE173615EBEE84C4BAFD17E15AA5D9D15",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M5",
+    "searchPath" : "CAMID(\"IBMId:u:derek.mcintosh@ibm.com\")/folder[@name='My Folders']/folder[@name='SMB']/folder[@name='Data']/folder[@name='Source Files']/uploadedFile[@name='SMB_d_Projects.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iD55EE9F48A964F3BA2C7DD4533C99E79",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i003724A1F79949D58542F08500158B53",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i97A0F5566CBA45A98627A01BFB379900",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i127EE8D5B5CE44948874481DA6CAF7BB",
+      "defaultName" : "Professional services"
+    }, {
+      "storeID" : "i1AB552150CBA40A5A185A7D68B43EA92",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE173615EBEE84C4BAFD17E15AA5D9D15",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M7",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Professional services']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='PS_f_Employee_Timesheet.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iD962FF0ABFE44FDEBEADA739AFC677BC",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i003724A1F79949D58542F08500158B53",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i97A0F5566CBA45A98627A01BFB379900",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i127EE8D5B5CE44948874481DA6CAF7BB",
+      "defaultName" : "Professional services"
+    }, {
+      "storeID" : "i1AB552150CBA40A5A185A7D68B43EA92",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE173615EBEE84C4BAFD17E15AA5D9D15",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M8",
+    "searchPath" : "CAMID(\"IBMId:u:derek.mcintosh@ibm.com\")/folder[@name='My Folders']/folder[@name='SMB']/folder[@name='Data']/folder[@name='Source Files']/uploadedFile[@name='SMB_f_Expenses_Ledger.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iBA8E94DC5E5843BCA565189556794AE2",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i003724A1F79949D58542F08500158B53",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i97A0F5566CBA45A98627A01BFB379900",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i127EE8D5B5CE44948874481DA6CAF7BB",
+      "defaultName" : "Professional services"
+    }, {
+      "storeID" : "i1AB552150CBA40A5A185A7D68B43EA92",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE173615EBEE84C4BAFD17E15AA5D9D15",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M9",
+    "searchPath" : "CAMID(\"IBMId:u:derek.mcintosh@ibm.com\")/folder[@name='My Folders']/folder[@name='SMB']/folder[@name='Data']/folder[@name='Source Files']/uploadedFile[@name='SMB_f_Revenue_Ledger.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i3A833A167A124C7488B5CE0F5FD5A660",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i003724A1F79949D58542F08500158B53",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i97A0F5566CBA45A98627A01BFB379900",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i127EE8D5B5CE44948874481DA6CAF7BB",
+      "defaultName" : "Professional services"
+    }, {
+      "storeID" : "i1AB552150CBA40A5A185A7D68B43EA92",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE173615EBEE84C4BAFD17E15AA5D9D15",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M10",
+    "searchPath" : "CAMID(\"IBMId:u:derek.mcintosh@ibm.com\")/folder[@name='My Folders']/folder[@name='SMB']/folder[@name='Data']/folder[@name='Source Files']/uploadedFile[@name='SMB_f_Budget.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i3BC2E25ADB904E04B8995A5B4B8ECA12",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i003724A1F79949D58542F08500158B53",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i97A0F5566CBA45A98627A01BFB379900",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i127EE8D5B5CE44948874481DA6CAF7BB",
+      "defaultName" : "Professional services"
+    }, {
+      "storeID" : "i1AB552150CBA40A5A185A7D68B43EA92",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE173615EBEE84C4BAFD17E15AA5D9D15",
+      "defaultName" : "Source files"
+    } ]
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "RESERVED_DefaultParameterValueSet",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "Chart_of_Accounts",
+    "ref" : [ "M1.SMB_d_Chart_of_Accounts_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Code",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Account_Code",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account Code"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Name",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Account_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "FS_Type",
+        "propertyOverride" : [ "label" ],
+        "expression" : "FS_Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "FS Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Parent1",
+        "expression" : "Parent1",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Parent1"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Parent2",
+        "expression" : "Parent2",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Parent2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Parent3",
+        "expression" : "Parent3",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Parent3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Normal_Balance",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Normal_Balance",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Normal Balance"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":557.1262045900157,\"y\":-177.7590956608023}"
+    }, {
+      "name" : "_MUI_propertySetByUser_identifier",
+      "value" : "true"
+    } ],
+    "label" : "Chart of Accounts"
+  }, {
+    "identifier" : "Contacts",
+    "ref" : [ "M2.SMB_d_Contacts_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Contact_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Contact_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Contact ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Contact_Name",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Contact_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Contact Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Contact_Type",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Contact_Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Contact Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Primary_Telephone",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Primary_Telephone",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Primary Telephone"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Primary_Email",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Primary_Email",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Primary Email"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BillTo_Attention",
+        "propertyOverride" : [ "label" ],
+        "expression" : "BillTo_Attention",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Bill To Attention"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BillTo_Street_Address1",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_taxonomy", "taxonomy" ],
+        "expression" : "BillTo_Street_Address1",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_taxonomy",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Bill To Street Address1",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStreetAddress",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BillTo_Street_Address2",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_taxonomy", "taxonomy" ],
+        "expression" : "BillTo_Street_Address2",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_taxonomy",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Bill To Street Address2",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStreetAddress",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BillTo_City",
+        "propertyOverride" : [ "label" ],
+        "expression" : "BillTo_City",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Bill To City",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BillTo_State",
+        "propertyOverride" : [ "label" ],
+        "expression" : "BillTo_State",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Bill To State/Province",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BillTo_Zip_Code",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "BillTo_Zip_Code",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Bill To Zip/Postal Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cPostalCode",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BillTo_Country",
+        "propertyOverride" : [ "label" ],
+        "expression" : "BillTo_Country",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Bill To Country",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCountry",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BillTo_Telephone",
+        "propertyOverride" : [ "label" ],
+        "expression" : "BillTo_Telephone",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Bill To Telephone"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ShipTo_Attention",
+        "propertyOverride" : [ "label" ],
+        "expression" : "ShipTo_Attention",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ship To Attention"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ShipTo_Street_Address1",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_taxonomy", "taxonomy" ],
+        "expression" : "ShipTo_Street_Address1",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_taxonomy",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ship To Street Address1",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStreetAddress",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ShipTo_Street_Address2",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_taxonomy", "taxonomy" ],
+        "expression" : "ShipTo_Street_Address2",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_taxonomy",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ship To Street Address2",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStreetAddress",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ShipTo_City",
+        "propertyOverride" : [ "label" ],
+        "expression" : "ShipTo_City",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ship To City",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ShipTo_State",
+        "propertyOverride" : [ "label" ],
+        "expression" : "ShipTo_State",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ship To State/Province",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ShipTo_Zip_Code",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "ShipTo_Zip_Code",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ship To Zip/Postal Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cPostalCode",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ShipTo_Country",
+        "propertyOverride" : [ "label" ],
+        "expression" : "ShipTo_Country",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ship To Country",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCountry",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ShipTo_Telephone",
+        "propertyOverride" : [ "label" ],
+        "expression" : "ShipTo_Telephone",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ship To Telephone"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":857.2943516272044,\"y\":-178.66105889580336}"
+    }, {
+      "name" : "_MUI_propertySetByUser_identifier",
+      "value" : "true"
+    } ],
+    "label" : "Contacts"
+  }, {
+    "identifier" : "Dates",
+    "ref" : [ "M3.SMB_d_Dates_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Date_",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_taxonomy", "taxonomy" ],
+        "expression" : "Date_",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_taxonomy",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDay",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Date_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Date_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Date ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Weekday_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Weekday_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Weekday ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Weekday_Desc",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Weekday_Desc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Weekday",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDay",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Week_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week ID",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cWeek",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week_Start_Date",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "minimum( Date_ for Calendar_Year_ID, Week_ID)",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week Start Date"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Week_Desc  + ' (' + cast(Week_Start_Date, char(10)) + ')'",
+        "nullable" : false,
+        "datatype" : "VARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week_Name",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Week_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week Name",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cWeek",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Week_Desc",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Week_Desc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Week Description",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cWeek",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Month_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month Number",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Fiscal_Period_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Fiscal_Period_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Fiscal Period ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_Name",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_facetDefinition", "facetDefinition" ],
+        "expression" : "Month_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_facetDefinition",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "Month_ID",
+              "nullPlacement" : "last",
+              "order" : "ascending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "Month",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_Desc",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Month_Desc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month Description",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Calendar_Quarter_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Calendar_Quarter_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Calendar Quarter ID",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Calendar_Quarter_Name",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Calendar_Quarter_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Calendar_Quarter_Desc",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Calendar_Quarter_Desc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter Description",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Calendar_Year_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Calendar_Year_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Available_Work_Hours",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "IF ( Weekday_ID in (1,2,3,4,5) )\nTHEN (8)\nELSE (0)",
+        "nullable" : false,
+        "datatype" : "INTEGER",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Available Work Hours"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "hidden" : false,
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":846.5635811262725,\"y\":323.5505661767454}"
+    }, {
+      "name" : "_MUI_propertySetByUser_hidden",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_identifier",
+      "value" : "true"
+    } ],
+    "label" : "Dates"
+  }, {
+    "identifier" : "Employees",
+    "ref" : [ "M4.SMB_d_Employees_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Employee_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Employee_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Employee ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Employee",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Last_Name + ', ' + First_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Employee"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Title",
+        "expression" : "Title",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Title"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "First_Name",
+        "propertyOverride" : [ "label" ],
+        "expression" : "First_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "First Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Middle_Name",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Middle_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Middle Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Last_Name",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Last_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Last Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Position_Title",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Position_Title",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Position Title"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Street_Address1",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Street_Address1",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Street Address1",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStreetAddress",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Street_Address2",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Street_Address2",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Street Address2",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStreetAddress",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "City",
+        "expression" : "City",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "City",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "State_",
+        "propertyOverride" : [ "label" ],
+        "expression" : "State_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "State/Province",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Zip_Code",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Zip_Code",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Zip/Postal Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cPostalCode",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Country",
+        "expression" : "Country",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Country",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCountry",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Telephone",
+        "expression" : "Telephone",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Telephone"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Email",
+        "expression" : "Email",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Email"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Start_Date",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Start_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Start Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Termination_Date",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Termination_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Termination Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Billable_YN",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Billable_YN",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Billable Employee (Y/N)"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Current_Bill_Rate",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "label" ],
+        "expression" : "Current_Bill_Rate",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Current Bill Rate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Bill_Rate_UOM",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Bill_Rate_UOM",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Bill Rate Unit of Measure"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Salary",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Salary",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Salary"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":1625.5039733509127,\"y\":-172.1223183852619}"
+    }, {
+      "name" : "_MUI_propertySetByUser_identifier",
+      "value" : "true"
+    } ],
+    "label" : "Employees"
+  }, {
+    "identifier" : "Projects",
+    "ref" : [ "M5.SMB_d_Projects_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Project_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Project_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Project ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Project_Name",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Project_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Project Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Project_Type",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Project_Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Project Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Project_Manager",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Project_Manager",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Project Manager"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Project_Description",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Project_Description",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Project Description"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Project_Start_Date",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Project_Start_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Project Start Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Project_End_Date",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Project_End_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Project End Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Customer_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Customer_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Customer ID"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":1320.9138728468229,\"y\":-175.10041450623518}"
+    }, {
+      "name" : "_MUI_propertySetByUser_identifier",
+      "value" : "true"
+    } ],
+    "label" : "Projects"
+  }, {
+    "identifier" : "Employee_Timesheet",
+    "ref" : [ "M7.SMB_f_Employee_Timesheet_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Entry_Date",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Entry_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Entry Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Project_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Project_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Project ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Employee_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Employee_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Employee ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Time_Hours",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_taxonomy", "taxonomy", "property._MUI_propertySetByUser_identifier", "identifier" ],
+        "expression" : "Time_Hours",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_taxonomy",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_identifier",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Billed Hours",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cNone",
+          "class" : "cNone"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Hourly_Bill_Rate",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "Hourly_Bill_Rate",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Hourly Bill Rate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Invoiced_Amount",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Invoiced_Amount",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Invoiced Amount"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Invoice_Currency",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Invoice_Currency",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Invoice Currency"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "FX_Rate_To_USD",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "label" ],
+        "expression" : "FX_Rate_To_USD",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "FX Rate To USD"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Total_USD_Billings",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Total_USD_Billings",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Total USD Billings"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Description_of_Work",
+        "expression" : "Description_of_Work",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Description of Work"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":1479.179356359261,\"y\":53.48187870715668}"
+    }, {
+      "name" : "_MUI_propertySetByUser_identifier",
+      "value" : "true"
+    } ],
+    "label" : "Employee Timesheet"
+  }, {
+    "identifier" : "Expenses_Subledger",
+    "ref" : [ "M8.SMB_f_Expenses_Ledger_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Transaction_No",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Transaction_No",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Transaction No"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Ledger_Date",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Ledger_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ledger Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Code",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Account_Code",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account Code"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Contact_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Contact_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Contact ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Ledger_Type",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Ledger_Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ledger Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Document_Ref",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Document_Ref",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Document Ref"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Description",
+        "expression" : "Description",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Description"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Dollar_Amount",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_identifier", "identifier" ],
+        "expression" : "Dollar_Amount",
+        "nullable" : true,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_identifier",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Expense Dollar Amount"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Reporting_Amount",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Dollar_Amount * -1",
+        "nullable" : true,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_identifier",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_comment",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "comment" : "Expense Reporting Amount",
+        "label" : "Expense"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "property" : [ {
+      "name" : "_MUI_propertySetByUser_identifier",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":372.70944635746247,\"y\":55.18465278449273}"
+    } ],
+    "label" : "Expenses Subledger"
+  }, {
+    "identifier" : "Revenue_subledger",
+    "ref" : [ "M9.SMB_f_Sales_Ledger_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Transaction_No",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Transaction_No",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Transaction No"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Ledger_Date",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Ledger_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ledger Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Code",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Account_Code",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account Code"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Contact_ID",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Contact_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Contact ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Ledger_Type",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Ledger_Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ledger Type",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCounty",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Document_Ref",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Document_Ref",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Document Ref"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Description",
+        "expression" : "Description",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Description"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Dollar_Amount",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_identifier", "identifier" ],
+        "expression" : "Dollar_Amount",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_identifier",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Revenue Dollar Amount"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Reporting_Amount",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Dollar_Amount * -1",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_identifier",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_comment",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "comment" : "Revenue Reporting Amount",
+        "label" : "Revenue"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "property" : [ {
+      "name" : "_MUI_propertySetByUser_identifier",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":702.5913006487508,\"y\":58.9740926723548}"
+    } ],
+    "label" : "Revenue Subledger"
+  }, {
+    "identifier" : "Budget",
+    "ref" : [ "M10.SMB_f_Budget_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Budget_Date",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Budget_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Budget Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Code",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Account_Code",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account Code"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Budget_Type",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Budget_Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Budget Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Dollar_Amount",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Dollar_Amount",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Budget Dollar Amount"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Reporting_Amount",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Dollar_Amount * -1",
+        "nullable" : false,
+        "datatype" : "LONG",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_comment",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "comment" : "Reporting Amount",
+        "label" : "Budget Reporting Amount"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Sales_Target",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "IF ( Budget_Type = 'Sales Target')\nTHEN (Reporting_Amount)\nELSE (0)",
+        "nullable" : false,
+        "datatype" : "LONG",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Sales Target"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Budget",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "IF ( Budget_Type = 'Budget')\nTHEN (Reporting_Amount)\nELSE (0)",
+        "nullable" : false,
+        "datatype" : "LONG",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Budget"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":90.0696969378946,\"y\":56.63133008250304}"
+    }, {
+      "name" : "_MUI_propertySetByUser_identifier",
+      "value" : "true"
+    } ],
+    "label" : "Budget"
+  }, {
+    "identifier" : "General_Ledger",
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Transaction_No",
+        "propertyOverride" : [ "label" ],
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Transaction No"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Ledger_Date",
+        "propertyOverride" : [ "label" ],
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ledger Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Code",
+        "propertyOverride" : [ "label" ],
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account Code"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Contact_ID",
+        "propertyOverride" : [ "label" ],
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Contact ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Ledger_Type",
+        "propertyOverride" : [ "label" ],
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Ledger Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Document_Ref",
+        "propertyOverride" : [ "label" ],
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Document Ref"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Description",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Description"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Dollar_Amount",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_identifier", "identifier" ],
+        "nullable" : true,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_identifier",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Expense Dollar Amount"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Reporting_Amount",
+        "propertyOverride" : [ "NEW" ],
+        "nullable" : true,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_identifier",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_comment",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "comment" : "Expense Reporting Amount",
+        "label" : "Expense"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "label", "identifier", "property._MUI_diagramNodePosition" ],
+    "queryOperation" : {
+      "duplicates" : "remove",
+      "setOperation" : "UNION",
+      "queryRef" : [ "Expenses_Subledger", "Revenue_subledger" ]
+    },
+    "instanceType" : "copy",
+    "classifier" : "operationQuerySubject",
+    "property" : [ {
+      "name" : "_MUI_propertySetByUser_identifier",
+      "value" : "\"true\""
+    }, {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":1035.392920828849,\"y\":60.83530987672921}"
+    } ],
+    "label" : "General Ledger"
+  } ],
+  "property" : [ {
+    "name" : "_MUI_diagramZoomControlPosition",
+    "value" : "{\"x\":-4,\"y\":-51}"
+  }, {
+    "name" : "_MUI_diagramZoomAndPan",
+    "value" : "{\"scale\":0.7,\"translate\":[-177.5822151001587,210.5688855227183]}"
+  }, {
+    "name" : "_MUI_diagramLegendPosition",
+    "value" : "{\"x\":-12,\"y\":384}"
+  } ],
+  "lastModified" : "2023-07-27T16:53:03.857Z",
+  "relationship" : [ {
+    "identifier" : "Employees_Employee_Timesheet",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Employees",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Employees_Employee_Timesheet",
+    "link" : [ {
+      "leftRef" : "Employee_ID",
+      "rightRef" : "Employee_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Employee_Timesheet",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Employees<-->Employee_Timesheet"
+  }, {
+    "identifier" : "Projects_Employee_Timesheet",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Projects",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Projects_Employee_Timesheet",
+    "link" : [ {
+      "leftRef" : "Project_ID",
+      "rightRef" : "Project_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Employee_Timesheet",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Projects<-->Employee_Timesheet"
+  }, {
+    "identifier" : "Chart_of_Accounts_Expenses_Ledger",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Chart_of_Accounts",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Chart_of_Accounts_Expenses_Ledger",
+    "link" : [ {
+      "leftRef" : "Account_Code",
+      "rightRef" : "Account_Code",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Expenses_Subledger",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Chart_of_Accounts<-->Expenses_Ledger"
+  }, {
+    "identifier" : "Chart_of_Accounts_Sales_Ledger",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Chart_of_Accounts",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Chart_of_Accounts_Sales_Ledger",
+    "link" : [ {
+      "leftRef" : "Account_Code",
+      "rightRef" : "Account_Code",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Revenue_subledger",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Chart_of_Accounts<-->Sales_Ledger"
+  }, {
+    "identifier" : "Contacts_Expenses_Ledger",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Contacts",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Contacts_Expenses_Ledger",
+    "link" : [ {
+      "leftRef" : "Contact_ID",
+      "rightRef" : "Contact_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Expenses_Subledger",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Contacts<-->Expenses_Ledger"
+  }, {
+    "identifier" : "Contacts_Sales_Ledger",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Contacts",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Contacts_Sales_Ledger",
+    "link" : [ {
+      "leftRef" : "Contact_ID",
+      "rightRef" : "Contact_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Revenue_subledger",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Contacts<-->Sales_Ledger"
+  }, {
+    "identifier" : "Contacts_Projects",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Contacts",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Contacts_Projects",
+    "link" : [ {
+      "leftRef" : "Contact_ID",
+      "rightRef" : "Customer_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Projects",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Contacts<-->Projects"
+  }, {
+    "identifier" : "Chart_of_Accounts_Budget",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Chart_of_Accounts",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Chart_of_Accounts_Budget",
+    "link" : [ {
+      "leftRef" : "Account_Code",
+      "rightRef" : "Account_Code",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Budget",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Chart_of_Accounts<-->Budget"
+  }, {
+    "identifier" : "SMB_d_Dates_csv_Budget",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Dates",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "SMB_d_Dates_csv_Budget",
+    "link" : [ {
+      "leftRef" : "Date_",
+      "rightRef" : "Budget_Date",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Budget",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "SMB_d_Dates_csv<-->Budget"
+  }, {
+    "identifier" : "SMB_d_Dates_csv_Expenses_Subledger",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Dates",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "SMB_d_Dates_csv_Expenses_Subledger",
+    "link" : [ {
+      "leftRef" : "Date_",
+      "rightRef" : "Ledger_Date",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Expenses_Subledger",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "SMB_d_Dates_csv<-->Expenses_Subledger"
+  }, {
+    "identifier" : "SMB_d_Dates_csv_Revenue_subledger",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Dates",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "SMB_d_Dates_csv_Revenue_subledger",
+    "link" : [ {
+      "leftRef" : "Date_",
+      "rightRef" : "Ledger_Date",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Revenue_subledger",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "SMB_d_Dates_csv<-->Revenue_subledger"
+  }, {
+    "identifier" : "SMB_d_Dates_csv_Employee_Timesheet",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Dates",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "SMB_d_Dates_csv_Employee_Timesheet",
+    "link" : [ {
+      "leftRef" : "Date_",
+      "rightRef" : "Entry_Date",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Employee_Timesheet",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "SMB_d_Dates_csv<-->Employee_Timesheet"
+  }, {
+    "identifier" : "Contacts_General_Ledger",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Contacts",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Contacts_General_Ledger",
+    "link" : [ {
+      "leftRef" : "Contact_ID",
+      "rightRef" : "Contact_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "General_Ledger",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Contacts<-->General_Ledger"
+  }, {
+    "identifier" : "Dates_General_Ledger",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Dates",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Dates_General_Ledger",
+    "link" : [ {
+      "leftRef" : "Date_",
+      "rightRef" : "Ledger_Date",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "General_Ledger",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Dates<-->General_Ledger"
+  }, {
+    "identifier" : "General_Ledger_Chart_of_Accounts",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "General_Ledger",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "General_Ledger_Chart_of_Accounts",
+    "link" : [ {
+      "leftRef" : "Account_Code",
+      "rightRef" : "Account_Code",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Chart_of_Accounts",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "General_Ledger<-->Chart_of_Accounts"
+  } ],
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "ref" : "General_Ledger"
+    }, {
+      "ref" : "Dates"
+    }, {
+      "ref" : "Chart_of_Accounts"
+    }, {
+      "ref" : "Contacts"
+    }, {
+      "ref" : "Employees"
+    }, {
+      "ref" : "Projects"
+    }, {
+      "ref" : "Employee_Timesheet"
+    }, {
+      "folder" : {
+        "folderItem" : [ {
+          "ref" : "AVG_Billing_Employee"
+        }, {
+          "ref" : "Resource_Utilization"
+        } ],
+        "identifier" : "New_folder",
+        "propertyOverride" : [ "label" ],
+        "label" : "Employee Timesheet Calculations"
+      }
+    }, {
+      "ref" : "Revenue_subledger"
+    }, {
+      "folder" : {
+        "folderItem" : [ {
+          "ref" : "Revenue_Variance_Amount"
+        }, {
+          "ref" : "Revenue_Variance"
+        } ],
+        "identifier" : "New_folder_2",
+        "propertyOverride" : [ "label" ],
+        "label" : "Revenue Subledger Calculations"
+      }
+    }, {
+      "ref" : "Expenses_Subledger"
+    }, {
+      "folder" : {
+        "folderItem" : [ {
+          "ref" : "Profit_Margin"
+        }, {
+          "ref" : "Profit_Loss"
+        }, {
+          "ref" : "Variance_"
+        }, {
+          "ref" : "Variance_Amount"
+        } ],
+        "identifier" : "New_folder_1",
+        "propertyOverride" : [ "label" ],
+        "label" : "General Ledger Calculations"
+      }
+    }, {
+      "ref" : "Budget"
+    } ]
+  } ]
+}

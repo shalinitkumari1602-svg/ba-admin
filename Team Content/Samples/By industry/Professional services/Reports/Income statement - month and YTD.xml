@@ -1,0 +1,1725 @@
+<report xmlns="http://developer.cognos.com/schemas/report/17.6/" expressionLocale="en-us" useStyleVersion="latest">
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/16.2/" to "http://developer.cognos.com/schemas/report/17.0/" at 2023-7-28. 7:19:29-->
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/15.6/" to "http://developer.cognos.com/schemas/report/16.0/" at 2021-7-5. 10:5:57-->
+  				
+				
+  <drillBehavior/>
+  				
+  <layouts>
+    <layout>
+      <reportPages>
+        <page name="Income Statement">
+          <style>
+            <defaultStyles>
+              <defaultStyle refStyle="pg"/>
+            </defaultStyles>
+            <CSS value=""/>
+          </style>
+          <pageBody>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="pb"/>
+              </defaultStyles>
+            </style>
+            <contents>
+              <crosstab horizontalPagination="true" name="Crosstab1" refQuery="Actuals and Budgets" rowsPerPage="1000">
+                <crosstabCorner>
+                  <contents/>
+                  <style>
+                    <defaultStyles>
+                      <defaultStyle refStyle="xm"/>
+                    </defaultStyles>
+                    <CSS value="background-color:#1165AD;border-top:1pt solid silver;border-left:1pt solid silver"/>
+                  </style>
+                </crosstabCorner>
+                <noDataHandler>
+                  <contents>
+                    <block>
+                      <contents>
+                        <textItem>
+                          <dataSource>
+                            <staticValue>No Data Available</staticValue>
+                          </dataSource>
+                        </textItem>
+                      </contents>
+                      <style>
+                        <CSS value="padding:16px;"/>
+                      </style>
+                    </block>
+                  </contents>
+                </noDataHandler>
+                <style>
+                  <CSS value="border-collapse:collapse"/>
+                  <defaultStyles>
+                    <defaultStyle refStyle="xt"/>
+                  </defaultStyles>
+                </style>
+                <crosstabRows>
+                  <crosstabNode>
+                    <crosstabNestedNodes>
+                      <crosstabNode>
+                        <crosstabNestedNodes>
+                          <crosstabNode>
+                            <crosstabNestedNodes>
+                              <crosstabNode>
+                                <crosstabNestedNodes>
+                                  <crosstabNode>
+                                    <crosstabNodeMembers>
+                                      <crosstabNodeMember edgeLocation="e2" refDataItem="Account Name">
+                                        <style>
+                                          <defaultStyles>
+                                            <defaultStyle refStyle="ml"/>
+                                          </defaultStyles>
+                                          <CSS value="white-space:nowrap"/>
+                                        </style>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <memberCaption/>
+                                            </dataSource>
+                                          </textItem>
+                                        </contents>
+                                      </crosstabNodeMember>
+                                    </crosstabNodeMembers>
+                                  </crosstabNode>
+                                </crosstabNestedNodes>
+                                <crosstabNodeMembers>
+                                  <crosstabNodeMember edgeLocation="e1" refDataItem="Account Code">
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ml"/>
+                                      </defaultStyles>
+                                    </style>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <memberCaption/>
+                                        </dataSource>
+                                      </textItem>
+                                    </contents>
+                                  </crosstabNodeMember>
+                                </crosstabNodeMembers>
+                              </crosstabNode>
+                            </crosstabNestedNodes>
+                            <crosstabNodeMembers>
+                              <crosstabNodeMember edgeLocation="e6" refDataItem="Parent3">
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="ml"/>
+                                  </defaultStyles>
+                                </style>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <dataItemValue refDataItem="Parent3"/>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                              </crosstabNodeMember>
+                            </crosstabNodeMembers>
+                          </crosstabNode>
+                          <crosstabNode>
+                            <crosstabNodeMembers>
+                              <crosstabNodeMember edgeLocation="e13" refDataItem="Summary(Parent3)">
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="il"/>
+                                  </defaultStyles>
+                                </style>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <dataItemValue refDataItem="Parent2"/>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                                <factCell>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="iv"/>
+                                    </defaultStyles>
+                                  </style>
+                                </factCell>
+                              </crosstabNodeMember>
+                            </crosstabNodeMembers>
+                          </crosstabNode>
+                        </crosstabNestedNodes>
+                        <crosstabNodeMembers>
+                          <crosstabNodeMember edgeLocation="e5" refDataItem="Parent2">
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ml"/>
+                              </defaultStyles>
+                            </style>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <dataItemValue refDataItem="Parent2"/>
+                                </dataSource>
+                              </textItem>
+                            </contents>
+                            <sortList>
+                              <sortItem refDataItem="Parent2" sortOrder="descending"/>
+                            </sortList>
+                          </crosstabNodeMember>
+                        </crosstabNodeMembers>
+                      </crosstabNode>
+                    </crosstabNestedNodes>
+                    <crosstabNodeMembers>
+                      <crosstabNodeMember edgeLocation="e4" refDataItem="Parent1">
+                        <style>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ml"/>
+                          </defaultStyles>
+                        </style>
+                        <contents>
+                          <textItem>
+                            <dataSource>
+                              <dataItemValue refDataItem="Parent1"/>
+                            </dataSource>
+                          </textItem>
+                        </contents>
+                      </crosstabNodeMember>
+                    </crosstabNodeMembers>
+                  </crosstabNode>
+                  <crosstabNode>
+                    <crosstabNodeMembers>
+                      <crosstabNodeMember edgeLocation="e15" refDataItem="Summary(Parent1)">
+                        <style>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ol"/>
+                          </defaultStyles>
+                        </style>
+                        <contents>
+                          <textItem>
+                            <dataSource>
+                              <staticValue>Net Income (Loss)</staticValue>
+                            </dataSource>
+                          </textItem>
+                        </contents>
+                        <factCell>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="ov"/>
+                            </defaultStyles>
+                          </style>
+                        </factCell>
+                      </crosstabNodeMember>
+                    </crosstabNodeMembers>
+                  </crosstabNode>
+                </crosstabRows>
+                <crosstabColumns>
+                  <crosstabNode>
+                    <crosstabNodeMembers>
+                      <crosstabNodeMember edgeLocation="e3" refDataItem="Month Name">
+                        <style>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ml"/>
+                          </defaultStyles>
+                          <CSS value="text-align:center"/>
+                        </style>
+                        <contents>
+                          <textItem>
+                            <dataSource>
+                              <memberCaption/>
+                            </dataSource>
+                          </textItem>
+                        </contents>
+                        <sortList>
+                          <sortItem refDataItem="Month ID"/>
+                        </sortList>
+                      </crosstabNodeMember>
+                    </crosstabNodeMembers>
+                    <crosstabNestedNodes>
+                      <crosstabNode>
+                        <crosstabNodeMembers>
+                          <crosstabNodeMember edgeLocation="e7" refDataItem="Period Dollar Amount">
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ml"/>
+                              </defaultStyles>
+                              <CSS value="text-align:center"/>
+                            </style>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <dataItemLabel refDataItem="Period Dollar Amount"/>
+                                </dataSource>
+                              </textItem>
+                            </contents>
+                          </crosstabNodeMember>
+                        </crosstabNodeMembers>
+                      </crosstabNode>
+                      <crosstabNode>
+                        <crosstabNodeMembers>
+                          <crosstabNodeMember edgeLocation="e8" refDataItem="Period Budget Amount">
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ml"/>
+                              </defaultStyles>
+                              <CSS value="text-align:center"/>
+                            </style>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <dataItemLabel refDataItem="Period Budget Amount"/>
+                                </dataSource>
+                              </textItem>
+                            </contents>
+                          </crosstabNodeMember>
+                        </crosstabNodeMembers>
+                      </crosstabNode>
+                      <crosstabNode>
+                        <crosstabNodeMembers>
+                          <crosstabNodeMember edgeLocation="e9" refDataItem="Period Variance Amount">
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ml"/>
+                              </defaultStyles>
+                              <CSS value="text-align:center"/>
+                            </style>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <dataItemLabel refDataItem="Period Variance Amount"/>
+                                </dataSource>
+                              </textItem>
+                            </contents>
+                          </crosstabNodeMember>
+                        </crosstabNodeMembers>
+                      </crosstabNode>
+                      <crosstabNode>
+                        <crosstabNodeMembers>
+                          <crosstabNodeMember edgeLocation="e10" refDataItem="Period Variance %">
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ml"/>
+                              </defaultStyles>
+                              <CSS value="text-align:center"/>
+                            </style>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <dataItemLabel refDataItem="Period Variance %"/>
+                                </dataSource>
+                              </textItem>
+                            </contents>
+                          </crosstabNodeMember>
+                        </crosstabNodeMembers>
+                      </crosstabNode>
+                    </crosstabNestedNodes>
+                  </crosstabNode>
+                  <crosstabNode>
+                    <crosstabNestedNodes>
+                      <crosstabNode>
+                        <crosstabNodeMembers>
+                          <crosstabNodeMember edgeLocation="e11" refDataItem="Period Dollar Amount">
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ml"/>
+                              </defaultStyles>
+                              <CSS value="text-align:center"/>
+                            </style>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <dataItemLabel refDataItem="Period Dollar Amount"/>
+                                </dataSource>
+                              </textItem>
+                            </contents>
+                          </crosstabNodeMember>
+                        </crosstabNodeMembers>
+                      </crosstabNode>
+                      <crosstabNode>
+                        <crosstabNodeMembers>
+                          <crosstabNodeMember edgeLocation="e12" refDataItem="Period Budget Amount">
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ml"/>
+                              </defaultStyles>
+                              <CSS value="text-align:center"/>
+                            </style>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <dataItemLabel refDataItem="Period Budget Amount"/>
+                                </dataSource>
+                              </textItem>
+                            </contents>
+                          </crosstabNodeMember>
+                        </crosstabNodeMembers>
+                      </crosstabNode>
+                      <crosstabNode>
+                        <crosstabNodeMembers>
+                          <crosstabNodeMember edgeLocation="e14" refDataItem="Period Variance Amount">
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ml"/>
+                              </defaultStyles>
+                              <CSS value="text-align:center"/>
+                            </style>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <dataItemLabel refDataItem="Period Variance Amount"/>
+                                </dataSource>
+                              </textItem>
+                            </contents>
+                          </crosstabNodeMember>
+                        </crosstabNodeMembers>
+                      </crosstabNode>
+                      <crosstabNode>
+                        <crosstabNodeMembers>
+                          <crosstabNodeMember edgeLocation="e16" refDataItem="Period Variance %">
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ml"/>
+                              </defaultStyles>
+                              <CSS value="text-align:center"/>
+                            </style>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <dataItemLabel refDataItem="Period Variance %"/>
+                                </dataSource>
+                              </textItem>
+                            </contents>
+                          </crosstabNodeMember>
+                        </crosstabNodeMembers>
+                      </crosstabNode>
+                    </crosstabNestedNodes>
+                    <crosstabNodeMembers>
+                      <crosstabNodeMember edgeLocation="e17" refDataItem="Calendar Year ID">
+                        <style>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ml"/>
+                          </defaultStyles>
+                          <CSS value="text-align:center"/>
+                        </style>
+                        <contents>
+                          <textItem>
+                            <dataSource>
+                              <memberCaption/>
+                            </dataSource>
+                          </textItem>
+                          <textItem>
+                            <dataSource>
+                              <staticValue> YTD</staticValue>
+                            </dataSource>
+                          </textItem>
+                        </contents>
+                      </crosstabNodeMember>
+                    </crosstabNodeMembers>
+                  </crosstabNode>
+                </crosstabColumns>
+                <crosstabIntersections>
+                  <crosstabIntersection column="e7" row="e2">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e8" row="e2">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e9" row="e2">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e10" row="e2">
+                    <style>
+                      <dataFormat>
+                        <percentFormat decimalSize="1" sign="()"/>
+                      </dataFormat>
+                    </style>
+                    <conditionalStyleRefs>
+                      <conditionalStyleRef refConditionalStyle="Highlight variance concerns"/>
+                    </conditionalStyleRefs>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e7" row="e13">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e8" row="e13">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e9" row="e13">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e10" row="e13">
+                    <style>
+                      <dataFormat>
+                        <percentFormat decimalSize="1" sign="()"/>
+                      </dataFormat>
+                    </style>
+                    <conditionalStyleRefs>
+                      <conditionalStyleRef refConditionalStyle="Highlight variance concerns"/>
+                    </conditionalStyleRefs>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e7" row="e15">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e8" row="e15">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e9" row="e15">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e10" row="e15">
+                    <style>
+                      <dataFormat>
+                        <percentFormat decimalSize="1" sign="()"/>
+                      </dataFormat>
+                    </style>
+                    <conditionalStyleRefs>
+                      <conditionalStyleRef refConditionalStyle="Highlight variance concerns"/>
+                    </conditionalStyleRefs>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e11" row="e2">
+                    <style>
+                      <CSS value="background-color:#F0F0F0"/>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e12" row="e2">
+                    <style>
+                      <CSS value="background-color:#F0F0F0"/>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e14" row="e2">
+                    <style>
+                      <CSS value="background-color:#F0F0F0"/>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e16" row="e2">
+                    <style>
+                      <CSS value="background-color:#F0F0F0"/>
+                      <dataFormat>
+                        <percentFormat decimalSize="1" sign="()"/>
+                      </dataFormat>
+                    </style>
+                    <conditionalStyleRefs>
+                      <conditionalStyleRef refConditionalStyle="Highlight variance concerns"/>
+                    </conditionalStyleRefs>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e11" row="e13">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e12" row="e13">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e14" row="e13">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e16" row="e13">
+                    <style>
+                      <dataFormat>
+                        <percentFormat decimalSize="1" sign="()"/>
+                      </dataFormat>
+                    </style>
+                    <conditionalStyleRefs>
+                      <conditionalStyleRef refConditionalStyle="Highlight variance concerns"/>
+                    </conditionalStyleRefs>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e11" row="e15">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e12" row="e15">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e14" row="e15">
+                    <style>
+                      <dataFormat>
+                        <numberFormat decimalSize="2" sign="()"/>
+                      </dataFormat>
+                    </style>
+                  </crosstabIntersection>
+                  <crosstabIntersection column="e16" row="e15">
+                    <style>
+                      <dataFormat>
+                        <percentFormat decimalSize="1" sign="()"/>
+                      </dataFormat>
+                    </style>
+                    <conditionalStyleRefs>
+                      <conditionalStyleRef refConditionalStyle="Highlight variance concerns"/>
+                    </conditionalStyleRefs>
+                  </crosstabIntersection>
+                </crosstabIntersections>
+                <crosstabFactCell>
+                  <contents>
+                    <textItem>
+                      <dataSource>
+                        <cellValue/>
+                      </dataSource>
+                    </textItem>
+                  </contents>
+                  <style>
+                    <defaultStyles>
+                      <defaultStyle refStyle="mv"/>
+                    </defaultStyles>
+                  </style>
+                </crosstabFactCell>
+              </crosstab>
+            </contents>
+          </pageBody>
+          <pageHeader>
+            <contents>
+              <block>
+                <contents>
+                  <table>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="tb"/>
+                      </defaultStyles>
+                      <CSS value="border-collapse:collapse"/>
+                    </style>
+                    <tableRows>
+                      <tableRow>
+                        <tableCells>
+                          <tableCell>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <staticValue>Select Year</staticValue>
+                                </dataSource>
+                                <style>
+                                  <CSS value="font-size:12pt"/>
+                                </style>
+                              </textItem>
+                            </contents>
+                            <style>
+                              <CSS value="padding-top:5px;padding-bottom:5px"/>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ta"/>
+                              </defaultStyles>
+                            </style>
+                          </tableCell>
+                          <tableCell>
+                            <contents>
+                              <selectValue hideAdornments="true" parameter="p_Year" refQuery="p_Year_Query1">
+                                <useItem refDataItem="Calendar Year ID"/>
+                                <sortList>
+                                  <sortItem refDataItem="Calendar Year ID" sortOrder="descending"/>
+                                </sortList>
+                                <headerText>
+                                  <defaultText/>
+                                </headerText>
+                                <style>
+                                  <CSS value="background-color:white;width:150px"/>
+                                </style>
+                              </selectValue>
+                            </contents>
+                            <style>
+                              <CSS value="width:30px"/>
+                            </style>
+                          </tableCell>
+                          <tableCell>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <staticValue>Select Month</staticValue>
+                                </dataSource>
+                                <style>
+                                  <CSS value="font-size:12pt"/>
+                                </style>
+                              </textItem>
+                            </contents>
+                            <style>
+                              <CSS value="padding-top:5px;padding-bottom:5px"/>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ta"/>
+                              </defaultStyles>
+                            </style>
+                          </tableCell>
+                          <tableCell>
+                            <contents>
+                              <selectValue hideAdornments="true" parameter="p_Month" refQuery="p_Month_Query1">
+                                <useItem refDataItem="Month ID">
+                                  <displayItem refDataItem="Month Name"/>
+                                </useItem>
+                                <sortList>
+                                  <sortItem refDataItem="Month ID"/>
+                                </sortList>
+                                <headerText>
+                                  <defaultText/>
+                                </headerText>
+                                <style>
+                                  <CSS value="background-color:white;width:150px"/>
+                                </style>
+                              </selectValue>
+                            </contents>
+                          </tableCell>
+                          <tableCell>
+                            <contents>
+                              <promptButton type="finish">
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <staticValue>Refresh</staticValue>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="bp"/>
+                                  </defaultStyles>
+                                </style>
+                              </promptButton>
+                            </contents>
+                          </tableCell>
+                        </tableCells>
+                      </tableRow>
+                    </tableRows>
+                  </table>
+                </contents>
+                <style>
+                  <CSS value="padding:5px;background-color:#EFEFEF;border:1pt solid gray"/>
+                </style>
+              </block>
+              <block>
+                <contents>
+                  <block>
+                    <contents>
+                      <block>
+                        <contents>
+                          <textItem>
+                            <dataSource>
+                              <staticValue>Income Statement - Monthly YTD</staticValue>
+                            </dataSource>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tt"/>
+                              </defaultStyles>
+                              <CSS value=""/>
+                            </style>
+                          </textItem>
+                        </contents>
+                        <style>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ta"/>
+                          </defaultStyles>
+                          <CSS value="padding-top:5px;padding-bottom:5px;width:40%;overflow:hidden"/>
+                        </style>
+                      </block>
+                      <table>
+                        <style>
+                          <defaultStyles>
+                            <defaultStyle refStyle="tb"/>
+                          </defaultStyles>
+                          <CSS value="border-collapse:collapse"/>
+                        </style>
+                        <tableRows>
+                          <tableRow>
+                            <tableCells>
+                              <tableCell>
+                                <contents>
+                                  <singleton name="Singleton2" refQuery="Actuals and Budgets">
+                                    <contents>
+                                      <table>
+                                        <style>
+                                          <defaultStyles>
+                                            <defaultStyle refStyle="tb"/>
+                                          </defaultStyles>
+                                          <CSS value="border-collapse:collapse;width:100%;height:100%"/>
+                                        </style>
+                                        <tableRows>
+                                          <tableRow>
+                                            <tableCells>
+                                              <tableCell>
+                                                <contents>
+                                                  <textItem>
+                                                    <dataSource>
+                                                      <staticValue>For Month Ending  </staticValue>
+                                                    </dataSource>
+                                                  </textItem>
+                                                </contents>
+                                                <style>
+                                                  <CSS value="white-space:nowrap"/>
+                                                </style>
+                                              </tableCell>
+                                              <tableCell>
+                                                <contents>
+                                                  <textItem>
+                                                    <dataSource>
+                                                      <dataItemValue refDataItem="Period End Display"/>
+                                                    </dataSource>
+                                                  </textItem>
+                                                </contents>
+                                                <style>
+                                                  <CSS value=""/>
+                                                </style>
+                                              </tableCell>
+                                            </tableCells>
+                                          </tableRow>
+                                        </tableRows>
+                                      </table>
+                                    </contents>
+                                  </singleton>
+                                </contents>
+                                <style>
+                                  <CSS value="height:100%"/>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="GuidedLayoutTopPadding"/>
+                                  </defaultStyles>
+                                </style>
+                              </tableCell>
+                            </tableCells>
+                          </tableRow>
+                        </tableRows>
+                      </table>
+                    </contents>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="ta"/>
+                      </defaultStyles>
+                    </style>
+                  </block>
+                </contents>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="ta"/>
+                  </defaultStyles>
+                </style>
+              </block>
+            </contents>
+          </pageHeader>
+          <pageFooter>
+            <contents>
+              <table>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="border-collapse:collapse;width:100%"/>
+                </style>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <date>
+                            <style>
+                              <dataFormat>
+                                <dateFormat/>
+                              </dataFormat>
+                            </style>
+                          </date>
+                        </contents>
+                        <style>
+                          <CSS value="width:33%"/>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <pageNumber/>
+                        </contents>
+                        <style>
+                          <CSS value="width:34%;text-align:center"/>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <time>
+                            <style>
+                              <dataFormat>
+                                <timeFormat clock="24-hour" showTimeZone="true"/>
+                              </dataFormat>
+                            </style>
+                          </time>
+                        </contents>
+                        <style>
+                          <CSS value="width:33%;text-align:right"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="GuidedLayoutLeftPadding"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+              </table>
+            </contents>
+          </pageFooter>
+          <XMLAttributes>
+            <XMLAttribute name="RS_legacyDrillDown" output="no" value="0"/>
+          </XMLAttributes>
+        </page>
+      </reportPages>
+      <promptPages>
+        <page name="Prompt page1">
+          <pageHeader>
+            <contents>
+              <block>
+                <contents>
+                  <table>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="tb"/>
+                      </defaultStyles>
+                      <CSS value="border-collapse:collapse;width:100%"/>
+                    </style>
+                    <tableRows>
+                      <tableRow>
+                        <tableCells>
+                          <tableCell>
+                            <contents>
+                              <table>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="tb"/>
+                                  </defaultStyles>
+                                  <CSS value="border-collapse:collapse;width:100%"/>
+                                </style>
+                                <tableRows>
+                                  <tableRow>
+                                    <tableCells>
+                                      <tableCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>This sample report is based on a data set for a fictional digital marketing company.  This crosstab report displays monthly YTD Income Statement data.  Conditional formatting has been applied to the Variance % column to highlight where revenue accounts falls below budget or when expense accounts exceed budget.</staticValue>
+                                            </dataSource>
+                                            <style>
+                                              <CSS value="color:white"/>
+                                            </style>
+                                          </textItem>
+                                        </contents>
+                                        <style>
+                                          <CSS value="padding-bottom:3px;text-align:center"/>
+                                        </style>
+                                      </tableCell>
+                                    </tableCells>
+                                  </tableRow>
+                                </tableRows>
+                              </table>
+                            </contents>
+                            <style>
+                              <CSS value="padding:20px 40px 20px 40px;border-top-style:none;border-right-style:none;border-bottom-style:none;border-left-style:none;background-color:#343334;font-family:Arial;font-size:10pt;font-weight:normal;font-style:normal;text-align:left;vertical-align:top"/>
+                            </style>
+                          </tableCell>
+                        </tableCells>
+                      </tableRow>
+                      <tableRow>
+                        <tableCells>
+                          <tableCell>
+                            <contents>
+                              <image>
+                                <dataSource>
+                                  <staticValue>../samples/images/Header_tip_arrow.png</staticValue>
+                                </dataSource>
+                                <style>
+                                  <CSS value="margin:0px;border-top-style:none;border-right-style:none;border-bottom-style:none;border-left-style:none;vertical-align:text-top"/>
+                                </style>
+                              </image>
+                            </contents>
+                            <style>
+                              <CSS value="padding:0px;border-top-style:none;border-right-style:none;border-bottom-style:none;border-left-style:none;text-align:center;vertical-align:top"/>
+                            </style>
+                          </tableCell>
+                        </tableCells>
+                      </tableRow>
+                    </tableRows>
+                  </table>
+                </contents>
+                <style>
+                  <CSS value="padding:10px 60px 10px 60px"/>
+                </style>
+              </block>
+              <block>
+                <contents>
+                  <textItem>
+                    <dataSource>
+                      <staticValue>Income Statement</staticValue>
+                    </dataSource>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="tt"/>
+                      </defaultStyles>
+                      <CSS value="font-size:14pt"/>
+                    </style>
+                  </textItem>
+                </contents>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="ta"/>
+                  </defaultStyles>
+                  <CSS value="padding-top:5px;padding-bottom:5px;width:40%;overflow:hidden"/>
+                </style>
+              </block>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="hp"/>
+              </defaultStyles>
+              <CSS value="text-align:center;padding-top:20px"/>
+            </style>
+          </pageHeader>
+          <pageBody>
+            <contents>
+              <table>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="border-collapse:collapse;width:100%"/>
+                </style>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <block>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <staticValue>Select the year and month of the period you wish to report on.</staticValue>
+                                </dataSource>
+                                <style>
+                                  <CSS value="font-size:12pt"/>
+                                </style>
+                              </textItem>
+                            </contents>
+                            <style>
+                              <CSS value="padding-top:40px;padding-bottom:40px;width:70%"/>
+                            </style>
+                          </block>
+                          <table>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tb"/>
+                              </defaultStyles>
+                              <CSS value="border-collapse:collapse"/>
+                            </style>
+                            <tableRows>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Select Year</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="padding-top:5px;padding-bottom:5px;background-color:#1165AD;color:white"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ta"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                    <style>
+                                      <CSS value="width:30px"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Select Month</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="padding-top:5px;padding-bottom:5px;background-color:#1165AD;color:white"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ta"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <selectValue hideAdornments="true" parameter="p_Year" refQuery="p_Year_Query" selectValueUI="listBox">
+                                        <useItem refDataItem="Calendar Year ID"/>
+                                        <sortList>
+                                          <sortItem refDataItem="Calendar Year ID" sortOrder="descending"/>
+                                        </sortList>
+                                        <style>
+                                          <CSS value="width:235px;height:265px"/>
+                                        </style>
+                                        <defaultSelections>
+                                          <defaultSimpleSelection>2025</defaultSimpleSelection>
+                                        </defaultSelections>
+                                      </selectValue>
+                                    </contents>
+                                    <style>
+                                      <CSS value="vertical-align:top"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <selectValue hideAdornments="true" parameter="p_Month" refQuery="p_Month_Query" selectValueUI="listBox">
+                                        <useItem refDataItem="Month ID">
+                                          <displayItem refDataItem="Month Name"/>
+                                        </useItem>
+                                        <sortList>
+                                          <sortItem refDataItem="Month ID"/>
+                                        </sortList>
+                                        <style>
+                                          <CSS value="width:235px;height:265px"/>
+                                        </style>
+                                        <defaultSelections>
+                                          <defaultSimpleSelection>2</defaultSimpleSelection>
+                                        </defaultSelections>
+                                      </selectValue>
+                                    </contents>
+                                    <style>
+                                      <CSS value="vertical-align:top"/>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                            </tableRows>
+                          </table>
+                        </contents>
+                        <style>
+                          <CSS value="text-align:center"/>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+              </table>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="py"/>
+              </defaultStyles>
+              <CSS value="padding-top:20px"/>
+            </style>
+          </pageBody>
+          <pageFooter>
+            <contents>
+              <promptButton type="cancel">
+                <contents/>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="bp"/>
+                  </defaultStyles>
+                </style>
+              </promptButton>
+              <promptButton type="finish">
+                <contents/>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="bp"/>
+                  </defaultStyles>
+                </style>
+              </promptButton>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="fp"/>
+              </defaultStyles>
+              <CSS value="text-align:center"/>
+            </style>
+          </pageFooter>
+          <style>
+            <defaultStyles>
+              <defaultStyle refStyle="pp"/>
+            </defaultStyles>
+          </style>
+        </page>
+      </promptPages>
+    </layout>
+  </layouts>
+  			
+  <queries>
+    <query name="p_Month_Query">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Month ID">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_ID]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Month Name" sort="ascending">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_Name]</expression>
+        </dataItem>
+      </selection>
+    </query>
+    <query name="p_Year_Query">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Calendar Year ID">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Calendar_Year_ID]</expression>
+        </dataItem>
+      </selection>
+      <detailFilters>
+        <detailFilter>
+          <filterExpression>[Calendar Year ID] in (2024,2025)</filterExpression>
+        </detailFilter>
+      </detailFilters>
+    </query>
+    <query name="Actuals">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Calendar Year ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Calendar_Year_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Month ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Month Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Period End Display" rollupAggregate="none">
+          <expression>maximum(_last_of_month ([C].[C_SMB_Data_Module].[Dates].[Date_]) for report)</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Account Code" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Account_Code]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Account Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Account_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="FS Type" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[FS_Type]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Normal Balance" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Normal_Balance]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="total" name="Period Actual Amount">
+          <expression>[C].[C_SMB_Data_Module].[General_Ledger].[Reporting_Amount] </expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Parent1" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Parent1]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Parent2" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Parent2]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Parent3" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Parent3]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+      </selection>
+      <detailFilters>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[FS_Type] = 'Income Statement'</filterExpression>
+        </detailFilter>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Dates].[Calendar_Year_ID] = ?p_Year?</filterExpression>
+        </detailFilter>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Dates].[Month_ID] &lt;= ?p_Month?</filterExpression>
+        </detailFilter>
+      </detailFilters>
+    </query>
+    <query name="Budgets">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Calendar Year ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Calendar_Year_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Month ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Month Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Period End Display" rollupAggregate="none">
+          <expression>maximum(_last_of_month ([C].[C_SMB_Data_Module].[Dates].[Date_] ) for report)</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Account Code" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Account_Code]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Account Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Account_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="FS Type" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[FS_Type]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Normal Balance" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Normal_Balance]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="total" name="Period Budget Amount">
+          <expression>[C].[C_SMB_Data_Module].[Budget].[Reporting_Amount] 
+</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Parent1" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Parent1]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Parent2" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Parent2]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Parent3" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Parent3]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+      </selection>
+      <detailFilters>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[FS_Type] = 'Income Statement'</filterExpression>
+        </detailFilter>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Dates].[Calendar_Year_ID] = ?p_Year?</filterExpression>
+        </detailFilter>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Dates].[Month_ID] &lt;= ?p_Month?</filterExpression>
+        </detailFilter>
+      </detailFilters>
+    </query>
+    <query name="Actuals and Budgets">
+      <source>
+        <joinOperation>
+          <joinOperands>
+            <joinOperand cardinality="0:N">
+              <queryRef refQuery="Actuals"/>
+            </joinOperand>
+            <joinOperand cardinality="0:N">
+              <queryRef refQuery="Budgets"/>
+            </joinOperand>
+          </joinOperands>
+          <joinFilter>
+            <filterExpression>[Actuals].[Calendar Year ID] = [Budgets].[Calendar Year ID] and
+[Actuals].[Month ID] = [Budgets].[Month ID] and
+[Actuals].[Account Code] = [Budgets].[Account Code]</filterExpression>
+          </joinFilter>
+        </joinOperation>
+      </source>
+      <selection>
+        <dataItemListSummary aggregateMethod="aggregate" name="Summary(Period Dollar Amount)" refDataItem="Period Dollar Amount"/>
+        <dataItemListSummary aggregateMethod="aggregate" name="Summary(Period Budget Amount)" refDataItem="Period Budget Amount"/>
+        <dataItemListSummary aggregateMethod="aggregate" name="Summary(Period Variance Amount)" refDataItem="Period Variance Amount"/>
+        <dataItemListSummary aggregateMethod="aggregate" name="Summary(Period Variance %)" refDataItem="Period Variance %"/>
+        <dataItemEdgeSummary aggregateMethod="aggregate" label="Summary" name="Summary(Parent3)" refDataItem="Parent3" solveOrder="1">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+        </dataItemEdgeSummary>
+        <dataItemEdgeSummary aggregateMethod="aggregate" label="Summary" name="Summary(Parent1)" refDataItem="Parent1" solveOrder="1">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+        </dataItemEdgeSummary>
+        <dataItem aggregate="none" name="Calendar Year ID" rollupAggregate="none">
+          <expression>coalesce([Actuals].[Calendar Year ID],[Budgets].[Calendar Year ID])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Month ID" rollupAggregate="none">
+          <expression>coalesce([Actuals].[Month ID],[Budgets].[Month ID])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Month Name" rollupAggregate="none">
+          <expression>coalesce([Actuals].[Month Name],[Budgets].[Month Name])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Period End Display" rollupAggregate="none">
+          <expression>coalesce([Actuals].[Period End Display],[Budgets].[Period End Display])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Account Code" rollupAggregate="none">
+          <expression>coalesce([Actuals].[Account Code],[Budgets].[Account Code])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Account Name" rollupAggregate="none">
+          <expression>coalesce([Actuals].[Account Name],[Budgets].[Account Name])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="FS Type" rollupAggregate="none">
+          <expression>coalesce([Actuals].[FS Type],[Budgets].[FS Type])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Normal Balance" rollupAggregate="none">
+          <expression>coalesce([Actuals].[Normal Balance],[Budgets].[Normal Balance])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="total" label="Actual" name="Period Dollar Amount">
+          <expression>coalesce([Actuals].[Period Actual Amount],0)</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="9"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="total" label="Budget" name="Period Budget Amount">
+          <expression>coalesce([Budgets].[Period Budget Amount],0)</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="2"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="total" label="Variance" name="Period Variance Amount">
+          <expression>([Period Dollar Amount] - [Period Budget Amount])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="9"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="calculated" label="Variance %" name="Period Variance %" rollupAggregate="calculated">
+          <expression>coalesce([Period Variance Amount] / [Period Budget Amount],0) </expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="9"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Parent1" rollupAggregate="none">
+          <expression>coalesce([Actuals].[Parent1],[Budgets].[Parent1])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Parent2" rollupAggregate="none">
+          <expression>coalesce([Actuals].[Parent2],[Budgets].[Parent2])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Parent3" rollupAggregate="none">
+          <expression>coalesce([Actuals].[Parent3],[Budgets].[Parent3])</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+      </selection>
+    </query>
+    <query name="p_Year_Query1">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Calendar Year ID">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Calendar_Year_ID]</expression>
+        </dataItem>
+      </selection>
+      <detailFilters>
+        <detailFilter>
+          <filterExpression>[Calendar Year ID] in (2024,2025)</filterExpression>
+        </detailFilter>
+      </detailFilters>
+    </query>
+    <query name="p_Month_Query1">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Month ID">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_ID]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Month Name" sort="ascending">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_Name]</expression>
+        </dataItem>
+      </selection>
+    </query>
+  </queries>
+  <XMLAttributes>
+    <XMLAttribute name="RS_CreateExtendedDataItems" output="no" value="true"/>
+    <XMLAttribute name="listSeparator" output="no" value=","/>
+    <XMLAttribute name="decimalSeparator" output="no" value="."/>
+    <XMLAttribute name="RS_modelModificationTime" output="no" value="2026-04-13T10:39:16.407Z"/>
+  </XMLAttributes>
+  <classStyles>
+    <classStyle name="GuidedLayoutLeftPadding">
+      <CSS value="padding-left:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutTopPadding">
+      <CSS value="padding-top:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutRightPadding">
+      <CSS value="padding-right:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutBottomPadding">
+      <CSS value="padding-bottom:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutMargin">
+      <CSS value="margin-bottom:10px"/>
+    </classStyle>
+  </classStyles>
+  <modelPath type="module">/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Professional services']/folder[@name='Data']/module[@name='Professional services data module']</modelPath>
+  <reportName>Income statement - month and YTD</reportName>
+  <reportStylesRef>
+    <reportPath path="/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Professional services']/folder[@name='Style reference reports']/report[@name='PS report style']">
+      <XMLAttributes>
+        <XMLAttribute name="ReportName" output="no" value="PS report style"/>
+      </XMLAttributes>
+    </reportPath>
+    <classStyles>
+      <classStyle name="pg">
+        <CSS value="text-align:center"/>
+      </classStyle>
+      <classStyle name="lt">
+        <CSS value="background-color:#1165AD;color:white"/>
+      </classStyle>
+      <classStyle name="ih">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="if">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="is">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="oh">
+        <CSS value="background-color:#8DD4EE"/>
+      </classStyle>
+      <classStyle name="of">
+        <CSS value="background-color:#8DD4EE"/>
+      </classStyle>
+      <classStyle name="os">
+        <CSS value="background-color:#8DD4EE"/>
+      </classStyle>
+      <classStyle name="ml">
+        <CSS value="background-color:#1165AD;color:white"/>
+      </classStyle>
+      <classStyle name="cl">
+        <CSS value="background-color:#1165AD;color:white"/>
+      </classStyle>
+      <classStyle name="nl">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="xl">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="il">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="iv">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="ol">
+        <CSS value="background-color:#8DD4EE"/>
+      </classStyle>
+      <classStyle name="ov">
+        <CSS value="background-color:#8DD4EE"/>
+      </classStyle>
+      <classStyle name="ta">
+        <CSS value="text-align:center"/>
+      </classStyle>
+      <classStyle name="bp">
+        <CSS value="color:#1165AD;border:1.5pt solid #1165AD"/>
+      </classStyle>
+      <classStyle name="bph">
+        <CSS value="background-color:#1165AD;border:1pt solid #1183AD"/>
+      </classStyle>
+      <classStyle name="pds">
+        <CSS value="background-color:#1165AD"/>
+      </classStyle>
+      <classStyle name="pms">
+        <CSS value="background-color:#1165AD"/>
+      </classStyle>
+      <classStyle name="nv">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+    </classStyles>
+  </reportStylesRef>
+  <namedConditionalStyles>
+    <advancedConditionalStyle name="Highlight variance concerns">
+      <styleCases>
+        <styleCase>
+          <style>
+            <CSS value="background-color:#FFBBBB"/>
+          </style>
+          <reportCondition>[Actuals and Budgets].[Parent2] = 'Total Revenue'
+and [Actuals and Budgets].[Period Variance %] &lt; 0</reportCondition>
+        </styleCase>
+        <styleCase>
+          <style>
+            <CSS value="background-color:#FFBBBB"/>
+          </style>
+          <reportCondition>[Actuals and Budgets].[Parent2] = 'Total Expenses'
+and [Actuals and Budgets].[Period Variance %] &gt; 0</reportCondition>
+        </styleCase>
+      </styleCases>
+      <styleDefault/>
+    </advancedConditionalStyle>
+  </namedConditionalStyles>
+</report>

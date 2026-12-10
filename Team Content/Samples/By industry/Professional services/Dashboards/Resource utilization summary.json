@@ -1,0 +1,2175 @@
+{
+  "name" : "Resource utilization summary",
+  "theme" : "carbonGrey10",
+  "version" : 3700,
+  "eventGroups" : [ {
+    "id" : "model0000017050e20875_00000000:1",
+    "widgetIds" : [ "model0000017050e9c278_00000000", "model0000017052f6e759_00000002", "model0000017052f8b92f_00000000", "model00000170552bd914_00000002", "model0000017055576e02_00000000", "model0000017052ed6e82_00000000" ]
+  }, {
+    "id" : "model0000017055634208_00000000:1",
+    "widgetIds" : [ "model00000170557ced89_00000000", "model00000170557f0847_00000000", "model0000017055994fc4_00000000" ]
+  } ],
+  "properties" : {
+    "dashboardColorSet" : "userPaletteColor",
+    "customColors" : {
+      "colors" : [ "#undefined", "#1165AD" ]
+    },
+    "defaultLocale" : "Default",
+    "fredIsRed" : true,
+    "responsiveLayoutPaddings" : {
+      "horizontal" : 0,
+      "vertical" : 0
+    },
+    "responsiveLayoutMargins" : {
+      "vertical" : 0,
+      "horizontal" : 0
+    },
+    "showFooter" : false
+  },
+  "drillThrough" : [ ],
+  "fredIsRed" : {
+    "id" : "model0000017050e2086b_00000000",
+    "colorMap" : {
+      "Copywriter" : {
+        "v" : 0,
+        "s" : 44
+      },
+      "Senior Marketing Data Specialist" : {
+        "v" : 1,
+        "s" : 44
+      },
+      "Associate Creative Director" : {
+        "v" : 2,
+        "s" : 44
+      },
+      "Creative Director" : {
+        "v" : 3,
+        "s" : 44
+      },
+      "Marketing Data Analyst" : {
+        "v" : 4,
+        "s" : 44
+      },
+      "SEO Specialist" : {
+        "v" : 5,
+        "s" : 44
+      },
+      "Social Media Consultant" : {
+        "v" : 6,
+        "s" : 44
+      },
+      "Week 18/2018-04-30" : {
+        "v" : 7,
+        "s" : 8
+      },
+      "Week 19/2018-05-07" : {
+        "v" : 8,
+        "s" : 8
+      },
+      "Week 20/2018-05-14" : {
+        "v" : 9,
+        "s" : 8
+      },
+      "Week 21/2018-05-21" : {
+        "v" : 10,
+        "s" : 8
+      },
+      "Week 22/2018-05-28" : {
+        "v" : 11,
+        "s" : 8
+      },
+      "Email" : {
+        "v" : 12,
+        "s" : 44
+      },
+      "Influencer/Affiliate" : {
+        "v" : 13,
+        "s" : 44
+      },
+      "Search Engine Marketing" : {
+        "v" : 14,
+        "s" : 44
+      },
+      "Social Media" : {
+        "v" : 15,
+        "s" : 44
+      },
+      "Viral Marketing" : {
+        "v" : 16,
+        "s" : 44
+      }
+    },
+    "saveId" : 45
+  },
+  "pageContext" : [ {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model0000017050e25ec9_00000002",
+    "scope" : "global",
+    "hierarchyNames" : [ "Year" ],
+    "hierarchyUniqueNames" : [ "Dates.Calendar_Year_ID" ],
+    "exclude" : false,
+    "isNamedSet" : false,
+    "tupleSet" : "{\"Dates.Calendar_Year_ID->[2025]\":{\"u\":\"Dates.Calendar_Year_ID->[2025]\",\"d\":2025}}"
+  }, {
+    "origin" : "filter",
+    "table" : "",
+    "alias" : "0",
+    "sourceId" : "model0000017050e25ec9_00000002",
+    "scope" : "global",
+    "hierarchyNames" : [ "Month" ],
+    "hierarchyUniqueNames" : [ "Dates.Month_Name" ],
+    "exclude" : false,
+    "isNamedSet" : false,
+    "tupleSet" : "{\"Dates.Month_Name->[July]\":{\"u\":\"Dates.Month_Name->[July]\",\"d\":\"July\"}}"
+  } ],
+  "dataSources" : {
+    "version" : "1.0",
+    "sources" : [ {
+      "id" : "model0000017050e25ec9_00000002",
+      "assetId" : "iF426A00CDBC147D7A9DA5FE7030391F0",
+      "type" : "module",
+      "name" : "SMB Data Module",
+      "shaping" : {
+        "shapingId" : "shaping00000175ff9c7fe1_00000000",
+        "references" : { },
+        "embeddedModuleId" : "i18F9E04DAFA24D65A8CF93A998634862",
+        "embeddedModuleName" : "model0000017054ff57ed_00000001",
+        "embeddedModuleUpToDate" : true,
+        "moserJSON" : {
+          "version" : "11.0",
+          "container" : "C",
+          "useSpec" : [ {
+            "identifier" : "ES",
+            "type" : "module",
+            "storeID" : "iF426A00CDBC147D7A9DA5FE7030391F0",
+            "imports" : "*",
+            "ancestors" : [ {
+              "defaultName" : "Team Content",
+              "storeID" : ".public_folders"
+            }, {
+              "defaultName" : "Samples",
+              "storeID" : "i848D38E67C5F42F39FB95FAA508782D2"
+            }, {
+              "defaultName" : "By industry",
+              "storeID" : "iD6B6FE41E3FB4544B5CECF506B713890"
+            }, {
+              "defaultName" : "Professional Services",
+              "storeID" : "i8ED901E5D5E844FD90597FBC747572C9"
+            }, {
+              "defaultName" : "Data",
+              "storeID" : "iC7F05E8F1F89452F96051E943BDD7852"
+            } ]
+          } ],
+          "expressionLocale" : "en-us",
+          "querySubject" : [ {
+            "ref" : [ "ES.Dates" ],
+            "instanceType" : "reference",
+            "filter" : [ {
+              "expression" : "Dates.Available_Work_Hours BETWEEN 1 AND 8 OR (Dates.Available_Work_Hours IS NULL)",
+              "identifier" : "Dates_Available_Work_Hours",
+              "label" : "Available Work Hours",
+              "property" : [ {
+                "name" : "_MUI_FilterSpec",
+                "value" : "{\"attributeUniqueNames\":[\"Dates.Available_Work_Hours\"],\"filterType\":\"range\",\"dataType\":\"integer\",\"rangeSubtype\":null,\"condition\":null,\"invert\":false,\"fromValue\":1,\"toValue\":8,\"selectedValues\":[null],\"excludedValues\":[],\"version\":\"11.0\"}"
+              } ]
+            } ],
+            "identifier" : "Dates"
+          }, {
+            "ref" : [ "ES.Employees" ],
+            "instanceType" : "reference",
+            "filter" : [ {
+              "expression" : "(Employees.Billable_YN IN ('Y'))",
+              "identifier" : "Employees_Billable_YN",
+              "label" : "Billable Employee (Y/N)",
+              "property" : [ {
+                "name" : "_MUI_FilterSpec",
+                "value" : "{\"attributeUniqueNames\":[\"Employees.Billable_YN\"],\"filterType\":null,\"dataType\":\"string\",\"rangeSubtype\":null,\"condition\":null,\"invert\":false,\"fromValue\":null,\"toValue\":null,\"selectedValues\":[\"Y\"],\"excludedValues\":[],\"version\":\"11.0\"}"
+              } ]
+            } ],
+            "identifier" : "Employees"
+          } ],
+          "calculation" : [ {
+            "expression" : ".9",
+            "usage" : "fact",
+            "datatype" : "DECIMAL(1,1)",
+            "nullable" : false,
+            "regularAggregate" : "average",
+            "datatypeCategory" : "number",
+            "highlevelDatatype" : "decimal",
+            "facetDefinition" : {
+              "enabled" : "automatic"
+            },
+            "identifier" : "Utilization_target",
+            "label" : "Utilization target",
+            "property" : [ {
+              "name" : "_MUI_expr",
+              "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+            }, {
+              "name" : "_MUI_propertySetByUser_regularAggregate",
+              "value" : "true"
+            } ],
+            "propertyOverride" : [ "NEW" ]
+          }, {
+            "expression" : "0.60",
+            "usage" : "fact",
+            "datatype" : "DECIMAL(3,2)",
+            "nullable" : false,
+            "regularAggregate" : "average",
+            "datatypeCategory" : "number",
+            "highlevelDatatype" : "decimal",
+            "facetDefinition" : {
+              "enabled" : "automatic"
+            },
+            "identifier" : "Utilization_Min_Range",
+            "label" : "Utilization Min Range",
+            "property" : [ {
+              "name" : "_MUI_expr",
+              "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+            }, {
+              "name" : "_MUI_propertySetByUser_regularAggregate",
+              "value" : "true"
+            } ],
+            "propertyOverride" : [ "NEW" ]
+          }, {
+            "expression" : "1",
+            "usage" : "fact",
+            "datatype" : "SMALLINT",
+            "nullable" : false,
+            "regularAggregate" : "average",
+            "datatypeCategory" : "number",
+            "highlevelDatatype" : "integer",
+            "facetDefinition" : {
+              "enabled" : "automatic"
+            },
+            "identifier" : "Utilization_Max_Range",
+            "label" : "Utilization Max Range",
+            "property" : [ {
+              "name" : "_MUI_expr",
+              "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+            }, {
+              "name" : "_MUI_propertySetByUser_regularAggregate",
+              "value" : "true"
+            } ],
+            "propertyOverride" : [ "NEW" ]
+          }, {
+            "expression" : "0.8",
+            "usage" : "fact",
+            "datatype" : "DECIMAL(2,1)",
+            "nullable" : false,
+            "regularAggregate" : "average",
+            "datatypeCategory" : "number",
+            "highlevelDatatype" : "decimal",
+            "facetDefinition" : {
+              "enabled" : "automatic"
+            },
+            "identifier" : "Utilization_Mid_Range",
+            "label" : "Utilization Mid Range",
+            "property" : [ {
+              "name" : "_MUI_expr",
+              "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+            }, {
+              "name" : "_MUI_propertySetByUser_regularAggregate",
+              "value" : "true"
+            } ],
+            "propertyOverride" : [ "NEW" ]
+          } ],
+          "metadataTreeView" : [ {
+            "folderItem" : [ {
+              "ref" : "Utilization_Mid_Range"
+            }, {
+              "ref" : "Utilization_Max_Range"
+            }, {
+              "ref" : "Utilization_Min_Range"
+            }, {
+              "ref" : "Utilization_target"
+            } ]
+          } ],
+          "dataRetrievalMode" : "liveConnection",
+          "identifier" : "C_SMB_Data_Module",
+          "label" : "model0000017054ff57ed_00000001"
+        }
+      }
+    } ]
+  },
+  "layout" : {
+    "id" : "model0000017050e20870_00000000",
+    "style" : {
+      "height" : "100%"
+    },
+    "type" : "tab",
+    "showGrid" : true,
+    "snapGrid" : true,
+    "snapObjects" : true,
+    "pageSize" : {
+      "width" : 1280,
+      "height" : 720
+    },
+    "layoutPositioning" : "relative",
+    "fitPage" : true,
+    "selectedTabId" : "model00000175e6663055_00000000",
+    "items" : [ {
+      "id" : "model0000017050e20875_00000000",
+      "css" : " fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Overview"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model0000017050e20875_00000001",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model0000017050e20875_00000002",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model0000017050e9c278_00000000",
+          "style" : {
+            "left" : "32%",
+            "top" : "56.5%",
+            "height" : "43.5%",
+            "width" : "68%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000017050e9c278_00000000",
+              "visId" : "JQGrid",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Resource Utilization Details\" aria-labelledby=\"model0000017050e9c278_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"true\" id=\"model0000017050e9c278_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span style=\"font-size: 14px;\">Resource Utilization Details</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Resource Utilization Details"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000017050e25ec9_00000002",
+                  "dataItems" : [ {
+                    "id" : "id1383303025",
+                    "itemId" : "Resource_Utilization",
+                    "itemLabel" : "Resource Utilization",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "convertPercent" : true,
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id179810103",
+                    "itemId" : "Employees.Employee",
+                    "itemLabel" : "Employee",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_760706144",
+                    "itemId" : "Dates.Available_Work_Hours",
+                    "itemLabel" : "Available Work Hours",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_918786563",
+                    "itemId" : "Dates.Week",
+                    "itemLabel" : "Week",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_1264093101",
+                    "itemId" : "Dates.Month_Name",
+                    "itemLabel" : "Month",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : {
+                          "top" : [ "Dates.Month_Name->[January]", "Dates.Month_Name->[February]", "Dates.Month_Name->[March]", "Dates.Month_Name->[April]", "Dates.Month_Name->[May]", "Dates.Month_Name->[June]", "Dates.Month_Name->[July]", "Dates.Month_Name->[August]", "Dates.Month_Name->[September]", "Dates.Month_Name->[October]", "Dates.Month_Name->[November]", "Dates.Month_Name->[December]" ],
+                          "enabled" : true
+                        }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_601037622",
+                    "itemId" : "Employee_Timesheet.Time_Hours",
+                    "itemLabel" : "Billed Hours",
+                    "union" : { }
+                  } ],
+                  "id" : "model0000017050f3ee8a_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "grid_cols",
+                  "dataItems" : [ "id_1264093101", "id_918786563", "id179810103", "id_601037622", "id_760706144", "id1383303025" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "hideSummaries",
+                "value" : true
+              }, {
+                "id" : "widget.legend.aggregateTypeVisible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000017052f6e759_00000002",
+          "style" : {
+            "left" : "0%",
+            "top" : "8.5%",
+            "height" : "17%",
+            "width" : "15%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "ConditionalFormatting" : {
+              "conditionalFormats" : [ {
+                "paletteId" : "carbonPaletteGreenYellowRed",
+                "scale" : "%",
+                "rules" : [ {
+                  "ruleType" : "threshold",
+                  "startCondition" : {
+                    "type" : "<",
+                    "value" : 100
+                  },
+                  "ruleStyle" : {
+                    "textColor" : "color4",
+                    "shape" : "downArrow"
+                  },
+                  "operator" : "none"
+                }, {
+                  "ruleType" : "threshold",
+                  "startCondition" : {
+                    "type" : ">=",
+                    "value" : 100
+                  },
+                  "ruleStyle" : {
+                    "textColor" : "color0",
+                    "shape" : "upArrow"
+                  },
+                  "operator" : "none"
+                } ],
+                "columnId" : "AVG_Billing_Employee"
+              } ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000017052f6e759_00000002",
+              "visId" : "kpi",
+              "titleMode" : "noTitle",
+              "name" : {
+                "translationTable" : { }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000017050e25ec9_00000002",
+                  "dataItems" : [ {
+                    "id" : "id39163423",
+                    "itemId" : "AVG_Billing_Employee",
+                    "itemLabel" : "AVG Billing/Employee",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "decimalFormatLength" : "short",
+                        "currencyCode" : "USD",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000170556ded0f_00000001"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id39163423" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "sparkline.actual",
+                  "dataItems" : [ ]
+                } ],
+                "layers" : [ {
+                  "type" : "data",
+                  "id" : "data",
+                  "dataViewId" : "model00000170556ded0f_00000001"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColor1165AD"
+              }, {
+                "id" : "baseValueLabel",
+                "value" : {
+                  "translationTable" : {
+                    "Default" : "AVG Billing/Employee"
+                  }
+                }
+              }, {
+                "id" : "widget.legend.aggregateTypeVisible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000017052f8b92f_00000000",
+          "style" : {
+            "left" : "32%",
+            "top" : "0%",
+            "height" : "54.99907365710708%",
+            "width" : "68%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000017052f8b92f_00000000",
+              "visId" : "com.ibm.vis.rave2heat",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Resource Utilization % by Week\" aria-labelledby=\"model0000017052f8b92f_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"true\" id=\"model0000017052f8b92f_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span style=\"font-size: 14px;\">Resource Utilization % by Week</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Resource Utilization % by Week"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000017050e25ec9_00000002",
+                  "dataItems" : [ {
+                    "id" : "id179810103",
+                    "itemId" : "Employees.Employee",
+                    "itemLabel" : "Employee",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id1383303025",
+                    "itemId" : "Resource_Utilization",
+                    "itemLabel" : "Resource Utilization",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "convertPercent" : true,
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_918786563",
+                    "itemId" : "Dates.Week",
+                    "itemLabel" : "Week",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000017054fe7188_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id179810103" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "color",
+                  "dataItems" : [ "id1383303025" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "series",
+                  "dataItems" : [ "id_918786563" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.visible",
+                "value" : true
+              }, {
+                "id" : "valueAxis.ticks.labels.visible",
+                "value" : true
+              }, {
+                "id" : "contColorPalette",
+                "value" : "__CM__473c59a735e0402d811005205b03cada"
+              }, {
+                "id" : "widget.legend.aggregateTypeVisible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000017055193255_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "7%",
+            "width" : "31%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000017055193255_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Resource Utilization Summary"
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent fill-color2 textFillNoScroll\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000017055193255_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 31px;\" data-inner-margins=\"10px 10px 10px 10px\"><p style=\"text-align: center;\"><span style=\"\">Resource Utilization Summary</span></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "fillColor" : "color2",
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model00000170552bd914_00000002",
+          "style" : {
+            "left" : "16%",
+            "top" : "8.5%",
+            "height" : "17%",
+            "width" : "15%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "ConditionalFormatting" : {
+              "conditionalFormats" : [ {
+                "paletteId" : "carbonPaletteGreenYellowRed",
+                "scale" : "%",
+                "rules" : [ {
+                  "ruleType" : "threshold",
+                  "startCondition" : {
+                    "type" : "<",
+                    "value" : 100
+                  },
+                  "ruleStyle" : {
+                    "textColor" : "color4",
+                    "shape" : "downArrow"
+                  },
+                  "operator" : "none"
+                }, {
+                  "ruleType" : "threshold",
+                  "startCondition" : {
+                    "type" : ">=",
+                    "value" : 100
+                  },
+                  "ruleStyle" : {
+                    "textColor" : "color0",
+                    "shape" : "upArrow"
+                  },
+                  "operator" : "none"
+                } ],
+                "columnId" : "Employee_Timesheet.Total_USD_Billings"
+              } ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000170552bd914_00000002",
+              "visId" : "kpi",
+              "titleMode" : "noTitle",
+              "name" : {
+                "translationTable" : { }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000017050e25ec9_00000002",
+                  "dataItems" : [ {
+                    "id" : "id_1634668007",
+                    "itemId" : "Employee_Timesheet.Total_USD_Billings",
+                    "itemLabel" : "Total USD Billings",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "decimalFormatLength" : "short",
+                        "currencyCode" : "USD",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000170552ecd52_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id_1634668007" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "sparkline.actual",
+                  "dataItems" : [ ]
+                } ],
+                "layers" : [ {
+                  "type" : "data",
+                  "id" : "data",
+                  "dataViewId" : "model00000170552ecd52_00000000"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "elementColor",
+                "value" : "customColor1165AD"
+              }, {
+                "id" : "baseValueLabel",
+                "value" : {
+                  "translationTable" : {
+                    "Default" : "Total Billings"
+                  }
+                }
+              }, {
+                "id" : "widget.legend.aggregateTypeVisible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000017055576e02_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "27%",
+            "height" : "22%",
+            "width" : "31%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000017055576e02_00000000",
+              "visId" : "com.ibm.vis.rave2bundlebullet",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Resource Utilization % - Overall\" aria-labelledby=\"model0000017055576e02_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"true\" id=\"model0000017055576e02_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span style=\"font-size: 14px;\">Resource Utilization % - Overall</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Resource Utilization % - Overall"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000017050e25ec9_00000002",
+                  "dataItems" : [ {
+                    "id" : "id1383303025",
+                    "itemId" : "Resource_Utilization",
+                    "itemLabel" : "Resource Utilization",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "convertPercent" : true,
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id2057450094",
+                    "itemId" : "Utilization_target",
+                    "itemLabel" : "Utilization target",
+                    "navigationPathId" : null,
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "convertPercent" : true,
+                        "useGrouping" : true
+                      }
+                    },
+                    "union" : { }
+                  }, {
+                    "id" : "id_1723233179",
+                    "itemId" : "Utilization_Max_Range",
+                    "itemLabel" : "Utilization Max Range",
+                    "navigationPathId" : null,
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "convertPercent" : true,
+                        "useGrouping" : true
+                      }
+                    },
+                    "union" : { }
+                  }, {
+                    "id" : "id_950754605",
+                    "itemId" : "Utilization_Min_Range",
+                    "itemLabel" : "Utilization Min Range",
+                    "navigationPathId" : null,
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "convertPercent" : true,
+                        "useGrouping" : true
+                      }
+                    },
+                    "union" : { }
+                  }, {
+                    "id" : "id_1235856823",
+                    "itemId" : "Utilization_Mid_Range",
+                    "itemLabel" : "Utilization Mid Range",
+                    "navigationPathId" : null,
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "convertPercent" : true,
+                        "useGrouping" : true
+                      }
+                    },
+                    "union" : { }
+                  } ],
+                  "id" : "model000001705557ad98_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "actual",
+                  "dataItems" : [ "id1383303025" ],
+                  "layerId" : "bulletData"
+                }, {
+                  "name" : "goal",
+                  "dataItems" : [ "id2057450094" ],
+                  "layerId" : "bulletData"
+                }, {
+                  "name" : "max",
+                  "dataItems" : [ "id_1723233179" ],
+                  "layerId" : "bulletData"
+                }, {
+                  "name" : "min",
+                  "dataItems" : [ "id_950754605" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "bulletData"
+                }, {
+                  "name" : "mid",
+                  "dataItems" : [ "id_1235856823" ],
+                  "layerId" : "bulletData"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "defaultPaletteIndex",
+                "value" : 9
+              }, {
+                "id" : "colorPalette",
+                "value" : "__CM__0dcf4403cb254a1186ee052a79e9b5e0"
+              }, {
+                "id" : "widget.legend.aggregateTypeVisible",
+                "value" : true
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000017052ed6e82_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "51%",
+            "height" : "49%",
+            "width" : "30.999340127575334%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000017052ed6e82_00000000",
+              "visId" : "com.ibm.vis.rave2bundlebar",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Resource Utilization % by Week - Overall\" aria-labelledby=\"model0000017052ed6e82_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"true\" id=\"model0000017052ed6e82_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span style=\"font-size: 14px;\">Resource Utilization % by Week - Overall</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Resource Utilization % by Week - Overall"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000017050e25ec9_00000002",
+                  "dataItems" : [ {
+                    "id" : "id1383303025",
+                    "itemId" : "Resource_Utilization",
+                    "itemLabel" : "Resource Utilization",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "percent",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "convertPercent" : true,
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_918786563",
+                    "itemId" : "Dates.Week",
+                    "itemLabel" : "Week",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000017052ed6e81_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "values",
+                  "dataItems" : [ "id1383303025" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "categories",
+                  "dataItems" : [ "id_918786563" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "defaultPaletteIndex",
+                "value" : 0
+              }, {
+                "id" : "colorPalette",
+                "value" : "__CM__0dcf4403cb254a1186ee052a79e9b5e0"
+              }, {
+                "id" : "widget.legend.aggregateTypeVisible",
+                "value" : true
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    }, {
+      "id" : "model0000017055634208_00000000",
+      "css" : " fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Timesheet Details"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model000001705563420a_00000000",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model000001705563420b_00000000",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model00000170557ced89_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "49%",
+            "width" : "35%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES" ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000170557ced89_00000000",
+              "visId" : "com.ibm.vis.rave2bundlepie",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Total Billing by Position\" aria-labelledby=\"model00000170557ced89_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"true\" id=\"model00000170557ced89_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span style=\"font-size: 14px;\">Total Billing by Position</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Total Billing by Position"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000017050e25ec9_00000002",
+                  "dataItems" : [ {
+                    "id" : "id_1634668007",
+                    "itemId" : "Employee_Timesheet.Total_USD_Billings",
+                    "itemLabel" : "Total USD Billings",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "maximumFractionDigits" : 0,
+                        "minimumFractionDigits" : 0,
+                        "currencyCode" : "USD",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_1570936469",
+                    "itemId" : "Employees.Position_Title",
+                    "itemLabel" : "Position Title",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000170557e122f_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "values",
+                  "dataItems" : [ "id_1634668007" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "categories",
+                  "dataItems" : [ "id_1570936469" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "widget.legend.position",
+                "value" : "left"
+              }, {
+                "id" : "donut.hole.radius",
+                "value" : 0.5
+              }, {
+                "id" : "contrast.label.color",
+                "value" : true
+              }, {
+                "id" : "colorPalette",
+                "value" : "__CM__0dcf4403cb254a1186ee052a79e9b5e0"
+              }, {
+                "id" : "widget.legend.aggregateTypeVisible",
+                "value" : true
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model00000170557f0847_00000000",
+          "style" : {
+            "left" : "36%",
+            "top" : "0%",
+            "height" : "49%",
+            "width" : "64%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES" ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model00000170557f0847_00000000",
+              "visId" : "com.ibm.vis.rave2bundlestackedcolumn",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Total Billing by Week and Project Type\" aria-labelledby=\"model00000170557f0847_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"true\" id=\"model00000170557f0847_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span style=\"font-size: 14px;\">Total Billing by Week and Project Type</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Total Billing by Week and Project Type"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000017050e25ec9_00000002",
+                  "dataItems" : [ {
+                    "id" : "id_1634668007",
+                    "itemId" : "Employee_Timesheet.Total_USD_Billings",
+                    "itemLabel" : "Total USD Billings",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "currencyCode" : "USD",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id15353268",
+                    "itemId" : "Projects.Project_Type",
+                    "itemLabel" : "Project Type",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_918786563",
+                    "itemId" : "Dates.Week",
+                    "itemLabel" : "Week",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model00000170558184d7_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "values",
+                  "dataItems" : [ "id_1634668007" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "color",
+                  "dataItems" : [ "id15353268" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "categories",
+                  "dataItems" : [ "id_918786563" ],
+                  "dataItemSettings" : [ ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "itemAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.title.visible",
+                "value" : false
+              }, {
+                "id" : "valueAxis.gridLines.visible",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "valueLabels.format",
+                "value" : "Percent"
+              }, {
+                "id" : "contrast.label.color",
+                "value" : true
+              }, {
+                "id" : "colorPalette",
+                "value" : "__CM__d095056209ea4d84ad96c8fd06b5ddd6"
+              }, {
+                "id" : "widget.legend.aggregateTypeVisible",
+                "value" : true
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000017055994fc4_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "50.5%",
+            "height" : "49.5%",
+            "width" : "100%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "properties" : {
+            "datagrid.viewOption" : "projectedAggregated"
+          },
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000017055994fc4_00000000",
+              "visId" : "JQGrid",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Timesheet Entry Details\" aria-labelledby=\"model0000017055994fc4_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"true\" id=\"model0000017055994fc4_00000000Title\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span style=\"font-size: 14px;\">Timesheet Entry Details</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Timesheet Entry Details"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000017050e25ec9_00000002",
+                  "dataItems" : [ {
+                    "id" : "id179810103",
+                    "itemId" : "Employees.Employee",
+                    "itemLabel" : "Employee",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id631042376",
+                    "itemId" : "Employee_Timesheet.Entry_Date",
+                    "itemLabel" : "Entry Date",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id627836366",
+                    "itemId" : "Employee_Timesheet.Project_ID",
+                    "itemLabel" : "Project ID",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id15151365",
+                    "itemId" : "Projects.Project_Name",
+                    "itemLabel" : "Project Name",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id1133082071",
+                    "itemId" : "Employee_Timesheet.Hourly_Bill_Rate",
+                    "itemLabel" : "Hourly Bill Rate",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "maximumFractionDigits" : 0,
+                        "minimumFractionDigits" : 0,
+                        "currencyCode" : "USD",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_1634668007",
+                    "itemId" : "Employee_Timesheet.Total_USD_Billings",
+                    "itemLabel" : "Total USD Billings",
+                    "format" : {
+                      "formatSpec" : {
+                        "type" : "currency",
+                        "timezone" : "America/Chicago",
+                        "locale" : "en-us",
+                        "maximumFractionDigits" : 0,
+                        "minimumFractionDigits" : 0,
+                        "currencyCode" : "USD",
+                        "useGrouping" : true
+                      }
+                    },
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_72403927",
+                    "itemId" : "Employee_Timesheet.Description_of_Work",
+                    "itemLabel" : "Description of Work",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_1264093101",
+                    "itemId" : "Dates.Month_Name",
+                    "itemLabel" : "Month",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : {
+                          "top" : [ "Dates.Month_Name->[January]", "Dates.Month_Name->[February]", "Dates.Month_Name->[March]", "Dates.Month_Name->[April]", "Dates.Month_Name->[May]", "Dates.Month_Name->[June]", "Dates.Month_Name->[July]", "Dates.Month_Name->[August]", "Dates.Month_Name->[September]", "Dates.Month_Name->[October]", "Dates.Month_Name->[November]", "Dates.Month_Name->[December]" ],
+                          "enabled" : true
+                        }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_918786563",
+                    "itemId" : "Dates.Week",
+                    "itemLabel" : "Week",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_601037622",
+                    "itemId" : "Employee_Timesheet.Time_Hours",
+                    "itemLabel" : "Billed Hours",
+                    "union" : { }
+                  } ],
+                  "id" : "model00000170559f4c65_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "grid_cols",
+                  "dataItems" : [ "id_1264093101", "id_918786563", "id179810103", "id631042376", "id627836366", "id15151365", "id_72403927", "id_601037622", "id1133082071", "id_1634668007" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "hideSummaries",
+                "value" : true
+              }, {
+                "id" : "widget.legend.aggregateTypeVisible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    }, {
+      "id" : "model00000175e6663055_00000000",
+      "css" : " fill-grayShade1",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "About Dashboard"
+        }
+      },
+      "templateName" : "Template1",
+      "items" : [ {
+        "id" : "model00000175e6663056_00000000",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model00000175e6663056_00000002",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model00000175e66a4d0b_00000000",
+          "style" : {
+            "left" : "0%",
+            "top" : "0%",
+            "height" : "100%",
+            "width" : "100%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model00000175e66a4d0b_00000000",
+              "type" : "text",
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Summary This sample dashboard is based on a data set for a fictional digital marketing company.   The dashboard displays how employee resources are utilized on a weekly basis for the year and month specified in the filters.  Key Findings The Resource Utilization % by Week Heat map highlights how much (in percentage of time) employee resources are utilized.  Sections of the visualization that are in shades of red show areas of concern where employees are not utilized to satisfactory levels.  Darker shades of blue show favorable utilization % rates. Social media projects are generating the highest proportion of employee timesheet billings and employees with the position title of Social Media Consultant are accounting for the highest proportion of billings."
+                }
+              },
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent fill-color1\" dir=\"auto\" style=\"border-radius: 5px;\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model00000175e66a4d0b_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamily\" style=\"\"><p><span style=\"font-size: 18px;\" class=\"customColor1192E8\"><b>Summary</b></span></p><p><span style=\"font-size: 18px;\">This sample dashboard is based on a data set for a fictional digital marketing company. </span></p><p><span style=\"font-size: 18px;\"> The dashboard displays how employee resources are utilized on a weekly basis for the year and month specified in the filters.</span></p><p><br></p><p><span style=\"font-size: 18px;\" class=\"customColor1192E8\"><b>Key Findings</b></span></p><ul><li class=\"color3 rt_fontFamilyPlex-Regular\" style=\"font-size: 18px;\"><span style=\"font-size: 18px;\" class=\"color3 rt_fontFamilyPlex-Regular\">The Resource Utilization % by Week Heat map highlights how much (in percentage of time) employee resources are utilized.&nbsp; Sections of the visualization that are in shades of red show areas of concern where employees are not utilized to satisfactory levels.&nbsp; Darker shades of blue show favorable utilization % rates.</span></li><li class=\"color3 rt_fontFamilyPlex-Regular\" style=\"font-size: 18px;\"><span style=\"font-size: 18px;\" class=\"color3 rt_fontFamilyPlex-Regular\">Social media projects are generating the highest proportion of employee timesheet billings and employees with the position title of Social Media Consultant are accounting for the highest proportion of billings.&nbsp;</span></li></ul></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : false,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "fillColor" : "color1",
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ],
+      "properties" : {
+        "backgroundColor" : "grayShade1"
+      }
+    } ]
+  },
+  "features" : {
+    "DataSources" : [ {
+      "id" : "model0000017050e25ec9_00000002",
+      "assetId" : "iF426A00CDBC147D7A9DA5FE7030391F0",
+      "type" : "module",
+      "name" : "SMB Data Module",
+      "shaping" : {
+        "shapingId" : "shaping00000175ff9c7fe1_00000000",
+        "references" : { },
+        "embeddedModuleId" : "i18F9E04DAFA24D65A8CF93A998634862",
+        "embeddedModuleName" : "model0000017054ff57ed_00000001",
+        "embeddedModuleUpToDate" : true,
+        "moserJSON" : {
+          "version" : "11.0",
+          "container" : "C",
+          "useSpec" : [ {
+            "identifier" : "ES",
+            "type" : "module",
+            "storeID" : "iF426A00CDBC147D7A9DA5FE7030391F0",
+            "imports" : "*",
+            "ancestors" : [ {
+              "defaultName" : "Team Content",
+              "storeID" : ".public_folders"
+            }, {
+              "defaultName" : "Samples",
+              "storeID" : "i848D38E67C5F42F39FB95FAA508782D2"
+            }, {
+              "defaultName" : "By industry",
+              "storeID" : "iD6B6FE41E3FB4544B5CECF506B713890"
+            }, {
+              "defaultName" : "Professional Services",
+              "storeID" : "i8ED901E5D5E844FD90597FBC747572C9"
+            }, {
+              "defaultName" : "Data",
+              "storeID" : "iC7F05E8F1F89452F96051E943BDD7852"
+            } ]
+          } ],
+          "expressionLocale" : "en-us",
+          "querySubject" : [ {
+            "ref" : [ "ES.Dates" ],
+            "instanceType" : "reference",
+            "filter" : [ {
+              "expression" : "Dates.Available_Work_Hours BETWEEN 1 AND 8 OR (Dates.Available_Work_Hours IS NULL)",
+              "identifier" : "Dates_Available_Work_Hours",
+              "label" : "Available Work Hours",
+              "property" : [ {
+                "name" : "_MUI_FilterSpec",
+                "value" : "{\"attributeUniqueNames\":[\"Dates.Available_Work_Hours\"],\"filterType\":\"range\",\"dataType\":\"integer\",\"rangeSubtype\":null,\"condition\":null,\"invert\":false,\"fromValue\":1,\"toValue\":8,\"selectedValues\":[null],\"excludedValues\":[],\"version\":\"11.0\"}"
+              } ]
+            } ],
+            "identifier" : "Dates"
+          }, {
+            "ref" : [ "ES.Employees" ],
+            "instanceType" : "reference",
+            "filter" : [ {
+              "expression" : "(Employees.Billable_YN IN ('Y'))",
+              "identifier" : "Employees_Billable_YN",
+              "label" : "Billable Employee (Y/N)",
+              "property" : [ {
+                "name" : "_MUI_FilterSpec",
+                "value" : "{\"attributeUniqueNames\":[\"Employees.Billable_YN\"],\"filterType\":null,\"dataType\":\"string\",\"rangeSubtype\":null,\"condition\":null,\"invert\":false,\"fromValue\":null,\"toValue\":null,\"selectedValues\":[\"Y\"],\"excludedValues\":[],\"version\":\"11.0\"}"
+              } ]
+            } ],
+            "identifier" : "Employees"
+          } ],
+          "calculation" : [ {
+            "expression" : ".9",
+            "usage" : "fact",
+            "datatype" : "DECIMAL(1,1)",
+            "nullable" : false,
+            "regularAggregate" : "average",
+            "datatypeCategory" : "number",
+            "highlevelDatatype" : "decimal",
+            "facetDefinition" : {
+              "enabled" : "automatic"
+            },
+            "identifier" : "Utilization_target",
+            "label" : "Utilization target",
+            "property" : [ {
+              "name" : "_MUI_expr",
+              "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+            }, {
+              "name" : "_MUI_propertySetByUser_regularAggregate",
+              "value" : "true"
+            } ],
+            "propertyOverride" : [ "NEW" ]
+          }, {
+            "expression" : "0.60",
+            "usage" : "fact",
+            "datatype" : "DECIMAL(3,2)",
+            "nullable" : false,
+            "regularAggregate" : "average",
+            "datatypeCategory" : "number",
+            "highlevelDatatype" : "decimal",
+            "facetDefinition" : {
+              "enabled" : "automatic"
+            },
+            "identifier" : "Utilization_Min_Range",
+            "label" : "Utilization Min Range",
+            "property" : [ {
+              "name" : "_MUI_expr",
+              "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+            }, {
+              "name" : "_MUI_propertySetByUser_regularAggregate",
+              "value" : "true"
+            } ],
+            "propertyOverride" : [ "NEW" ]
+          }, {
+            "expression" : "1",
+            "usage" : "fact",
+            "datatype" : "SMALLINT",
+            "nullable" : false,
+            "regularAggregate" : "average",
+            "datatypeCategory" : "number",
+            "highlevelDatatype" : "integer",
+            "facetDefinition" : {
+              "enabled" : "automatic"
+            },
+            "identifier" : "Utilization_Max_Range",
+            "label" : "Utilization Max Range",
+            "property" : [ {
+              "name" : "_MUI_expr",
+              "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+            }, {
+              "name" : "_MUI_propertySetByUser_regularAggregate",
+              "value" : "true"
+            } ],
+            "propertyOverride" : [ "NEW" ]
+          }, {
+            "expression" : "0.8",
+            "usage" : "fact",
+            "datatype" : "DECIMAL(2,1)",
+            "nullable" : false,
+            "regularAggregate" : "average",
+            "datatypeCategory" : "number",
+            "highlevelDatatype" : "decimal",
+            "facetDefinition" : {
+              "enabled" : "automatic"
+            },
+            "identifier" : "Utilization_Mid_Range",
+            "label" : "Utilization Mid Range",
+            "property" : [ {
+              "name" : "_MUI_expr",
+              "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+            }, {
+              "name" : "_MUI_propertySetByUser_regularAggregate",
+              "value" : "true"
+            } ],
+            "propertyOverride" : [ "NEW" ]
+          } ],
+          "metadataTreeView" : [ {
+            "folderItem" : [ {
+              "ref" : "Utilization_Mid_Range"
+            }, {
+              "ref" : "Utilization_Max_Range"
+            }, {
+              "ref" : "Utilization_Min_Range"
+            }, {
+              "ref" : "Utilization_target"
+            } ]
+          } ],
+          "dataRetrievalMode" : "liveConnection",
+          "identifier" : "C_SMB_Data_Module",
+          "label" : "model0000017054ff57ed_00000001"
+        }
+      }
+    } ],
+    "MetadataLoader" : {
+      "metadataSubsetIds" : {
+        "model0000017050e25ec9_00000002" : [ "Dates.Calendar_Year_ID", "Dates.Month_Name", "Resource_Utilization", "Employees.Employee", "Dates.Available_Work_Hours", "Dates.Week", "Employee_Timesheet.Time_Hours", "AVG_Billing_Employee", "Employee_Timesheet.Total_USD_Billings", "Utilization_target", "Utilization_Max_Range", "Utilization_Min_Range", "Utilization_Mid_Range", "Employees.Position_Title", "Projects.Project_Type", "Employee_Timesheet.Entry_Date", "Employee_Timesheet.Project_ID", "Projects.Project_Name", "Employee_Timesheet.Hourly_Bill_Rate", "Employee_Timesheet.Description_of_Work" ]
+      }
+    },
+    "LocalDataStore" : {
+      "cacheTableRowLimit" : 300000,
+      "cacheTableOverallSizeLimit" : 100000000,
+      "dataStoreDefinitions" : [ {
+        "isEnabled" : true,
+        "instanceNumber" : 1,
+        "id" : "id_225668857",
+        "dataSourceId" : "model0000017050e25ec9_00000002",
+        "columns" : [ {
+          "columnId" : "Dates.Week",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Employee_Timesheet.Time_Hours",
+          "aggregation" : "sum",
+          "type" : "fact"
+        }, {
+          "columnId" : "Employee_Timesheet.Total_USD_Billings",
+          "aggregation" : "sum",
+          "type" : "fact"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ ],
+          "localFilterSpecList" : [ ]
+        },
+        "calculations" : [ ]
+      }, {
+        "isEnabled" : true,
+        "instanceNumber" : 2,
+        "id" : "id_225668835",
+        "dataSourceId" : "model0000017050e25ec9_00000002",
+        "columns" : [ {
+          "columnId" : "Dates.Week",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Employee_Timesheet.Total_USD_Billings",
+          "aggregation" : "sum",
+          "type" : "fact"
+        }, {
+          "columnId" : "Employees.Position_Title",
+          "type" : "attribute"
+        }, {
+          "columnId" : "Projects.Project_Type",
+          "type" : "attribute"
+        } ],
+        "filterDefinition" : {
+          "localFilterApiList" : [ ],
+          "localFilterSpecList" : [ ]
+        },
+        "calculations" : [ ]
+      } ],
+      "tableInstanceCounter" : 3,
+      "autogenerateOnSave" : true
+    },
+    "Parameters" : {
+      "params" : { }
+    },
+    "LayoutSets" : {
+      "layoutSetList" : [ ],
+      "activeLayoutSets" : { }
+    },
+    "Bookmarks" : {
+      "bookmarkList" : [ ],
+      "activeBookmarks" : { }
+    },
+    "FilterDockRenderInfo" : {
+      "renderItemInfoMap" : {
+        "{\"origin\":\"filter\",\"sourceId\":\"model0000017050e25ec9_00000002\",\"scope\":\"global\",\"huns\":[\"Dates.Calendar_Year_ID\"]}" : { },
+        "{\"origin\":\"filter\",\"sourceId\":\"model0000017050e25ec9_00000002\",\"scope\":\"global\",\"huns\":[\"Dates.Month_Name\"]}" : { }
+      }
+    },
+    "ContentStoreReferences" : [ {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Professional services']/folder[@name='Data']/module[@name='Professional services data module']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FProfessional%2Bservices%2FData%2FProfessional%2Bservices%2Bdata%2Bmodule"
+            },
+            "smarts_modules" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/iF426A00CDBC147D7A9DA5FE7030391F0/smarts_modules"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/objects/iF426A00CDBC147D7A9DA5FE7030391F0"
+            }
+          }
+        },
+        "id" : "iF426A00CDBC147D7A9DA5FE7030391F0",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E/items"
+              }
+            }
+          },
+          "id" : "i17701C0C8B5C4A64ABE884168FF9973E",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD/items"
+              }
+            }
+          },
+          "id" : "iC06CB3E847294181AA38AFB29437FCDD",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F/items"
+              }
+            }
+          },
+          "id" : "i724413B30E824B5E8CE060957233674F",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iE3D3F6E586F94388839A7EEA912BA7B8"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iE3D3F6E586F94388839A7EEA912BA7B8/items"
+              }
+            }
+          },
+          "id" : "iE3D3F6E586F94388839A7EEA912BA7B8",
+          "type" : "folder",
+          "defaultName" : "Professional services"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i504651658B414606A09783904B0BF7AB"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i504651658B414606A09783904B0BF7AB/items"
+              }
+            }
+          },
+          "id" : "i504651658B414606A09783904B0BF7AB",
+          "type" : "folder",
+          "defaultName" : "Data"
+        } ],
+        "type" : "module",
+        "defaultName" : "Professional services data module"
+      } ],
+      "name" : {
+        "en-us" : "iCE54D79016DD4350BCDF91BE750EE7FC"
+      }
+    }, {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Professional services']/folder[@name='Dashboards']/exploration[@name='Resource utilization summary']/module[@name='model0000017054ff57ed_00000001']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FProfessional%2Bservices%2FDashboards%2FResource%2Butilization%2Bsummary%2Fmodel0000017054ff57ed_00000001"
+            },
+            "smarts_modules" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/i18F9E04DAFA24D65A8CF93A998634862/smarts_modules"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/objects/i18F9E04DAFA24D65A8CF93A998634862"
+            }
+          }
+        },
+        "id" : "i18F9E04DAFA24D65A8CF93A998634862",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E/items"
+              }
+            }
+          },
+          "id" : "i17701C0C8B5C4A64ABE884168FF9973E",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD/items"
+              }
+            }
+          },
+          "id" : "iC06CB3E847294181AA38AFB29437FCDD",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F/items"
+              }
+            }
+          },
+          "id" : "i724413B30E824B5E8CE060957233674F",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iE3D3F6E586F94388839A7EEA912BA7B8"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iE3D3F6E586F94388839A7EEA912BA7B8/items"
+              }
+            }
+          },
+          "id" : "iE3D3F6E586F94388839A7EEA912BA7B8",
+          "type" : "folder",
+          "defaultName" : "Professional services"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i2C403EA440944C10AF48495E4AE9A0DD"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i2C403EA440944C10AF48495E4AE9A0DD/items"
+              }
+            }
+          },
+          "id" : "i2C403EA440944C10AF48495E4AE9A0DD",
+          "type" : "folder",
+          "defaultName" : "Dashboards"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.exploration+json",
+                "url" : "/bi/v1/objects/iCCEB3653EEAE426184BA7A8930349530"
+              }
+            }
+          },
+          "id" : "iCCEB3653EEAE426184BA7A8930349530",
+          "type" : "exploration",
+          "defaultName" : "Resource utilization summary"
+        } ],
+        "type" : "module",
+        "defaultName" : "model0000017054ff57ed_00000001"
+      } ],
+      "name" : {
+        "en-us" : "iB2BE6294B1B74D3CBF7C2B768D6EB284"
+      }
+    } ]
+  }
+}

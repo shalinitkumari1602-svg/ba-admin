@@ -1,0 +1,1664 @@
+<report xmlns="http://developer.cognos.com/schemas/report/17.6/" expressionLocale="en-us" useStyleVersion="latest">
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/16.2/" to "http://developer.cognos.com/schemas/report/17.0/" at 2023-7-28. 7:20:24-->
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/15.6/" to "http://developer.cognos.com/schemas/report/16.0/" at 2021-7-5. 10:8:10-->
+  				
+				
+  <drillBehavior/>
+  				
+  <layouts>
+    <layout>
+      <reportPages>
+        <pageSet name="Page set1" refQuery="Invoice query">
+          <detailPages>
+            <page name="INVOICE">
+              <style>
+                <defaultStyles>
+                  <defaultStyle refStyle="pg"/>
+                </defaultStyles>
+              </style>
+              <pageBody>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="pb"/>
+                  </defaultStyles>
+                </style>
+                <contents>
+                  <list horizontalPagination="true" name="Detail" refQuery="Invoice query" rowsPerPage="50000">
+                    <listColumnTitleStyle>
+                      <style>
+                        <CSS value="background-color:#1165AD;color:white"/>
+                      </style>
+                    </listColumnTitleStyle>
+                    <noDataHandler>
+                      <contents>
+                        <block>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <staticValue>No Data Available</staticValue>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                          <style>
+                            <CSS value="padding:16px;"/>
+                          </style>
+                        </block>
+                      </contents>
+                    </noDataHandler>
+                    <style>
+                      <CSS value="border-collapse:collapse;width:100%"/>
+                      <defaultStyles>
+                        <defaultStyle refStyle="ls"/>
+                      </defaultStyles>
+                    </style>
+                    <listColumns>
+                      <listColumn>
+                        <listColumnTitle>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="lt"/>
+                            </defaultStyles>
+                            <CSS value="width:60%"/>
+                          </style>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <dataItemLabel refDataItem="Description of Work"/>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                        </listColumnTitle>
+                        <listColumnBody>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="lc"/>
+                            </defaultStyles>
+                          </style>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <dataItemValue refDataItem="Last Name"/>
+                              </dataSource>
+                            </textItem>
+                            <textItem>
+                              <dataSource>
+                                <staticValue>, </staticValue>
+                              </dataSource>
+                            </textItem>
+                            <textItem>
+                              <dataSource>
+                                <dataItemValue refDataItem="First Name"/>
+                              </dataSource>
+                            </textItem>
+                            <textItem>
+                              <dataSource>
+                                <staticValue>: </staticValue>
+                              </dataSource>
+                            </textItem>
+                            <textItem>
+                              <dataSource>
+                                <dataItemValue refDataItem="Description of Work"/>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                        </listColumnBody>
+                      </listColumn>
+                      <listColumn>
+                        <listColumnTitle>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="lt"/>
+                            </defaultStyles>
+                            <CSS value="width:10%"/>
+                          </style>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <dataItemLabel refDataItem="Time Hours"/>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                        </listColumnTitle>
+                        <listColumnBody>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="lc"/>
+                            </defaultStyles>
+                            <CSS value="text-align:right"/>
+                          </style>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <dataItemValue refDataItem="Time Hours"/>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                        </listColumnBody>
+                      </listColumn>
+                      <listColumn>
+                        <listColumnTitle>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="lt"/>
+                            </defaultStyles>
+                            <CSS value="width:15%"/>
+                          </style>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <dataItemLabel refDataItem="Hourly Bill Rate"/>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                        </listColumnTitle>
+                        <listColumnBody>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="lc"/>
+                            </defaultStyles>
+                            <dataFormat>
+                              <currencyFormat/>
+                            </dataFormat>
+                            <CSS value="text-align:right"/>
+                          </style>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <dataItemValue refDataItem="Hourly Bill Rate"/>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                        </listColumnBody>
+                      </listColumn>
+                      <listColumn>
+                        <listColumnTitle>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="lt"/>
+                            </defaultStyles>
+                            <CSS value="width:15%"/>
+                          </style>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <dataItemLabel refDataItem="Total USD Billings"/>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                        </listColumnTitle>
+                        <listColumnBody>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="lm"/>
+                            </defaultStyles>
+                            <dataFormat>
+                              <currencyFormat/>
+                            </dataFormat>
+                          </style>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <dataItemValue refDataItem="Total USD Billings"/>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                        </listColumnBody>
+                      </listColumn>
+                    </listColumns>
+                    <listOverallGroup>
+                      <listFooter>
+                        <rowCellsStyle>
+                          <style>
+                            <CSS value="background-color:#BBE7F7"/>
+                          </style>
+                        </rowCellsStyle>
+                        <listRows>
+                          <listRow>
+                            <rowCells>
+                              <rowCell colSpan="3">
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <staticValue>SUBTOTAL</staticValue>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="if"/>
+                                  </defaultStyles>
+                                  <CSS value="white-space:normal;text-align:right;background-color:white"/>
+                                </style>
+                              </rowCell>
+                              <rowCell>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <dataItemValue refDataItem="Total(Invoiced Amount)"/>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="is"/>
+                                  </defaultStyles>
+                                  <dataFormat>
+                                    <currencyFormat/>
+                                  </dataFormat>
+                                </style>
+                              </rowCell>
+                            </rowCells>
+                          </listRow>
+                          <listRow>
+                            <rowCells>
+                              <rowCell colSpan="3">
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <staticValue>TAX @ 8.875%</staticValue>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="if"/>
+                                  </defaultStyles>
+                                  <CSS value="text-align:right;background-color:white"/>
+                                </style>
+                              </rowCell>
+                              <rowCell>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <dataItemValue refDataItem="TAX"/>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="is"/>
+                                  </defaultStyles>
+                                  <dataFormat>
+                                    <currencyFormat/>
+                                  </dataFormat>
+                                </style>
+                              </rowCell>
+                            </rowCells>
+                          </listRow>
+                          <listRow>
+                            <rowCells>
+                              <rowCell colSpan="3">
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <staticValue>TOTAL</staticValue>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="if"/>
+                                  </defaultStyles>
+                                  <CSS value="text-align:right;background-color:white"/>
+                                </style>
+                              </rowCell>
+                              <rowCell>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <dataItemValue refDataItem="TOTAL"/>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="is"/>
+                                  </defaultStyles>
+                                  <dataFormat>
+                                    <currencyFormat/>
+                                  </dataFormat>
+                                </style>
+                              </rowCell>
+                            </rowCells>
+                          </listRow>
+                        </listRows>
+                      </listFooter>
+                    </listOverallGroup>
+                    <sortList>
+                      <sortItem refDataItem="Last Name"/>
+                      <sortItem refDataItem="First Name"/>
+                      <sortItem refDataItem="Description of Work"/>
+                    </sortList>
+                    <masterDetailLinks>
+                      <masterDetailLink>
+                        <masterContext>
+                          <dataItemContext refDataItem="Invoice #"/>
+                        </masterContext>
+                        <detailContext>
+                          <dataItemContext refDataItem="Invoice #"/>
+                        </detailContext>
+                      </masterDetailLink>
+                    </masterDetailLinks>
+                    <listColumnBodyStyle>
+                      <conditionalStyleRefs>
+                        <conditionalStyleRef refConditionalStyle="Format row color"/>
+                      </conditionalStyleRefs>
+                    </listColumnBodyStyle>
+                  </list>
+                </contents>
+              </pageBody>
+              <pageHeader>
+                <contents>
+                  <list horizontalPagination="true" name="List1" refQuery="Invoice query" showColumnTitles="hide">
+                    <noDataHandler>
+                      <contents>
+                        <block>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <staticValue>No Data Available</staticValue>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                          <style>
+                            <CSS value="padding:16px;"/>
+                          </style>
+                        </block>
+                      </contents>
+                    </noDataHandler>
+                    <style>
+                      <CSS value="border-collapse:collapse;width:100%;border:1pt solid white"/>
+                      <defaultStyles>
+                        <defaultStyle refStyle="ls"/>
+                      </defaultStyles>
+                    </style>
+                    <listColumns>
+                      <listColumn>
+                        <listColumnTitle>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="lt"/>
+                            </defaultStyles>
+                          </style>
+                          <contents>
+                            <textItem>
+                              <dataSource>
+                                <staticValue>Table</staticValue>
+                              </dataSource>
+                            </textItem>
+                          </contents>
+                        </listColumnTitle>
+                        <listColumnBody>
+                          <style>
+                            <defaultStyles>
+                              <defaultStyle refStyle="lc"/>
+                            </defaultStyles>
+                          </style>
+                          <contents>
+                            <table>
+                              <style>
+                                <defaultStyles>
+                                  <defaultStyle refStyle="tb"/>
+                                </defaultStyles>
+                                <CSS value="border-collapse:collapse;width:100%"/>
+                              </style>
+                              <tableRows>
+                                <tableRow>
+                                  <tableCells>
+                                    <tableCell>
+                                      <contents>
+                                        <textItem>
+                                          <dataSource>
+                                            <staticValue>Digital Marketing Professionals</staticValue>
+                                          </dataSource>
+                                          <style>
+                                            <CSS value="font-size:28pt"/>
+                                          </style>
+                                        </textItem>
+                                      </contents>
+                                      <style>
+                                        <CSS value="width:50%;text-align:left;vertical-align:bottom"/>
+                                      </style>
+                                    </tableCell>
+                                    <tableCell>
+                                      <contents>
+                                        <textItem>
+                                          <dataSource>
+                                            <staticValue>INVOICE</staticValue>
+                                          </dataSource>
+                                          <style>
+                                            <CSS value="font-size:36pt;font-weight:bold"/>
+                                          </style>
+                                        </textItem>
+                                      </contents>
+                                      <style>
+                                        <CSS value="vertical-align:top;text-align:right;width:50%"/>
+                                      </style>
+                                    </tableCell>
+                                  </tableCells>
+                                </tableRow>
+                                <tableRow>
+                                  <tableCells>
+                                    <tableCell>
+                                      <contents>
+                                        <table>
+                                          <style>
+                                            <defaultStyles>
+                                              <defaultStyle refStyle="tb"/>
+                                            </defaultStyles>
+                                            <CSS value="border-collapse:collapse;width:100%"/>
+                                          </style>
+                                          <tableRows>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>75 Macpherson Parkway</staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="padding-bottom:3px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>New York City, NY 10292</staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="padding-bottom:3px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>Phone: +1 (917) 670-3544</staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="padding-bottom:3px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                          </tableRows>
+                                        </table>
+                                      </contents>
+                                      <style>
+                                        <CSS value="padding-bottom:30px"/>
+                                      </style>
+                                    </tableCell>
+                                    <tableCell>
+                                      <contents>
+                                        <table>
+                                          <style>
+                                            <defaultStyles>
+                                              <defaultStyle refStyle="tb"/>
+                                            </defaultStyles>
+                                            <CSS value="border-collapse:collapse;width:80%"/>
+                                          </style>
+                                          <tableRows>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>INVOICE #</staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt;color:white"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="width:50%;text-align:center;background-color:#1165AD;padding-top:3px;padding-bottom:3px"/>
+                                                  </style>
+                                                </tableCell>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>DATE</staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt;color:white"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="width:50%;text-align:center;background-color:#1165AD;padding-top:3px;padding-bottom:3px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Invoice #"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="text-align:center"/>
+                                                  </style>
+                                                </tableCell>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Invoice Date"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                        <dataFormat>
+                                                          <dateFormat dateSeparator="/" displayOrder="MDY" showDays="2-digits" showMonths="2-digits" showYears="showCentury"/>
+                                                        </dataFormat>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="text-align:center"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                          </tableRows>
+                                        </table>
+                                      </contents>
+                                      <style>
+                                        <CSS value="vertical-align:bottom;text-align:right;padding-bottom:30px"/>
+                                      </style>
+                                    </tableCell>
+                                  </tableCells>
+                                </tableRow>
+                                <tableRow>
+                                  <tableCells>
+                                    <tableCell>
+                                      <contents>
+                                        <table>
+                                          <style>
+                                            <defaultStyles>
+                                              <defaultStyle refStyle="tb"/>
+                                            </defaultStyles>
+                                            <CSS value="border-collapse:collapse;width:80%"/>
+                                          </style>
+                                          <tableRows>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>BILL TO</staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt;color:white"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="background-color:#1165AD;padding-top:3px;padding-bottom:3px;text-align:center"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>ATTN:  </staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Bill To Attention"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="padding-bottom:2px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Contact Name"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="padding-bottom:2px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Bill To Street Address1"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="padding-bottom:2px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Bill To City"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue> </staticValue>
+                                                      </dataSource>
+                                                    </textItem>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Bill To State/Province"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue> </staticValue>
+                                                      </dataSource>
+                                                    </textItem>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Bill To Zip/Postal Code"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="padding-bottom:2px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Bill To Country"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="padding-bottom:2px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Bill To Telephone"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="padding-bottom:2px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                          </tableRows>
+                                        </table>
+                                      </contents>
+                                      <style>
+                                        <CSS value="text-align:left;padding-bottom:30px"/>
+                                      </style>
+                                    </tableCell>
+                                    <tableCell>
+                                      <contents>
+                                        <table>
+                                          <style>
+                                            <defaultStyles>
+                                              <defaultStyle refStyle="tb"/>
+                                            </defaultStyles>
+                                            <CSS value="border-collapse:collapse;width:80%"/>
+                                          </style>
+                                          <tableRows>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>CUSTOMER ID</staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt;color:white"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="width:50%;text-align:center;background-color:#1165AD;padding-top:3px;padding-bottom:3px"/>
+                                                  </style>
+                                                </tableCell>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>TERMS</staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt;color:white"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="width:50%;text-align:center;background-color:#1165AD;padding-top:3px;padding-bottom:3px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Contact ID"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="text-align:center;padding-bottom:30px"/>
+                                                  </style>
+                                                </tableCell>
+                                                <tableCell>
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>30 Days</staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="text-align:center;padding-bottom:30px"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell colSpan="2">
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue>PROJECT</staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt;color:white"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                  <style>
+                                                    <CSS value="background-color:#1165AD;padding-top:3px;padding-bottom:3px;text-align:center;width:50%"/>
+                                                  </style>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                            <tableRow>
+                                              <tableCells>
+                                                <tableCell colSpan="2">
+                                                  <contents>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Project ID"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <staticValue> - </staticValue>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                    <textItem>
+                                                      <dataSource>
+                                                        <dataItemValue refDataItem="Project Name"/>
+                                                      </dataSource>
+                                                      <style>
+                                                        <CSS value="font-size:12pt"/>
+                                                      </style>
+                                                    </textItem>
+                                                  </contents>
+                                                </tableCell>
+                                              </tableCells>
+                                            </tableRow>
+                                          </tableRows>
+                                        </table>
+                                      </contents>
+                                      <style>
+                                        <CSS value="text-align:right;vertical-align:top;padding-bottom:30px"/>
+                                      </style>
+                                    </tableCell>
+                                  </tableCells>
+                                </tableRow>
+                              </tableRows>
+                            </table>
+                          </contents>
+                        </listColumnBody>
+                      </listColumn>
+                    </listColumns>
+                    <listGroups>
+                      <listGroup refDataItem="Invoice #"/>
+                    </listGroups>
+                  </list>
+                </contents>
+              </pageHeader>
+              <pageFooter>
+                <contents>
+                  <textItem>
+                    <dataSource>
+                      <staticValue>Thank you for your business</staticValue>
+                    </dataSource>
+                    <style>
+                      <CSS value="font-size:12pt;font-weight:bold"/>
+                    </style>
+                  </textItem>
+                </contents>
+                <style>
+                  <CSS value="text-align:center"/>
+                </style>
+              </pageFooter>
+              <XMLAttributes>
+                <XMLAttribute name="RS_legacyDrillDown" output="no" value="0"/>
+              </XMLAttributes>
+            </page>
+          </detailPages>
+          <pageGroups>
+            <pageGroup refDataItem="Invoice #">
+              <sortList>
+                <sortItem refDataItem="Contact ID"/>
+                <sortItem refDataItem="Invoice #"/>
+              </sortList>
+            </pageGroup>
+          </pageGroups>
+        </pageSet>
+      </reportPages>
+      <promptPages>
+        <page name="Invoice Prompt Page">
+          <pageHeader>
+            <contents>
+              <block>
+                <contents>
+                  <table>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="tb"/>
+                      </defaultStyles>
+                      <CSS value="border-collapse:collapse;width:100%"/>
+                    </style>
+                    <tableRows>
+                      <tableRow>
+                        <tableCells>
+                          <tableCell>
+                            <contents>
+                              <table>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="tb"/>
+                                  </defaultStyles>
+                                  <CSS value="border-collapse:collapse;width:100%"/>
+                                </style>
+                                <tableRows>
+                                  <tableRow>
+                                    <tableCells>
+                                      <tableCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>This sample report is based on a data set for a fictional digital marketing company.  This sample has been designed to generate formatted invoices in PDF (portrait) format based on employee timesheet billing data.  The report uses two list data containers with a master-detail relationship to build the formatted pixel-perfect PDF output.  Using the prompts, the user can generate invoices for timesheet billing data that falls within the selected date range.  The user can optionally select a subset of customers to generate invoices for and can specify the date that should appear on the invoice.</staticValue>
+                                            </dataSource>
+                                            <style>
+                                              <CSS value="color:white"/>
+                                            </style>
+                                          </textItem>
+                                        </contents>
+                                        <style>
+                                          <CSS value="padding-bottom:3px"/>
+                                        </style>
+                                      </tableCell>
+                                    </tableCells>
+                                  </tableRow>
+                                  <tableRow>
+                                    <tableCells>
+                                      <tableCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>More information: </staticValue>
+                                            </dataSource>
+                                            <style>
+                                              <CSS value="color:white;font-weight:bold"/>
+                                            </style>
+                                          </textItem>
+                                          <hyperlink target="_blank">
+                                            <dataSource>
+                                              <staticValue>https://public.dhe.ibm.com/software/data/sw-library/cognos/mobile/C11/guides/How_to_configure_a_report_to_run_in_PDF_by_default.pdf</staticValue>
+                                            </dataSource>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Run as PDF by Default</staticValue>
+                                                </dataSource>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <defaultStyles>
+                                                <defaultStyle refStyle="hy"/>
+                                              </defaultStyles>
+                                              <CSS value="color:white"/>
+                                            </style>
+                                          </hyperlink>
+                                        </contents>
+                                      </tableCell>
+                                    </tableCells>
+                                  </tableRow>
+                                </tableRows>
+                              </table>
+                            </contents>
+                            <style>
+                              <CSS value="padding:20px 40px 20px 40px;border-top-style:none;border-right-style:none;border-bottom-style:none;border-left-style:none;background-color:#343334;font-family:Arial;font-size:10pt;font-weight:normal;font-style:normal;text-align:left;vertical-align:top"/>
+                            </style>
+                          </tableCell>
+                        </tableCells>
+                      </tableRow>
+                      <tableRow>
+                        <tableCells>
+                          <tableCell>
+                            <contents>
+                              <image>
+                                <dataSource>
+                                  <staticValue>../samples/images/Header_tip_arrow.png</staticValue>
+                                </dataSource>
+                                <style>
+                                  <CSS value="margin:0px;border-top-style:none;border-right-style:none;border-bottom-style:none;border-left-style:none;vertical-align:text-top"/>
+                                </style>
+                              </image>
+                            </contents>
+                            <style>
+                              <CSS value="padding:0px;border-top-style:none;border-right-style:none;border-bottom-style:none;border-left-style:none;text-align:center;vertical-align:top"/>
+                            </style>
+                          </tableCell>
+                        </tableCells>
+                      </tableRow>
+                    </tableRows>
+                  </table>
+                </contents>
+                <style>
+                  <CSS value="padding:10px 60px 10px 60px"/>
+                </style>
+              </block>
+              <block>
+                <contents>
+                  <textItem>
+                    <dataSource>
+                      <staticValue>Invoice Generator</staticValue>
+                    </dataSource>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="tt"/>
+                      </defaultStyles>
+                      <CSS value="font-size:18pt"/>
+                    </style>
+                  </textItem>
+                </contents>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="ta"/>
+                  </defaultStyles>
+                  <CSS value="padding-top:5px;padding-bottom:5px;width:40%;overflow:hidden"/>
+                </style>
+              </block>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="hp"/>
+              </defaultStyles>
+              <CSS value="text-align:center;padding-top:20px;padding-bottom:0px"/>
+            </style>
+          </pageHeader>
+          <pageBody>
+            <contents>
+              <table>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="border-collapse:collapse;width:100%"/>
+                </style>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <block>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <staticValue>Start by selecting a Year. The subsequent boxes will be populated based on values from the previous boxes. When complete, click Finish.</staticValue>
+                                </dataSource>
+                                <style>
+                                  <CSS value="font-size:14pt"/>
+                                </style>
+                              </textItem>
+                            </contents>
+                            <style>
+                              <CSS value="padding-top:20px;padding-bottom:30px;width:70%"/>
+                            </style>
+                          </block>
+                          <table>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tb"/>
+                              </defaultStyles>
+                              <CSS value="border-collapse:collapse"/>
+                            </style>
+                            <tableRows>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Year</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="padding-top:5px;padding-bottom:5px;background-color:#1165AD;color:white"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ta"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                    <style>
+                                      <CSS value="width:30px"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Month</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="padding-top:5px;padding-bottom:5px;background-color:#1165AD;color:white"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ta"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                    <style>
+                                      <CSS value="width:30px"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Customer(s)</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="padding-top:5px;padding-bottom:5px;background-color:#1165AD;color:white;width:220px"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ta"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                    <style>
+                                      <CSS value="width:30px"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Invoice Generated On Date</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="padding-top:5px;padding-bottom:5px;background-color:#1165AD;color:white;width:220px"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ta"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <selectValue autoSubmit="true" hideAdornments="true" parameter="p_Year" refQuery="p_Year_Query" selectValueUI="listBox">
+                                        <useItem refDataItem="Calendar Year ID"/>
+                                        <sortList>
+                                          <sortItem refDataItem="Calendar Year ID" sortOrder="descending"/>
+                                        </sortList>
+                                        <style>
+                                          <CSS value="width:235px;height:265px"/>
+                                        </style>
+                                        <defaultSelections>
+                                          <defaultSimpleSelection>2025</defaultSimpleSelection>
+                                        </defaultSelections>
+                                      </selectValue>
+                                    </contents>
+                                    <style>
+                                      <CSS value="vertical-align:top"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <selectValue autoSubmit="true" cascadeOn="p_Year" hideAdornments="true" parameter="p_Month" refQuery="p_Month_Query" selectValueUI="listBox">
+                                        <useItem refDataItem="Month ID">
+                                          <displayItem refDataItem="Month Name"/>
+                                        </useItem>
+                                        <sortList>
+                                          <sortItem refDataItem="Month ID"/>
+                                        </sortList>
+                                        <style>
+                                          <CSS value="width:235px;height:265px"/>
+                                        </style>
+                                      </selectValue>
+                                    </contents>
+                                    <style>
+                                      <CSS value="vertical-align:top"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <selectValue cascadeOn="p_Month" multiSelect="true" parameter="p_CustomerID" refQuery="p_CustomerID_Query" selectValueUI="checkboxGroup">
+                                        <sortList>
+                                          <sortItem refDataItem="Contact Name"/>
+                                          <sortItem refDataItem="Contact ID"/>
+                                        </sortList>
+                                        <useItem refDataItem="Contact ID">
+                                          <displayItem refDataItem="Customer ID and Name"/>
+                                        </useItem>
+                                        <style>
+                                          <CSS value="height:285px;width:300px"/>
+                                        </style>
+                                      </selectValue>
+                                    </contents>
+                                    <style>
+                                      <CSS value="vertical-align:top"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <selectDate hideAdornments="true" parameter="p_InvoiceDate"/>
+                                    </contents>
+                                    <style>
+                                      <CSS value="vertical-align:top"/>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                            </tableRows>
+                          </table>
+                        </contents>
+                        <style>
+                          <CSS value="text-align:center"/>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+              </table>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="py"/>
+              </defaultStyles>
+              <CSS value="padding:0px"/>
+            </style>
+          </pageBody>
+          <pageFooter>
+            <contents>
+              <promptButton type="cancel">
+                <contents/>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="bp"/>
+                  </defaultStyles>
+                </style>
+              </promptButton>
+              <promptButton type="finish">
+                <contents/>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="bp"/>
+                  </defaultStyles>
+                </style>
+              </promptButton>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="fp"/>
+              </defaultStyles>
+              <CSS value="text-align:center"/>
+            </style>
+          </pageFooter>
+          <style>
+            <defaultStyles>
+              <defaultStyle refStyle="pp"/>
+            </defaultStyles>
+          </style>
+        </page>
+      </promptPages>
+    </layout>
+  </layouts>
+  			
+  <queries>
+    <query name="Invoice query">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Invoice Date">
+          <expression>?p_InvoiceDate?</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value=""/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Invoice #">
+          <expression>'INV'  || substring(cast([Invoice Date],char(10) ),1,8) ||  cast([Project ID],char(10) )</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Entry Date" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Employee_Timesheet].[Entry_Date]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="First Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Employees].[First_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Last Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Employees].[Last_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="total" label="HOURS" name="Time Hours" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Employee_Timesheet].[Time_Hours]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="2"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="average" label="RATE" name="Hourly Bill Rate" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Employee_Timesheet].[Hourly_Bill_Rate]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="2"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="total" label="AMOUNT" name="Total USD Billings">
+          <expression>[C].[C_SMB_Data_Module].[Employee_Timesheet].[Total_USD_Billings]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="2"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem name="TAX RATE">
+          <expression>0.0875</expression>
+        </dataItem>
+        <dataItem name="TAX">
+          <expression>total([C].[C_SMB_Data_Module].[Employee_Timesheet].[Total_USD_Billings] for [Invoice #]) * [TAX RATE]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="2"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem name="TOTAL">
+          <expression>total([C].[C_SMB_Data_Module].[Employee_Timesheet].[Total_USD_Billings] for [Invoice #]) 
++
+total([C].[C_SMB_Data_Module].[Employee_Timesheet].[Total_USD_Billings] for [Invoice #]) * [TAX RATE]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="2"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" label="DESCRIPTION" name="Description of Work" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Employee_Timesheet].[Description_of_Work]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Project ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Projects].[Project_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Project Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Projects].[Project_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Contact ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[Contact_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Contact Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[Contact_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Bill To Attention" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[BillTo_Attention]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Bill To Street Address1" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[BillTo_Street_Address1]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Bill To City" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[BillTo_City]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Bill To State/Province" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[BillTo_State]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Bill To Zip/Postal Code" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[BillTo_Zip_Code]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Bill To Country" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[BillTo_Country]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Bill To Telephone" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[BillTo_Telephone]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItemListSummary aggregateMethod="total" name="Total(Invoiced Amount)" refDataItem="Total USD Billings">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItemListSummary>
+        <dataItemListSummary aggregateMethod="total" name="Total(Invoiced Amount)1" refDataItem="Total USD Billings"/>
+        <dataItemListSummary aggregateMethod="total" name="Total(Invoiced Amount)2" refDataItem="Total USD Billings"/>
+      </selection>
+      <detailFilters>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Dates].[Calendar_Year_ID] = ?p_Year?</filterExpression>
+        </detailFilter>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Dates].[Month_ID] = ?p_Month?</filterExpression>
+        </detailFilter>
+        <detailFilter use="optional">
+          <filterExpression>[C].[C_SMB_Data_Module].[Contacts].[Contact_ID] in ?p_CustomerID?</filterExpression>
+        </detailFilter>
+      </detailFilters>
+    </query>
+    <query name="p_Year_Query">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Calendar Year ID">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Calendar_Year_ID]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Entry Date" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Employee_Timesheet].[Entry_Date]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+      </selection>
+      <detailFilters>
+        <detailFilter>
+          <filterExpression>[Calendar Year ID] in (2024,2025)</filterExpression>
+        </detailFilter>
+      </detailFilters>
+    </query>
+    <query name="p_Month_Query">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Month ID">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_ID]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Month Name" sort="ascending">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_Name]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Entry Date" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Employee_Timesheet].[Entry_Date]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+      </selection>
+    </query>
+    <query name="p_CustomerID_Query">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Contact ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Projects].[Customer_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Contact Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[Contact_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Customer ID and Name">
+          <expression>cast([Contact ID],varchar(8)) + ' - ' + [Contact Name]</expression>
+        </dataItem>
+      </selection>
+      <detailFilters>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Contacts].[Contact_Type] in  ('Customer', 'Internal')</filterExpression>
+        </detailFilter>
+      </detailFilters>
+    </query>
+  </queries>
+  <XMLAttributes>
+    <XMLAttribute name="RS_CreateExtendedDataItems" output="no" value="true"/>
+    <XMLAttribute name="listSeparator" output="no" value=","/>
+    <XMLAttribute name="decimalSeparator" output="no" value="."/>
+    <XMLAttribute name="RS_modelModificationTime" output="no" value="2023-07-27T16:53:15.013Z"/>
+  </XMLAttributes>
+  <modelPath type="module">/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Professional services']/folder[@name='Data']/module[@name='Professional services data module']</modelPath>
+  <reportName>Invoice generator</reportName>
+  <reportVariables>
+    <reportVariable name="v_RowColorFormat" type="boolean">
+      <reportExpression>mod (RowNumber (),2) = 0</reportExpression>
+      <variableValues>
+        <variableValue value="1"/>
+      </variableValues>
+    </reportVariable>
+  </reportVariables>
+  <namedConditionalStyles>
+    <advancedConditionalStyle name="Format row color">
+      <styleCases>
+        <styleCase>
+          <style>
+            <CSS value="background-color:#E1E1E1"/>
+          </style>
+          <reportCondition>mod (RowNumber (),2) = 0</reportCondition>
+        </styleCase>
+      </styleCases>
+      <styleDefault/>
+    </advancedConditionalStyle>
+  </namedConditionalStyles>
+</report>

@@ -1,0 +1,2373 @@
+<report xmlns="http://developer.cognos.com/schemas/report/17.6/" expressionLocale="en-us" useStyleVersion="latest">
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/16.2/" to "http://developer.cognos.com/schemas/report/17.0/" at 2023-7-27. 9:56:54-->
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/15.6/" to "http://developer.cognos.com/schemas/report/16.0/" at 2021-7-5. 10:5:0-->
+  				
+				
+  <drillBehavior/>
+  				
+  <layouts>
+    <layout>
+      <reportPages>
+        <page name="Expense Detail by Vendor, Month">
+          <style>
+            <defaultStyles>
+              <defaultStyle refStyle="pg"/>
+            </defaultStyles>
+            <CSS value=""/>
+          </style>
+          <pageBody>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="pb"/>
+              </defaultStyles>
+            </style>
+            <contents>
+              <table>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="border-collapse:collapse;width:100%"/>
+                </style>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <block name="Block1">
+                            <contents>
+                              <block>
+                                <contents>
+                                  <table>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="tb"/>
+                                      </defaultStyles>
+                                      <CSS value="border-collapse:collapse;width:100%;text-align:center"/>
+                                    </style>
+                                    <tableRows>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Filters</staticValue>
+                                                </dataSource>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <CSS value="font-family:Arial;font-size:12pt;font-weight:bold;font-style:normal;color:white;background-color:#1165AD;padding-top:5px;padding-bottom:5px;text-align:center"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Select Start of Date Range</staticValue>
+                                                </dataSource>
+                                                <style>
+                                                  <CSS value="font-size:12pt"/>
+                                                </style>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <CSS value="padding-top:15px;padding-bottom:3px"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <selectDate hideAdornments="true" parameter="p_StartDate">
+                                                <defaultSelections>
+                                                  <defaultSimpleSelection>2018-01-01</defaultSimpleSelection>
+                                                </defaultSelections>
+                                              </selectDate>
+                                            </contents>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Select End of Date Range</staticValue>
+                                                </dataSource>
+                                                <style>
+                                                  <CSS value="font-size:12pt"/>
+                                                </style>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <CSS value="padding-top:20px;padding-bottom:3px"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <selectDate hideAdornments="true" parameter="p_EndDate"/>
+                                            </contents>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Select Vendor(s) (optional)</staticValue>
+                                                </dataSource>
+                                                <style>
+                                                  <CSS value="font-size:12pt"/>
+                                                </style>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <CSS value="padding-top:20px;padding-bottom:3px"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <selectValue multiSelect="true" parameter="p_VendorID" refQuery="Vendor Lookup for Prompt" required="false" selectValueUI="checkboxGroup">
+                                                <sortList>
+                                                  <sortItem refDataItem="Contact Name"/>
+                                                  <sortItem refDataItem="Contact ID"/>
+                                                </sortList>
+                                                <useItem refDataItem="Contact ID">
+                                                  <displayItem refDataItem="Vendor ID and Name"/>
+                                                </useItem>
+                                                <style>
+                                                  <CSS value="height:285px;width:300px;background-color:white"/>
+                                                </style>
+                                              </selectValue>
+                                            </contents>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Output Grouping Sequence</staticValue>
+                                                </dataSource>
+                                                <style>
+                                                  <CSS value="font-size:12pt"/>
+                                                </style>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <CSS value="padding-top:20px;padding-bottom:3px"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <selectValue hideAdornments="true" parameter="p_GroupSequence" selectValueUI="radioGroup">
+                                                <style>
+                                                  <CSS value="height:100px;width:300px;background-color:white"/>
+                                                </style>
+                                                <selectOptions>
+                                                  <selectOption useValue="VendorMonth">
+                                                    <displayValue>By Vendor, Month</displayValue>
+                                                  </selectOption>
+                                                  <selectOption useValue="MonthVendor">
+                                                    <displayValue>By Month, Vendor</displayValue>
+                                                  </selectOption>
+                                                </selectOptions>
+                                                <defaultSelections>
+                                                  <defaultSimpleSelection>VendorMonth</defaultSimpleSelection>
+                                                </defaultSelections>
+                                              </selectValue>
+                                            </contents>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <promptButton type="next">
+                                                <contents>
+                                                  <textItem>
+                                                    <dataSource>
+                                                      <staticValue>Refresh</staticValue>
+                                                    </dataSource>
+                                                  </textItem>
+                                                </contents>
+                                                <style>
+                                                  <defaultStyles>
+                                                    <defaultStyle refStyle="bp"/>
+                                                  </defaultStyles>
+                                                  <CSS value="margin-left:0px"/>
+                                                </style>
+                                              </promptButton>
+                                            </contents>
+                                            <style>
+                                              <CSS value="padding-left:0px;padding-top:20px;text-align:center"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                    </tableRows>
+                                  </table>
+                                </contents>
+                                <style>
+                                  <CSS value="padding:5px;white-space:nowrap;text-align:center;border:1pt solid gray"/>
+                                </style>
+                              </block>
+                            </contents>
+                            <style>
+                              <CSS value="height:100%;width:0px;overflow:hidden"/>
+                            </style>
+                          </block>
+                        </contents>
+                        <style>
+                          <CSS value="vertical-align:top"/>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <customControl description="Collapse Button" path="/bi/samples/js/CollapsableRegion/C_CollapseButton.js" width="30px">
+                            <configuration>{
+    "Block name": "Block1",
+    "Width": "350px",
+    "Collapsed": true
+}</configuration>
+                          </customControl>
+                        </contents>
+                        <style>
+                          <CSS value="vertical-align:top;text-align:left"/>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <list horizontalPagination="true" name="List1" refQuery="Ledger Details" rowsPerPage="50000">
+                            <noDataHandler>
+                              <contents>
+                                <block>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <staticValue>No Data Available</staticValue>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                  <style>
+                                    <CSS value="padding:16px;"/>
+                                  </style>
+                                </block>
+                              </contents>
+                            </noDataHandler>
+                            <style>
+                              <CSS value="border-collapse:collapse"/>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ls"/>
+                              </defaultStyles>
+                            </style>
+                            <listColumns>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Contact ID"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Contact ID"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                  <listColumnRowSpan refDataItem="Contact ID"/>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Contact Name"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Contact Name"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                  <listColumnRowSpan refDataItem="Contact Name"/>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Month"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Month"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                  <listColumnRowSpan refDataItem="Month"/>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Ledger Date"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Ledger Date"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Account Code"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Account Code"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Account Name"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Account Name"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Transaction No"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Transaction No"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Document Ref"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Document Ref"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Description"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Description"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Dollar Amount"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lm"/>
+                                    </defaultStyles>
+                                    <dataFormat>
+                                      <numberFormat decimalSize="2" sign="()"/>
+                                    </dataFormat>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Dollar Amount"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                            </listColumns>
+                            <listGroups>
+                              <listGroup refDataItem="Contact ID">
+                                <listFooter>
+                                  <listRows>
+                                    <listRow>
+                                      <rowCells>
+                                        <rowCell colSpan="9">
+                                          <contents>
+                                            <textItem>
+                                              <dataSource>
+                                                <dataItemValue refDataItem="Contact ID"/>
+                                              </dataSource>
+                                            </textItem>
+                                            <textItem>
+                                              <dataSource>
+                                                <staticValue> </staticValue>
+                                              </dataSource>
+                                            </textItem>
+                                            <textItem>
+                                              <dataSource>
+                                                <dataItemValue refDataItem="Contact Name"/>
+                                              </dataSource>
+                                            </textItem>
+                                            <textItem>
+                                              <dataSource>
+                                                <staticValue> - </staticValue>
+                                              </dataSource>
+                                            </textItem>
+                                            <textItem>
+                                              <dataSource>
+                                                <staticValue>Total</staticValue>
+                                              </dataSource>
+                                            </textItem>
+                                          </contents>
+                                          <style>
+                                            <defaultStyles>
+                                              <defaultStyle refStyle="of"/>
+                                            </defaultStyles>
+                                          </style>
+                                        </rowCell>
+                                        <rowCell>
+                                          <contents>
+                                            <textItem>
+                                              <dataSource>
+                                                <dataItemValue refDataItem="Total(Dollar Amount)"/>
+                                              </dataSource>
+                                            </textItem>
+                                          </contents>
+                                          <style>
+                                            <defaultStyles>
+                                              <defaultStyle refStyle="os"/>
+                                            </defaultStyles>
+                                            <dataFormat>
+                                              <numberFormat decimalSize="2" sign="()"/>
+                                            </dataFormat>
+                                          </style>
+                                        </rowCell>
+                                      </rowCells>
+                                    </listRow>
+                                  </listRows>
+                                </listFooter>
+                              </listGroup>
+                              <listGroup refDataItem="Contact Name"/>
+                              <listGroup refDataItem="Month">
+                                <sortList>
+                                  <sortItem refDataItem="Calendar Year ID"/>
+                                  <sortItem refDataItem="Month ID"/>
+                                </sortList>
+                              </listGroup>
+                            </listGroups>
+                            <sortList>
+                              <sortItem refDataItem="Account Code"/>
+                              <sortItem refDataItem="Transaction No"/>
+                            </sortList>
+                            <listOverallGroup>
+                              <listFooter>
+                                <listRows>
+                                  <listRow>
+                                    <rowCells>
+                                      <rowCell colSpan="9">
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>Overall</staticValue>
+                                            </dataSource>
+                                          </textItem>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue> - </staticValue>
+                                            </dataSource>
+                                          </textItem>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>Total</staticValue>
+                                            </dataSource>
+                                          </textItem>
+                                        </contents>
+                                        <style>
+                                          <defaultStyles>
+                                            <defaultStyle refStyle="if"/>
+                                          </defaultStyles>
+                                        </style>
+                                      </rowCell>
+                                      <rowCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <dataItemValue refDataItem="Total(Dollar Amount)"/>
+                                            </dataSource>
+                                          </textItem>
+                                        </contents>
+                                        <style>
+                                          <defaultStyles>
+                                            <defaultStyle refStyle="is"/>
+                                          </defaultStyles>
+                                          <dataFormat>
+                                            <numberFormat decimalSize="2" sign="()"/>
+                                          </dataFormat>
+                                        </style>
+                                      </rowCell>
+                                    </rowCells>
+                                  </listRow>
+                                </listRows>
+                              </listFooter>
+                            </listOverallGroup>
+                          </list>
+                        </contents>
+                        <style>
+                          <CSS value="text-align:center;vertical-align:top"/>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+              </table>
+            </contents>
+          </pageBody>
+          <pageHeader>
+            <contents>
+              <block>
+                <contents>
+                  <block>
+                    <contents>
+                      <textItem>
+                        <dataSource>
+                          <staticValue>Expense Detail by Vendor</staticValue>
+                        </dataSource>
+                        <style>
+                          <defaultStyles>
+                            <defaultStyle refStyle="tt"/>
+                          </defaultStyles>
+                          <CSS value=""/>
+                        </style>
+                      </textItem>
+                    </contents>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="ta"/>
+                      </defaultStyles>
+                      <CSS value="padding-top:5px;padding-bottom:5px;width:40%;overflow:hidden"/>
+                    </style>
+                  </block>
+                  <singleton name="Singleton1" refQuery="Ledger Details">
+                    <contents>
+                      <table>
+                        <style>
+                          <defaultStyles>
+                            <defaultStyle refStyle="tb"/>
+                          </defaultStyles>
+                          <CSS value="border-collapse:collapse"/>
+                        </style>
+                        <tableRows>
+                          <tableRow>
+                            <tableCells>
+                              <tableCell>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <dataItemValue refDataItem="Start Date"/>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                              </tableCell>
+                              <tableCell>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <staticValue> to </staticValue>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                              </tableCell>
+                              <tableCell>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <dataItemValue refDataItem="End Date"/>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                                <style>
+                                  <CSS value=""/>
+                                </style>
+                              </tableCell>
+                            </tableCells>
+                          </tableRow>
+                        </tableRows>
+                      </table>
+                    </contents>
+                  </singleton>
+                </contents>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="ta"/>
+                  </defaultStyles>
+                </style>
+              </block>
+            </contents>
+          </pageHeader>
+          <pageFooter>
+            <contents>
+              <table>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="border-collapse:collapse;width:100%"/>
+                </style>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <date>
+                            <style>
+                              <dataFormat>
+                                <dateFormat/>
+                              </dataFormat>
+                            </style>
+                          </date>
+                        </contents>
+                        <style>
+                          <CSS value="width:33%"/>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <pageNumber/>
+                        </contents>
+                        <style>
+                          <CSS value="width:34%;text-align:center"/>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <time>
+                            <style>
+                              <dataFormat>
+                                <timeFormat clock="24-hour" showTimeZone="true"/>
+                              </dataFormat>
+                            </style>
+                          </time>
+                        </contents>
+                        <style>
+                          <CSS value="width:33%;text-align:right"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="GuidedLayoutLeftPadding"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+              </table>
+            </contents>
+          </pageFooter>
+          <conditionalRender refVariable="vGroupSequence">
+            <renderFor refVariableValue="VendorMonth"/>
+          </conditionalRender>
+          <XMLAttributes>
+            <XMLAttribute name="RS_legacyDrillDown" output="no" value="0"/>
+          </XMLAttributes>
+        </page>
+        <page name="Expense Detail by Month, Vendor">
+          <style>
+            <defaultStyles>
+              <defaultStyle refStyle="pg"/>
+            </defaultStyles>
+            <CSS value=""/>
+          </style>
+          <pageBody>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="pb"/>
+              </defaultStyles>
+            </style>
+            <contents>
+              <table>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="border-collapse:collapse;width:100%"/>
+                </style>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <block name="Block2">
+                            <contents>
+                              <block>
+                                <contents>
+                                  <table>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="tb"/>
+                                      </defaultStyles>
+                                      <CSS value="border-collapse:collapse;width:100%;text-align:center"/>
+                                    </style>
+                                    <tableRows>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Filters</staticValue>
+                                                </dataSource>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <CSS value="font-family:Arial;font-size:12pt;font-weight:bold;font-style:normal;color:white;background-color:#1165AD;padding-top:5px;padding-bottom:5px;text-align:center"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Select Start of Date Range</staticValue>
+                                                </dataSource>
+                                                <style>
+                                                  <CSS value="font-size:12pt"/>
+                                                </style>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <CSS value="padding-top:15px;padding-bottom:3px"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <selectDate hideAdornments="true" parameter="p_StartDate">
+                                                <defaultSelections>
+                                                  <defaultSimpleSelection>2018-01-01</defaultSimpleSelection>
+                                                </defaultSelections>
+                                              </selectDate>
+                                            </contents>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Select End of Date Range</staticValue>
+                                                </dataSource>
+                                                <style>
+                                                  <CSS value="font-size:12pt"/>
+                                                </style>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <CSS value="padding-top:20px;padding-bottom:3px"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <selectDate hideAdornments="true" parameter="p_EndDate"/>
+                                            </contents>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Select Vendor(s) (optional)</staticValue>
+                                                </dataSource>
+                                                <style>
+                                                  <CSS value="font-size:12pt"/>
+                                                </style>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <CSS value="padding-top:20px;padding-bottom:3px"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <selectValue multiSelect="true" parameter="p_VendorID" refQuery="Vendor Lookup for Prompt" required="false" selectValueUI="checkboxGroup">
+                                                <sortList>
+                                                  <sortItem refDataItem="Contact Name"/>
+                                                  <sortItem refDataItem="Contact ID"/>
+                                                </sortList>
+                                                <useItem refDataItem="Contact ID">
+                                                  <displayItem refDataItem="Vendor ID and Name"/>
+                                                </useItem>
+                                                <style>
+                                                  <CSS value="height:285px;width:300px;background-color:white"/>
+                                                </style>
+                                              </selectValue>
+                                            </contents>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <textItem>
+                                                <dataSource>
+                                                  <staticValue>Output Grouping Sequence</staticValue>
+                                                </dataSource>
+                                                <style>
+                                                  <CSS value="font-size:12pt"/>
+                                                </style>
+                                              </textItem>
+                                            </contents>
+                                            <style>
+                                              <CSS value="padding-top:20px;padding-bottom:3px"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <selectValue hideAdornments="true" parameter="p_GroupSequence" selectValueUI="radioGroup">
+                                                <style>
+                                                  <CSS value="height:100px;width:300px;background-color:white"/>
+                                                </style>
+                                                <selectOptions>
+                                                  <selectOption useValue="VendorMonth">
+                                                    <displayValue>By Vendor, Month</displayValue>
+                                                  </selectOption>
+                                                  <selectOption useValue="MonthVendor">
+                                                    <displayValue>By Month, Vendor</displayValue>
+                                                  </selectOption>
+                                                </selectOptions>
+                                                <defaultSelections>
+                                                  <defaultSimpleSelection>VendorMonth</defaultSimpleSelection>
+                                                </defaultSelections>
+                                              </selectValue>
+                                            </contents>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                      <tableRow>
+                                        <tableCells>
+                                          <tableCell>
+                                            <contents>
+                                              <promptButton type="next">
+                                                <contents>
+                                                  <textItem>
+                                                    <dataSource>
+                                                      <staticValue>Refresh</staticValue>
+                                                    </dataSource>
+                                                  </textItem>
+                                                </contents>
+                                                <style>
+                                                  <defaultStyles>
+                                                    <defaultStyle refStyle="bp"/>
+                                                  </defaultStyles>
+                                                  <CSS value="margin-left:0px"/>
+                                                </style>
+                                              </promptButton>
+                                            </contents>
+                                            <style>
+                                              <CSS value="padding-left:0px;padding-top:20px;text-align:center"/>
+                                            </style>
+                                          </tableCell>
+                                        </tableCells>
+                                      </tableRow>
+                                    </tableRows>
+                                  </table>
+                                </contents>
+                                <style>
+                                  <CSS value="padding:5px;white-space:nowrap;text-align:center;border:1pt solid gray"/>
+                                </style>
+                              </block>
+                            </contents>
+                            <style>
+                              <CSS value="height:100%;width:0px;overflow:hidden"/>
+                            </style>
+                          </block>
+                        </contents>
+                        <style>
+                          <CSS value="vertical-align:top"/>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <customControl description="Collapse Button" path="/bi/samples/js/CollapsableRegion/C_CollapseButton.js" width="30px">
+                            <configuration>{
+    "Block name": "Block2",
+    "Width": "350px",
+    "Collapsed": true
+}</configuration>
+                          </customControl>
+                        </contents>
+                        <style>
+                          <CSS value="vertical-align:top;text-align:left"/>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <list horizontalPagination="true" name="List2" refQuery="Ledger Details" rowsPerPage="50000">
+                            <noDataHandler>
+                              <contents>
+                                <block>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <staticValue>No Data Available</staticValue>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                  <style>
+                                    <CSS value="padding:16px;"/>
+                                  </style>
+                                </block>
+                              </contents>
+                            </noDataHandler>
+                            <style>
+                              <CSS value="border-collapse:collapse"/>
+                              <defaultStyles>
+                                <defaultStyle refStyle="ls"/>
+                              </defaultStyles>
+                            </style>
+                            <listColumns>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Month"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Month"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                  <listColumnRowSpan refDataItem="Month"/>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Ledger Date"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Ledger Date"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                  <listColumnRowSpan refDataItem="Ledger Date"/>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Contact ID"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Contact ID"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                  <listColumnRowSpan refDataItem="Contact ID"/>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Contact Name"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Contact Name"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                  <listColumnRowSpan refDataItem="Contact Name"/>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Account Code"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Account Code"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Account Name"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Account Name"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Transaction No"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Transaction No"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Document Ref"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Document Ref"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Description"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lc"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Description"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                              <listColumn>
+                                <listColumnTitle>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lt"/>
+                                    </defaultStyles>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemLabel refDataItem="Dollar Amount"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnTitle>
+                                <listColumnBody>
+                                  <style>
+                                    <defaultStyles>
+                                      <defaultStyle refStyle="lm"/>
+                                    </defaultStyles>
+                                    <dataFormat>
+                                      <numberFormat decimalSize="2" sign="()"/>
+                                    </dataFormat>
+                                  </style>
+                                  <contents>
+                                    <textItem>
+                                      <dataSource>
+                                        <dataItemValue refDataItem="Dollar Amount"/>
+                                      </dataSource>
+                                    </textItem>
+                                  </contents>
+                                </listColumnBody>
+                              </listColumn>
+                            </listColumns>
+                            <listGroups>
+                              <listGroup refDataItem="Month">
+                                <sortList>
+                                  <sortItem refDataItem="Calendar Year ID"/>
+                                  <sortItem refDataItem="Month ID"/>
+                                </sortList>
+                                <listFooter>
+                                  <listRows>
+                                    <listRow>
+                                      <rowCells>
+                                        <rowCell colSpan="9">
+                                          <contents>
+                                            <textItem>
+                                              <dataSource>
+                                                <dataItemValue refDataItem="Month"/>
+                                              </dataSource>
+                                            </textItem>
+                                            <textItem>
+                                              <dataSource>
+                                                <staticValue> - </staticValue>
+                                              </dataSource>
+                                            </textItem>
+                                            <textItem>
+                                              <dataSource>
+                                                <staticValue>Total</staticValue>
+                                              </dataSource>
+                                            </textItem>
+                                          </contents>
+                                          <style>
+                                            <defaultStyles>
+                                              <defaultStyle refStyle="of"/>
+                                            </defaultStyles>
+                                          </style>
+                                        </rowCell>
+                                        <rowCell>
+                                          <contents>
+                                            <textItem>
+                                              <dataSource>
+                                                <dataItemValue refDataItem="Total(Dollar Amount)"/>
+                                              </dataSource>
+                                            </textItem>
+                                          </contents>
+                                          <style>
+                                            <defaultStyles>
+                                              <defaultStyle refStyle="os"/>
+                                            </defaultStyles>
+                                            <dataFormat>
+                                              <numberFormat decimalSize="2" sign="()"/>
+                                            </dataFormat>
+                                          </style>
+                                        </rowCell>
+                                      </rowCells>
+                                    </listRow>
+                                  </listRows>
+                                </listFooter>
+                              </listGroup>
+                              <listGroup refDataItem="Ledger Date"/>
+                              <listGroup refDataItem="Contact ID"/>
+                              <listGroup refDataItem="Contact Name"/>
+                            </listGroups>
+                            <sortList>
+                              <sortItem refDataItem="Account Code"/>
+                              <sortItem refDataItem="Transaction No"/>
+                            </sortList>
+                            <listOverallGroup>
+                              <listFooter>
+                                <listRows>
+                                  <listRow>
+                                    <rowCells>
+                                      <rowCell colSpan="9">
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>Overall</staticValue>
+                                            </dataSource>
+                                          </textItem>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue> - </staticValue>
+                                            </dataSource>
+                                          </textItem>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>Total</staticValue>
+                                            </dataSource>
+                                          </textItem>
+                                        </contents>
+                                        <style>
+                                          <defaultStyles>
+                                            <defaultStyle refStyle="if"/>
+                                          </defaultStyles>
+                                        </style>
+                                      </rowCell>
+                                      <rowCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <dataItemValue refDataItem="Total(Dollar Amount)"/>
+                                            </dataSource>
+                                          </textItem>
+                                        </contents>
+                                        <style>
+                                          <defaultStyles>
+                                            <defaultStyle refStyle="is"/>
+                                          </defaultStyles>
+                                          <dataFormat>
+                                            <numberFormat decimalSize="2" sign="()"/>
+                                          </dataFormat>
+                                        </style>
+                                      </rowCell>
+                                    </rowCells>
+                                  </listRow>
+                                </listRows>
+                              </listFooter>
+                            </listOverallGroup>
+                          </list>
+                        </contents>
+                        <style>
+                          <CSS value="text-align:center;vertical-align:top"/>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+              </table>
+            </contents>
+          </pageBody>
+          <pageHeader>
+            <contents>
+              <block>
+                <contents>
+                  <block>
+                    <contents>
+                      <textItem>
+                        <dataSource>
+                          <staticValue>Expense Detail by Vendor</staticValue>
+                        </dataSource>
+                        <style>
+                          <defaultStyles>
+                            <defaultStyle refStyle="tt"/>
+                          </defaultStyles>
+                          <CSS value=""/>
+                        </style>
+                      </textItem>
+                    </contents>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="ta"/>
+                      </defaultStyles>
+                      <CSS value="padding-top:5px;padding-bottom:5px;width:40%;overflow:hidden"/>
+                    </style>
+                  </block>
+                  <singleton name="Singleton2" refQuery="Ledger Details">
+                    <contents>
+                      <table>
+                        <style>
+                          <defaultStyles>
+                            <defaultStyle refStyle="tb"/>
+                          </defaultStyles>
+                          <CSS value="border-collapse:collapse"/>
+                        </style>
+                        <tableRows>
+                          <tableRow>
+                            <tableCells>
+                              <tableCell>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <dataItemValue refDataItem="Start Date"/>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                              </tableCell>
+                              <tableCell>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <staticValue> to </staticValue>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                              </tableCell>
+                              <tableCell>
+                                <contents>
+                                  <textItem>
+                                    <dataSource>
+                                      <dataItemValue refDataItem="End Date"/>
+                                    </dataSource>
+                                  </textItem>
+                                </contents>
+                                <style>
+                                  <CSS value=""/>
+                                </style>
+                              </tableCell>
+                            </tableCells>
+                          </tableRow>
+                        </tableRows>
+                      </table>
+                    </contents>
+                  </singleton>
+                </contents>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="ta"/>
+                  </defaultStyles>
+                </style>
+              </block>
+            </contents>
+          </pageHeader>
+          <pageFooter>
+            <contents>
+              <table>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="border-collapse:collapse;width:100%"/>
+                </style>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <date>
+                            <style>
+                              <dataFormat>
+                                <dateFormat/>
+                              </dataFormat>
+                            </style>
+                          </date>
+                        </contents>
+                        <style>
+                          <CSS value="width:33%"/>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <pageNumber/>
+                        </contents>
+                        <style>
+                          <CSS value="width:34%;text-align:center"/>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <time>
+                            <style>
+                              <dataFormat>
+                                <timeFormat clock="24-hour" showTimeZone="true"/>
+                              </dataFormat>
+                            </style>
+                          </time>
+                        </contents>
+                        <style>
+                          <CSS value="width:33%;text-align:right"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="GuidedLayoutLeftPadding"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+              </table>
+            </contents>
+          </pageFooter>
+          <conditionalRender refVariable="vGroupSequence">
+            <renderFor refVariableValue="MonthVendor"/>
+          </conditionalRender>
+        </page>
+      </reportPages>
+      <promptPages>
+        <page name="Prompt page1">
+          <pageBody>
+            <contents>
+              <table>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="border-collapse:collapse;width:100%"/>
+                </style>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <block>
+                            <contents>
+                              <textItem>
+                                <dataSource>
+                                  <staticValue>Select the year and month for the ledger entries you wish to display.  Optionally, you can filter the ledger entries by vendor if desired.</staticValue>
+                                </dataSource>
+                                <style>
+                                  <CSS value="font-size:12pt"/>
+                                </style>
+                              </textItem>
+                              <textItem>
+                                <dataSource>
+                                  <staticValue> Note: The dates must be within 2024 and 2025.</staticValue>
+                                </dataSource>
+                                <style>
+                                  <CSS value="font-size:12pt;font-weight:bold"/>
+                                </style>
+                              </textItem>
+                            </contents>
+                            <style>
+                              <CSS value="padding-top:20px;padding-bottom:30px;width:70%"/>
+                            </style>
+                          </block>
+                          <table>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tb"/>
+                              </defaultStyles>
+                              <CSS value="border-collapse:collapse"/>
+                            </style>
+                            <tableRows>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Start Date</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="padding-top:5px;padding-bottom:5px;background-color:#1165AD;color:white"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ta"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                    <style>
+                                      <CSS value="width:30px"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>End Date</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="padding-top:5px;padding-bottom:5px;background-color:#1165AD;color:white"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ta"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                    <style>
+                                      <CSS value="width:30px"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Vendor(s)      (Optional)</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="padding-top:5px;padding-bottom:5px;background-color:#1165AD;color:white;width:220px"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ta"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                    <style>
+                                      <CSS value="width:30px"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Output Grouping Sequence</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="padding-top:5px;padding-bottom:5px;background-color:#1165AD;color:white;width:220px"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ta"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <selectDate hideAdornments="true" parameter="p_StartDate">
+                                        <defaultSelections>
+                                          <defaultSimpleSelection>2024-01-01</defaultSimpleSelection>
+                                        </defaultSelections>
+                                      </selectDate>
+                                    </contents>
+                                    <style>
+                                      <CSS value="vertical-align:top;text-align:center"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <selectDate hideAdornments="true" parameter="p_EndDate">
+                                        <defaultSelections>
+                                          <defaultSimpleSelection>2025-12-31</defaultSimpleSelection>
+                                        </defaultSelections>
+                                      </selectDate>
+                                    </contents>
+                                    <style>
+                                      <CSS value="vertical-align:top;text-align:center"/>
+                                    </style>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <selectValue multiSelect="true" parameter="p_VendorID" refQuery="Vendor Lookup for Prompt" required="false" selectValueUI="checkboxGroup">
+                                        <sortList>
+                                          <sortItem refDataItem="Contact Name"/>
+                                          <sortItem refDataItem="Contact ID"/>
+                                        </sortList>
+                                        <useItem refDataItem="Contact ID">
+                                          <displayItem refDataItem="Vendor ID and Name"/>
+                                        </useItem>
+                                        <style>
+                                          <CSS value="height:285px;width:300px"/>
+                                        </style>
+                                      </selectValue>
+                                    </contents>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents/>
+                                  </tableCell>
+                                  <tableCell>
+                                    <contents>
+                                      <selectValue hideAdornments="true" parameter="p_GroupSequence" selectValueUI="radioGroup">
+                                        <style>
+                                          <CSS value="height:285px;width:300px"/>
+                                        </style>
+                                        <selectOptions>
+                                          <selectOption useValue="VendorMonth">
+                                            <displayValue>By Vendor, Month</displayValue>
+                                          </selectOption>
+                                          <selectOption useValue="MonthVendor">
+                                            <displayValue>By Month, Vendor</displayValue>
+                                          </selectOption>
+                                        </selectOptions>
+                                        <defaultSelections>
+                                          <defaultSimpleSelection>VendorMonth</defaultSimpleSelection>
+                                        </defaultSelections>
+                                      </selectValue>
+                                    </contents>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                            </tableRows>
+                          </table>
+                        </contents>
+                        <style>
+                          <CSS value="text-align:center"/>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+              </table>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="py"/>
+              </defaultStyles>
+            </style>
+          </pageBody>
+          <pageFooter>
+            <contents>
+              <promptButton type="cancel">
+                <contents/>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="bp"/>
+                  </defaultStyles>
+                </style>
+              </promptButton>
+              <promptButton type="finish">
+                <contents/>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="bp"/>
+                  </defaultStyles>
+                </style>
+              </promptButton>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="fp"/>
+              </defaultStyles>
+              <CSS value="text-align:center"/>
+            </style>
+          </pageFooter>
+          <style>
+            <defaultStyles>
+              <defaultStyle refStyle="pp"/>
+            </defaultStyles>
+          </style>
+          <pageHeader>
+            <contents>
+              <block>
+                <contents>
+                  <table>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="tb"/>
+                      </defaultStyles>
+                      <CSS value="border-collapse:collapse;width:100%"/>
+                    </style>
+                    <tableRows>
+                      <tableRow>
+                        <tableCells>
+                          <tableCell>
+                            <contents>
+                              <table>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="tb"/>
+                                  </defaultStyles>
+                                  <CSS value="border-collapse:collapse;width:100%"/>
+                                </style>
+                                <tableRows>
+                                  <tableRow>
+                                    <tableCells>
+                                      <tableCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>This sample report is based on a data set for a fictional digital marketing company.  This prompt-based list report displays the details of vendor expenses over a selected period of time.  It also demonstrates how to use a prompt to conditionally alter the layout of the report's output.  In this example, a prompt is used to select the column and grouping sequence.  There are several ways to achieve in report authoring.  This sample demonstrates how to do so by conditionally rendering one of two pages to display based on the Output Grouping Sequence prompt.  The report also uses a Custom Control and JavaScript to show or hide a panel of prompts on the left side of the report.</staticValue>
+                                            </dataSource>
+                                            <style>
+                                              <CSS value="color:white"/>
+                                            </style>
+                                          </textItem>
+                                        </contents>
+                                        <style>
+                                          <CSS value="padding-bottom:3px;text-align:center"/>
+                                        </style>
+                                      </tableCell>
+                                    </tableCells>
+                                  </tableRow>
+                                </tableRows>
+                              </table>
+                            </contents>
+                            <style>
+                              <CSS value="padding:20px 40px 20px 40px;border-top-style:none;border-right-style:none;border-bottom-style:none;border-left-style:none;background-color:#343334;font-family:Arial;font-size:10pt;font-weight:normal;font-style:normal;text-align:left;vertical-align:top"/>
+                            </style>
+                          </tableCell>
+                        </tableCells>
+                      </tableRow>
+                      <tableRow>
+                        <tableCells>
+                          <tableCell>
+                            <contents>
+                              <image>
+                                <dataSource>
+                                  <staticValue>../samples/images/Header_tip_arrow.png</staticValue>
+                                </dataSource>
+                                <style>
+                                  <CSS value="margin:0px;border-top-style:none;border-right-style:none;border-bottom-style:none;border-left-style:none;vertical-align:text-top"/>
+                                </style>
+                              </image>
+                            </contents>
+                            <style>
+                              <CSS value="padding:0px;border-top-style:none;border-right-style:none;border-bottom-style:none;border-left-style:none;text-align:center;vertical-align:top"/>
+                            </style>
+                          </tableCell>
+                        </tableCells>
+                      </tableRow>
+                    </tableRows>
+                  </table>
+                </contents>
+                <style>
+                  <CSS value="padding:10px 60px 10px 60px"/>
+                </style>
+              </block>
+              <block>
+                <contents>
+                  <textItem>
+                    <dataSource>
+                      <staticValue>Expense Detail by Vendor</staticValue>
+                    </dataSource>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="tt"/>
+                      </defaultStyles>
+                      <CSS value="font-size:18pt"/>
+                    </style>
+                  </textItem>
+                </contents>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="ta"/>
+                  </defaultStyles>
+                  <CSS value="padding-top:20px;padding-bottom:0px;width:40%;overflow:hidden"/>
+                </style>
+              </block>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="hp"/>
+              </defaultStyles>
+              <CSS value="text-align:center;padding-top:20px"/>
+            </style>
+          </pageHeader>
+        </page>
+      </promptPages>
+    </layout>
+  </layouts>
+  			
+  <queries>
+    <query name="Ledger Details">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Start Date">
+          <expression>?p_StartDate?</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="End Date">
+          <expression>?p_EndDate?</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Month ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Month Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Month_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Calendar Year ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Dates].[Calendar_Year_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Month">
+          <expression>[Month Name] + ' ' + cast([Calendar Year ID], char(4) )</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Account Code" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Account_Code]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Account Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[Account_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Transaction No" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Expenses_Subledger].[Transaction_No]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Ledger Date" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Expenses_Subledger].[Ledger_Date]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="7"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Document Ref" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Expenses_Subledger].[Document_Ref]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Description" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Expenses_Subledger].[Description]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="total" label="Amount" name="Dollar Amount">
+          <expression>[C].[C_SMB_Data_Module].[Expenses_Subledger].[Reporting_Amount]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="9"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="2"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" label="Vendor ID" name="Contact ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Expenses_Subledger].[Contact_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" label="Vendor Name" name="Contact Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[Contact_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItemListSummary aggregateMethod="total" name="Total(Dollar Amount)" refDataItem="Dollar Amount">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="9"/>
+          </XMLAttributes>
+        </dataItemListSummary>
+      </selection>
+      <detailFilters>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Chart_of_Accounts].[FS_Type] = 'Income Statement'</filterExpression>
+        </detailFilter>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Expenses_Subledger].[Ledger_Date] between ?p_StartDate? and ?p_EndDate?</filterExpression>
+        </detailFilter>
+        <detailFilter use="optional">
+          <filterExpression>[C].[C_SMB_Data_Module].[Expenses_Subledger].[Contact_ID] in ?p_VendorID?</filterExpression>
+        </detailFilter>
+      </detailFilters>
+    </query>
+    <query name="Vendor Lookup for Prompt">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Contact ID" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Expenses_Subledger].[Contact_ID]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Contact Name" rollupAggregate="none">
+          <expression>[C].[C_SMB_Data_Module].[Contacts].[Contact_Name]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+            <XMLAttribute name="RS_dataUsage" output="no" value="0"/>
+          </XMLAttributes>
+        </dataItem>
+        <dataItem aggregate="none" name="Vendor ID and Name">
+          <expression>cast([Contact ID],varchar(8)) + ' ' + [Contact Name]</expression>
+        </dataItem>
+      </selection>
+      <detailFilters>
+        <detailFilter>
+          <filterExpression>[C].[C_SMB_Data_Module].[Contacts].[Contact_Type] in  ('Vendor', 'Internal')</filterExpression>
+        </detailFilter>
+      </detailFilters>
+    </query>
+  </queries>
+  <XMLAttributes>
+    <XMLAttribute name="RS_CreateExtendedDataItems" output="no" value="true"/>
+    <XMLAttribute name="listSeparator" output="no" value=","/>
+    <XMLAttribute name="decimalSeparator" output="no" value="."/>
+    <XMLAttribute name="RS_modelModificationTime" output="no" value="2023-07-27T16:53:15.013Z"/>
+  </XMLAttributes>
+  <classStyles>
+    <classStyle name="GuidedLayoutLeftPadding">
+      <CSS value="padding-left:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutTopPadding">
+      <CSS value="padding-top:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutRightPadding">
+      <CSS value="padding-right:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutBottomPadding">
+      <CSS value="padding-bottom:5px;border-top-width:1px;border-bottom-width:1px;border-left-width:1px;border-right-width:1px"/>
+    </classStyle>
+    <classStyle name="GuidedLayoutMargin">
+      <CSS value="margin-bottom:10px"/>
+    </classStyle>
+  </classStyles>
+  <modelPath type="module">/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Professional services']/folder[@name='Data']/module[@name='Professional services data module']</modelPath>
+  <reportName>Expense detail by vendor</reportName>
+  <reportStylesRef>
+    <reportPath path="/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Professional services']/folder[@name='Style reference reports']/report[@name='PS report style']">
+      <XMLAttributes>
+        <XMLAttribute name="ReportName" output="no" value="PS report style"/>
+      </XMLAttributes>
+    </reportPath>
+    <classStyles>
+      <classStyle name="pg">
+        <CSS value="text-align:center"/>
+      </classStyle>
+      <classStyle name="lt">
+        <CSS value="background-color:#1165AD;color:white"/>
+      </classStyle>
+      <classStyle name="ih">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="if">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="is">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="oh">
+        <CSS value="background-color:#8DD4EE"/>
+      </classStyle>
+      <classStyle name="of">
+        <CSS value="background-color:#8DD4EE"/>
+      </classStyle>
+      <classStyle name="os">
+        <CSS value="background-color:#8DD4EE"/>
+      </classStyle>
+      <classStyle name="ml">
+        <CSS value="background-color:#1165AD;color:white"/>
+      </classStyle>
+      <classStyle name="cl">
+        <CSS value="background-color:#1165AD;color:white"/>
+      </classStyle>
+      <classStyle name="nl">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="xl">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="il">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="iv">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+      <classStyle name="ol">
+        <CSS value="background-color:#8DD4EE"/>
+      </classStyle>
+      <classStyle name="ov">
+        <CSS value="background-color:#8DD4EE"/>
+      </classStyle>
+      <classStyle name="ta">
+        <CSS value="text-align:center"/>
+      </classStyle>
+      <classStyle name="bp">
+        <CSS value="color:#1165AD;border:1.5pt solid #1165AD"/>
+      </classStyle>
+      <classStyle name="bph">
+        <CSS value="background-color:#1165AD;border:1pt solid #1183AD"/>
+      </classStyle>
+      <classStyle name="pds">
+        <CSS value="background-color:#1165AD"/>
+      </classStyle>
+      <classStyle name="pms">
+        <CSS value="background-color:#1165AD"/>
+      </classStyle>
+      <classStyle name="nv">
+        <CSS value="background-color:#BBE7F7"/>
+      </classStyle>
+    </classStyles>
+  </reportStylesRef>
+  <reportVariables>
+    <reportVariable name="vGroupSequence" type="string">
+      <reportExpression>ParamValue('p_GroupSequence')</reportExpression>
+      <variableValues>
+        <variableValue value="VendorMonth"/>
+        <variableValue value="MonthVendor"/>
+      </variableValues>
+    </reportVariable>
+  </reportVariables>
+</report>

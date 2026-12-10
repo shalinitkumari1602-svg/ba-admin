@@ -284,9 +284,6 @@
           "Employee_Timesheet.Hourly_Bill_Rate_Group_3_3" : "Employee_Timesheet.Hourly_Bill_Rate",
           "Employee_Timesheet.Billed_Hours_Group_4_1" : "Employee_Timesheet.Time_Hours"
         },
-        "embeddedModuleId" : "i037B29B2C2A24CD788CBEDCC186DD6F2",
-        "embeddedModuleName" : "model0000017b3583580c_00000000",
-        "embeddedModuleUpToDate" : true,
         "moserJSON" : {
           "version" : "24.0",
           "container" : "C",
@@ -5640,9 +5637,6 @@
           "Employee_Timesheet.Hourly_Bill_Rate_Group_3_3" : "Employee_Timesheet.Hourly_Bill_Rate",
           "Employee_Timesheet.Billed_Hours_Group_4_1" : "Employee_Timesheet.Time_Hours"
         },
-        "embeddedModuleId" : "i037B29B2C2A24CD788CBEDCC186DD6F2",
-        "embeddedModuleName" : "model0000017b3583580c_00000000",
-        "embeddedModuleUpToDate" : true,
         "moserJSON" : {
           "version" : "24.0",
           "container" : "C",
