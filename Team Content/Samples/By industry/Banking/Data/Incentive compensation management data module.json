@@ -1,0 +1,1498 @@
+{
+  "container" : "C",
+  "calculation" : [ ],
+  "identifier" : "C_ICM_Conduct_Risk",
+  "propertyOverride" : [ "property.diagramZoomAndPan", "identifier", "label", "refActiveParameterValueSet" ],
+  "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
+  "expressionLocale" : "en-us",
+  "label" : "Incentive compensation management data module",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M1",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Banking']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Incentive Compensation Management Conduct Risk.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iE34D34A01D1740CCBC2717149AC239AB",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i61723111A55741FF8531C8107DACEEF5",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iA1730AABC3F14F8EBB8DA764FEAE82C2",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i868FF165AD3742FA871F555609E612B3",
+      "defaultName" : "Banking"
+    }, {
+      "storeID" : "i25BE0C86689446CAB69B9C20F34176C9",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iDBF022861EE6453B94AE4E919C844BD5",
+      "defaultName" : "Source files"
+    } ]
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "RESERVED_DefaultParameterValueSet",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "ConductRiskSummary",
+    "ref" : [ "M1.ConductRiskSummary" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ID",
+        "expression" : "ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Name",
+        "expression" : "Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "email",
+        "propertyOverride" : [ "label" ],
+        "expression" : "email",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Email"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Reports_to",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Reports_to",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Manager ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate", "label" ],
+        "expression" : "Branch",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Branch ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate", "label" ],
+        "expression" : "Region",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Region ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Period_",
+        "expression" : "Period_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Period"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Zero_Balance",
+        "expression" : "Zero_Balance",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Zero Balance"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "No_Activation",
+        "expression" : "No_Activation",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "No Activation"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Early_Close",
+        "expression" : "Early_Close",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Early Close"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Missing_Signature",
+        "expression" : "Missing_Signature",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Missing Signature"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Reversed_Incentive",
+        "propertyOverride" : [ "format", "property.format" ],
+        "expression" : "Reversed_Incentive",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Reversed Incentive"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Volume",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Volume",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "IC Volume"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Total_Incentive",
+        "propertyOverride" : [ "format", "property.format" ],
+        "expression" : "Total_Incentive",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Total Incentive"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Duplicate_Transaction",
+        "expression" : "Duplicate_Transaction",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Duplicate Transaction"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Complaints",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Complaints",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Complaints"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Protected_Customers",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Protected_Customers",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Protected Customers"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Risk_Score",
+        "expression" : "Risk_Score",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Risk Score"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "label" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":524.9669145560786,\"y\":323.4770984346201}"
+    }, {
+      "name" : "_MUI_propertySetByUser_label",
+      "value" : "\"true\""
+    } ],
+    "label" : "Conduct Risk Summary"
+  }, {
+    "identifier" : "ConductRiskData",
+    "ref" : [ "M1.ConductRiskData" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ID",
+        "expression" : "ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Name",
+        "expression" : "Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "email",
+        "propertyOverride" : [ "label" ],
+        "expression" : "email",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Email"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Reports_to",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Reports_to",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Manager ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate", "label" ],
+        "expression" : "Branch",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Branch ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate", "label" ],
+        "expression" : "Region",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Region ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Period_",
+        "expression" : "Period_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Period"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Metric",
+        "expression" : "Metric",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Metric"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Value_",
+        "expression" : "Value_",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Value"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch_Average",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "average( Value_ for Metric, Period_, Region, Branch)",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"6.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Branch Average"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region_Average",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "average( Value_ for Metric, Period_, Region)",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"6.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Region Average"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Unit",
+        "expression" : "Unit",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Unit"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "label" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":788.456818949541,\"y\":325.96352228809667}"
+    }, {
+      "name" : "_MUI_propertySetByUser_label",
+      "value" : "\"true\""
+    } ],
+    "label" : "Conduct Risk Data"
+  }, {
+    "identifier" : "Branches",
+    "ref" : [ "M1.Branches" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch",
+        "propertyOverride" : [ "label", "NEW" ],
+        "expression" : "Branch",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Branch ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch_Description",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Branch || ' - ' || Street_Address",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"6.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Branch"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Street_Address",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Street_Address",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Street Address",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStreetAddress",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "City",
+        "expression" : "City",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "City",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Zip_Code",
+        "expression" : "Zip_Code",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Zip Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cPostalCode",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Metro",
+        "expression" : "Metro",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Metro",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "State_",
+        "expression" : "State_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "State",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Lat",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Lat",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Lat",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cLatitude",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Long",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Long",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Long",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cLongitude",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch_Type",
+        "expression" : "Branch_Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Branch Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch_Manager_ID",
+        "expression" : "Branch_Manager_ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Branch Manager ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch_Manager",
+        "expression" : "Branch_Manager",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Branch Manager"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch_Manager_Email",
+        "expression" : "Branch_Manager_Email",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Branch Manager Email"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch_Manager_Tenure_Years",
+        "expression" : "Branch_Manager_Tenure_Years",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Branch Manager Tenure Years"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch_Manager_Education",
+        "expression" : "Branch_Manager_Education",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Branch Manager Education"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":476.1414923546632,\"y\":130.52573299795858}"
+    } ],
+    "label" : "Branch"
+  }, {
+    "identifier" : "Regions",
+    "ref" : [ "M1.Regions" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "Region_Description",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Region || ' - ' || Region_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "none",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"6.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Region"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate", "property.propertySetByUser_taxonomy", "taxonomy", "label" ],
+        "expression" : "Region",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "propertySetByUser_taxonomy",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Region ID",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cNone",
+          "class" : "cNone"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region_Name",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate", "property.propertySetByUser_taxonomy", "taxonomy" ],
+        "expression" : "Region_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "propertySetByUser_taxonomy",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Region Name",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cNone",
+          "class" : "cNone"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Regional_Director_ID",
+        "expression" : "Regional_Director_ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Regional Director ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Regional_Director",
+        "expression" : "Regional_Director",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Regional Director"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Regional_Director_Email",
+        "expression" : "Regional_Director_Email",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Regional Director Email"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Regional_Director_Tenure_Years",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Regional_Director_Tenure_Years",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Regional Director Tenure Years"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Regional_Director_Education",
+        "expression" : "Regional_Director_Education",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Regional Director Education"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":790.2768795632079,\"y\":129.4650089527226}"
+    } ],
+    "label" : "Region"
+  }, {
+    "identifier" : "Metrics",
+    "ref" : [ "M1.Metrics" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Metric",
+        "expression" : "Metric",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Metric"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Text",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Text",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Description"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":1029.1136393208292,\"y\":131.0600987934411}"
+    } ],
+    "label" : "Metric"
+  }, {
+    "identifier" : "Hierarchy",
+    "ref" : [ "M1.Hierarchy" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ID",
+        "expression" : "ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Name",
+        "expression" : "Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Title",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Title",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Job Title"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Tenure_Years",
+        "propertyOverride" : [ "label", "property.propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Tenure_Years",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Tenure Years"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Education",
+        "expression" : "Education",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Education"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "email",
+        "propertyOverride" : [ "label" ],
+        "expression" : "email",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Email"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Reports_to",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Reports_to",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Manager ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Branch",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Branch",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Branch"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region",
+        "propertyOverride" : [ "property.propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Region",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Region"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":676.8161765280591,\"y\":511.0487403760628}"
+    } ],
+    "label" : "Customer Advisor"
+  }, {
+    "identifier" : "Periods",
+    "ref" : [ "M1.Periods" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Period_",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_facetDefinition", "facetDefinition" ],
+        "expression" : "Period_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_facetDefinition",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "Period_Number",
+              "nullPlacement" : "last",
+              "order" : "ascending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "Period"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Period_Number",
+        "expression" : "Period_Number",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Period Number"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Period_Description",
+        "expression" : "Period_Description",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Period Description",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Year_",
+        "expression" : "Year_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":322.1167511787777,\"y\":476.7436463038631}"
+    } ],
+    "label" : "Periods"
+  } ],
+  "property" : [ {
+    "name" : "_MUI_diagramZoomAndPan",
+    "value" : "{\"scale\":1,\"translate\":[-540,-39]}"
+  } ],
+  "relationship" : [ {
+    "identifier" : "ConductRiskSummary_Hierarchy",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "ConductRiskSummary",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "ConductRiskSummary_Hierarchy",
+    "link" : [ {
+      "leftRef" : "ID",
+      "rightRef" : "ID"
+    } ],
+    "property" : [ {
+      "name" : "SystemDiscovered",
+      "value" : "true"
+    } ],
+    "description" : "ConductRiskSummary<-->Hierarchy",
+    "right" : {
+      "ref" : "Hierarchy",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "label" : "ConductRiskSummary<-->Hierarchy"
+  }, {
+    "identifier" : "ConductRiskData_Hierarchy",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "ConductRiskData",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "ConductRiskData_Hierarchy",
+    "link" : [ {
+      "leftRef" : "ID",
+      "rightRef" : "ID"
+    } ],
+    "property" : [ {
+      "name" : "SystemDiscovered",
+      "value" : "true"
+    } ],
+    "description" : "ConductRiskData<-->Hierarchy",
+    "right" : {
+      "ref" : "Hierarchy",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "label" : "ConductRiskData<-->Hierarchy"
+  }, {
+    "identifier" : "Branches_ConductRiskSummary",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Branches",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Branches_ConductRiskSummary",
+    "link" : [ {
+      "leftRef" : "Branch",
+      "rightRef" : "Branch"
+    } ],
+    "right" : {
+      "ref" : "ConductRiskSummary",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Branches<-->ConductRiskSummary"
+  }, {
+    "identifier" : "Regions_ConductRiskSummary",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Regions",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Regions_ConductRiskSummary",
+    "link" : [ {
+      "leftRef" : "Region",
+      "rightRef" : "Region"
+    } ],
+    "right" : {
+      "ref" : "ConductRiskSummary",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Regions<-->ConductRiskSummary"
+  }, {
+    "identifier" : "Branches_ConductRiskData",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Branches",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Branches_ConductRiskData",
+    "link" : [ {
+      "leftRef" : "Branch",
+      "rightRef" : "Branch"
+    } ],
+    "right" : {
+      "ref" : "ConductRiskData",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Branches<-->ConductRiskData"
+  }, {
+    "identifier" : "Regions_ConductRiskData",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Regions",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Regions_ConductRiskData",
+    "link" : [ {
+      "leftRef" : "Region",
+      "rightRef" : "Region"
+    } ],
+    "right" : {
+      "ref" : "ConductRiskData",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Regions<-->ConductRiskData"
+  }, {
+    "identifier" : "ConductRiskSummary_Periods",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "ConductRiskSummary",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "ConductRiskSummary_Periods",
+    "link" : [ {
+      "leftRef" : "Period_",
+      "rightRef" : "Period_"
+    } ],
+    "property" : [ {
+      "name" : "SystemDiscovered",
+      "value" : "true"
+    } ],
+    "description" : "ConductRiskSummary<-->Periods",
+    "right" : {
+      "ref" : "Periods",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "label" : "ConductRiskSummary<-->Periods"
+  }, {
+    "identifier" : "ConductRiskData_Periods",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "ConductRiskData",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "ConductRiskData_Periods",
+    "link" : [ {
+      "leftRef" : "Period_",
+      "rightRef" : "Period_"
+    } ],
+    "property" : [ {
+      "name" : "SystemDiscovered",
+      "value" : "true"
+    } ],
+    "description" : "ConductRiskData<-->Periods",
+    "right" : {
+      "ref" : "Periods",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "label" : "ConductRiskData<-->Periods"
+  } ],
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "ref" : "Periods"
+    }, {
+      "ref" : "ConductRiskSummary"
+    }, {
+      "ref" : "ConductRiskData"
+    }, {
+      "ref" : "Branches"
+    }, {
+      "ref" : "Regions"
+    }, {
+      "ref" : "Metrics"
+    }, {
+      "ref" : "Hierarchy"
+    } ]
+  } ]
+}

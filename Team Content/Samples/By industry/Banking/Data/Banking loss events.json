@@ -1,0 +1,279 @@
+{
+  "container" : "C",
+  "calculation" : [ ],
+  "identifier" : "Banking_loss_events",
+  "propertyOverride" : [ "refActiveParameterValueSet" ],
+  "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
+  "expressionLocale" : "en-us",
+  "label" : "Banking loss events",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M1",
+    "searchPath" : "/content/folder[@name='Get started']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Banking_loss_events.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i0AA848C57F8948F8B0D866E3DA278AB5",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i173250C872EF49F4BD26B278F06519CF",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i8BDF52D1806F44CB93687D452A5B1DC4",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i14E9074BED5C45B684F1607419D0306B",
+      "defaultName" : "Banking"
+    }, {
+      "storeID" : "i68FB5A0CCEE64744A64A5DEFA6A52A37",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i52A21E6CAF7A46BC89EB40C36AAEF32F",
+      "defaultName" : "Source files"
+    } ]
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "RESERVED_DefaultParameterValueSet",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "Loss_Events",
+    "ref" : [ "M1.Loss_Events" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "Region",
+        "expression" : "Region",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Region",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cRegion",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Business",
+        "expression" : "Business",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Business"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Name",
+        "expression" : "Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Status",
+        "expression" : "Status",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Status"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Risk_Category",
+        "expression" : "Risk_Category",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Risk Category"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Risk_Sub_Category",
+        "expression" : "Risk_Sub_Category",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Risk Sub Category"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Discovery_Date",
+        "expression" : "Discovery_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Discovery Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Occurrence_Start_Date",
+        "expression" : "Occurrence_Start_Date",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Occurrence Start Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Year_",
+        "expression" : "Year_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Net_Loss",
+        "propertyOverride" : [ "format", "property._MUI_format", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "Net_Loss",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Net Loss"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Recovery_Amount",
+        "propertyOverride" : [ "format", "property._MUI_format", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "Recovery_Amount",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Recovery Amount"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Estimated_Gross_Loss",
+        "propertyOverride" : [ "format", "property._MUI_format", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "Estimated_Gross_Loss",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Estimated Gross Loss"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Recovery_Amount_percent",
+        "propertyOverride" : [ "format", "property._MUI_format", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "Recovery_Amount_percent",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Recovery Amount ( Percent )"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "label" : "Banking Loss Events"
+  } ],
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "ref" : "Loss_Events"
+    } ]
+  } ]
+}
