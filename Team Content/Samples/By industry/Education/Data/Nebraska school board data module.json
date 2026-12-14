@@ -1,0 +1,3961 @@
+{
+  "container" : "C",
+  "calculation" : [ {
+    "identifier" : "grouped_students",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "IF( STG_SIH_ORGPERSONROLE_csv.ROLE_ = 'Student' and STG_SIH_ORGPERSONROLE_csv.EXIT_DT is null ) THEN     ( Students_csv.PERSON_ID ) ELSE      ( null  )",
+    "nullable" : true,
+    "highlevelDatatype" : "integer",
+    "usage" : "fact",
+    "label" : "Students",
+    "datatype" : "LONG",
+    "regularAggregate" : "countDistinct",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+    }, {
+      "name" : "_MUI_propertySetByUser_usage",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_regularAggregate",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_screenTip",
+      "value" : "true"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "screenTip" : "count of active people filling a role"
+  }, {
+    "identifier" : "teachers",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "IF( STG_SIH_ORGPERSONROLE_csv.ROLE_ = 'Teacher' and STG_SIH_ORGPERSONROLE_csv.EXIT_DT is null ) THEN     ( Staff_csv.PERSON_ID  ) ELSE      ( null  )",
+    "nullable" : true,
+    "highlevelDatatype" : "integer",
+    "usage" : "fact",
+    "label" : "Teachers",
+    "datatype" : "LONG",
+    "regularAggregate" : "countDistinct",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+    }, {
+      "name" : "_MUI_propertySetByUser_usage",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_regularAggregate",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_screenTip",
+      "value" : "true"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "screenTip" : "count of active people filling a role"
+  }, {
+    "identifier" : "principals",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "IF( STG_SIH_ORGPERSONROLE_csv.ROLE_ = 'Principal' and STG_SIH_ORGPERSONROLE_csv.EXIT_DT is null ) THEN     ( Staff_csv.PERSON_ID  ) ELSE      ( null  )",
+    "nullable" : true,
+    "highlevelDatatype" : "integer",
+    "usage" : "fact",
+    "label" : "Principals",
+    "datatype" : "LONG",
+    "regularAggregate" : "countDistinct",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+    }, {
+      "name" : "_MUI_propertySetByUser_usage",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_regularAggregate",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_screenTip",
+      "value" : "true"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "screenTip" : "count of active people filling a role"
+  }, {
+    "identifier" : "Assistant_Principal",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "IF( STG_SIH_ORGPERSONROLE_csv.ROLE_ = 'Assistant Principal' and STG_SIH_ORGPERSONROLE_csv.EXIT_DT is null ) THEN     ( Staff_csv.PERSON_ID  ) ELSE      ( null  )",
+    "nullable" : true,
+    "highlevelDatatype" : "integer",
+    "usage" : "fact",
+    "label" : "Assistant Principals",
+    "datatype" : "LONG",
+    "regularAggregate" : "countDistinct",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+    }, {
+      "name" : "_MUI_propertySetByUser_usage",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_regularAggregate",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_screenTip",
+      "value" : "true"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "screenTip" : "count of active people filling a role"
+  }, {
+    "identifier" : "superintendents",
+    "propertyOverride" : [ "NEW" ],
+    "expression" : "IF( STG_SIH_ORGPERSONROLE_csv.ROLE_ = 'Superintendent' and STG_SIH_ORGPERSONROLE_csv.EXIT_DT is null ) THEN     ( Staff_csv.PERSON_ID  ) ELSE      ( null  )",
+    "nullable" : true,
+    "highlevelDatatype" : "integer",
+    "usage" : "fact",
+    "label" : "Superintendents",
+    "datatype" : "LONG",
+    "regularAggregate" : "countDistinct",
+    "property" : [ {
+      "name" : "_MUI_expr",
+      "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+    }, {
+      "name" : "_MUI_propertySetByUser_usage",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_regularAggregate",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_propertySetByUser_screenTip",
+      "value" : "true"
+    } ],
+    "facetDefinition" : {
+      "enabled" : "automatic"
+    },
+    "datatypeCategory" : "number",
+    "screenTip" : "count of active people filling a role"
+  } ],
+  "identifier" : "C_TR16_data_module_copy1",
+  "propertyOverride" : [ "identifier", "label", "property._MUI_diagramZoomAndPan", "property._MUI_diagramZoomControlPosition", "refActiveParameterValueSet" ],
+  "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
+  "expressionLocale" : "en-us",
+  "label" : "Nebraska school board data module",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M2",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Role.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i52780EA1CE2445EC818CAE3DA5E0A309",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M3",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Schools.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iA9025E41FD4242D987CE5FD1E4752598",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M4",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='STUDENT_COURSE_GRADE.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i5F3E7E413F624CB393B07ED5BC9C8821",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M5",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Courses.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i4AA994487A6A416DA1B6C8475FC02391",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M6",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Student_absenses.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iC578ECBC482C4F2E8F247F96F5819AF2",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M7",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Class_roster.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iB4C37EA17E5347A1B1471363AE3CDC4B",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M8",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Staff.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i9543F956B4FB46EBB4EB58BF222F69D6",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M10",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='classes_2017.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i5F56B4295E794D5B8AA3F44AFBBF0B3C",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M11",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Students.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iF05F773C25D44EABB4131D59B1B6BE0A",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M12",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='K12 record.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iDC881C75C3654624BB13472B05F37859",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M16",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Student_DEMGRAPHY.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i4608872B33E649D3B621530C15EEF92F",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M17",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='KPI Attendance.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iE19B22EB0D464F7D8299F6C1C426818E",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M18",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='KPI Enrollment.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iB612D9AC84184DF59D34AA386729A0AC",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M19",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='KPI_data.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iE55E2DD81FAB4A0CB597D76FE12C74C5",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M20",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='KPI_teacher.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iC901531125A742F1A729BE3068B3ECAD",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M21",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Enrollment.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i9B1E5DA0E884447CA9B68B79EC0E3386",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "RESERVED_DefaultParameterValueSet",
+    "propertyOverride" : [ "NEW" ]
+  }, {
+    "identifier" : "_default",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "STG_SIH_ORGPERSONROLE_csv",
+    "ref" : [ "M2.STG_SIH_ORGPERSONROLE_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PERSON_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "PERSON_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Person_ID",
+        "screenTip" : "unique identifier for a person (student or staff)"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ORGANIZATION_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate", "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "ORGANIZATION_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "none",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School_ID",
+        "screenTip" : "school"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Count_",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "1",
+        "nullable" : false,
+        "datatype" : "SMALLINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"9.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Count"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ROLE_",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "ROLE_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Role",
+        "screenTip" : "role they are in"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ENTRY_DT",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "ENTRY_DT",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Start Date",
+        "screenTip" : "date they started the role",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "EXIT_DT",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "EXIT_DT",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "End Date",
+        "screenTip" : "date they left the role",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":200.8709363680847,\"y\":600.8774296046317}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "describes a role a person fills. For example a person in the staff table is a teacher at a particular school",
+    "label" : "Roles"
+  }, {
+    "identifier" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+    "ref" : [ "M3.STG_SIH_ORGANIZATION_DETAIL_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ORGANIZATION_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate", "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "ORGANIZATION_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "none",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School_ID",
+        "screenTip" : "unique identifier for a school/board office"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "NAME",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "NAME",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School Name",
+        "screenTip" : "school name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "SHORT_NAME",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "NEW", "usage", "regularAggregate" ],
+        "expression" : "SHORT_NAME",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School Abbreviation",
+        "screenTip" : "abbreviated school name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ADDRESS_LINE_ONE",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "ADDRESS_LINE_ONE",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Address Line 1",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStreetAddress",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ADDRESS_LINE_TWO",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "ADDRESS_LINE_TWO",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Address Line 2",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStreetAddress",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "CITY",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "CITY",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "City",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "STATE_",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "STATE_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "State",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "COUNTRY",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "COUNTRY",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Country",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCountry",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ZIPCODE",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "ZIPCODE",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Zip Code",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cPostalCode",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "IS_ACTIVE_YN",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate", "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "IS_ACTIVE_YN",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Active",
+        "screenTip" : "indicates if the school is active (1-Y)"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "LATITUDE",
+        "propertyOverride" : [ "NEW", "usage", "regularAggregate" ],
+        "expression" : "LATITUDE",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Latitude",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cLatitude",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "LONGITUDE",
+        "propertyOverride" : [ "NEW", "usage", "regularAggregate" ],
+        "expression" : "LONGITUDE",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Longitude",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cLongitude",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "GRADES",
+        "propertyOverride" : [ "NEW", "usage", "regularAggregate" ],
+        "expression" : "GRADES",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Grades"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":385.87518179261405,\"y\":425.3974140747339}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "Schools and the district board offer",
+    "label" : "Schools"
+  }, {
+    "identifier" : "STUDENT_COURSE_GRADE_csv",
+    "ref" : [ "M4.STUDENT_COURSE_GRADE_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "STUDENT_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "STUDENT_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Student_ID",
+        "screenTip" : "student number (unique to the student)"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "CLASS_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "NEW" ],
+        "expression" : "CLASS_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Class_ID",
+        "screenTip" : "unique identifier for a class"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "TEACHER_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden", "label" ],
+        "expression" : "TEACHER_ID",
+        "hidden" : false,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Teacher_ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "SCHOOL_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate", "property._MUI_propertySetByUser_hidden", "hidden", "label", "NEW" ],
+        "expression" : "SCHOOL_ID",
+        "hidden" : false,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School_ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "COURSE_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden", "label", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "COURSE_ID",
+        "hidden" : false,
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Course_ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ACADEMIC_YEAR",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "ACADEMIC_YEAR",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Academic Year",
+        "screenTip" : "school year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "STUDENT_RESULT",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "STUDENT_RESULT",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Numeric Grade",
+        "screenTip" : "Numeric grade value for the student upon completing the class"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "FINAL_LETTER_GRADE",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "FINAL_LETTER_GRADE",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Letter Grade",
+        "screenTip" : "The final grade the student recieved upon completing the class"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "COURSE_TERM",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "COURSE_TERM",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Course Term",
+        "screenTip" : "school term the class was completed"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":320.2846275996849,\"y\":-107.4930371962198}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "The student's final grade for a class",
+    "label" : "Final Grades"
+  }, {
+    "identifier" : "STG_SIH_COURSE_csv",
+    "ref" : [ "M5.STG_SIH_COURSE_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "COURSE_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "COURSE_ID",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Course_ID",
+        "screenTip" : "unique course identifier"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "COURSE_TITLE",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "COURSE_TITLE",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Course Title",
+        "screenTip" : "title from the course catalog"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "COURSE_DESC",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "COURSE_DESC",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Course Description",
+        "screenTip" : "course description"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":1093.1107225218193,\"y\":245.7253971061466}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "General discription of a curriculum. Classes are specific instances of courses.",
+    "label" : "Courses"
+  }, {
+    "identifier" : "STG_SIH_CLASSENROLATTEN_csv",
+    "ref" : [ "M6.STG_SIH_CLASSENROLATTEN_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "STUDENT_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "STUDENT_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Student_ID",
+        "screenTip" : "student number (unique to the student)"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "CLASS_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "CLASS_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Class_ID",
+        "screenTip" : "unique identifier for a class"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "TEACHER_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden", "label" ],
+        "expression" : "TEACHER_ID",
+        "hidden" : false,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Teacher_ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "SCHOOLNUM",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate", "property._MUI_propertySetByUser_screenTip", "screenTip", "property._MUI_propertySetByUser_hidden", "hidden", "label" ],
+        "expression" : "SCHOOLNUM",
+        "hidden" : false,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "none",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "School_ID",
+        "screenTip" : "unique identifier for a school"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "SCHOOL_YEAR",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "NEW", "usage", "regularAggregate" ],
+        "expression" : "SCHOOL_YEAR",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School Year",
+        "screenTip" : "academic year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "CLASS_DATE",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "NEW", "usage", "regularAggregate" ],
+        "expression" : "CLASS_DATE",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Date of Absence",
+        "screenTip" : "date attendance was taken",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Count_",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "1",
+        "nullable" : false,
+        "datatype" : "SMALLINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Count"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTEN_TYPE",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "property._MUI_propertySetByUser_hidden", "hidden", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "ATTEN_TYPE",
+        "hidden" : false,
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Type",
+        "screenTip" : "indicates if an absence or tardy"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTEND_CD",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "ATTEND_CD",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Code",
+        "screenTip" : "code that describes type of absence and tardy events"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":571.0429236128831,\"y\":255.55181799783565}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "Absences and tardies the student has during the school year for a class. If they were present on a day there is no record of that",
+    "label" : "Absenses"
+  }, {
+    "identifier" : "STG_SIH_CLASS_ROSTER_csv",
+    "ref" : [ "M7.STG_SIH_CLASS_ROSTER_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "STUDENT_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "STUDENT_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Student_ID",
+        "screenTip" : "student number (unique to the student)"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "CLASS_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "NEW" ],
+        "expression" : "CLASS_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Class_ID",
+        "screenTip" : "unique id for the class"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "SCHOOLNUM",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate", "property._MUI_propertySetByUser_hidden", "hidden", "label", "NEW" ],
+        "expression" : "SCHOOLNUM",
+        "hidden" : false,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "none",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "School_ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "student_enrollment",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "STUDENT_ID",
+        "nullable" : false,
+        "datatype" : "LONG",
+        "usage" : "fact",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Enrollment",
+        "screenTip" : "count of enrolled students"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "COURSE_TERM",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "COURSE_TERM",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Term",
+        "screenTip" : "term the class is being taught"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "SCHOOL_YEAR",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate", "NEW" ],
+        "expression" : "SCHOOL_YEAR",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School Year",
+        "screenTip" : "school year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "DATE_STARTED",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "DATE_STARTED",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Start Date",
+        "screenTip" : "date the student enrolled in the class",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "DATE_DROPPED",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "DATE_DROPPED",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Date Dropped",
+        "screenTip" : "date the student finished with the class (date is set the last day of class if they complete the course)",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "COURSE_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden", "NEW" ],
+        "expression" : "COURSE_ID",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "COURSE_ID"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":643.0387704097359,\"y\":100.20137839730046}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "students who are enrolled in a class",
+    "label" : "Class List"
+  }, {
+    "identifier" : "Staff_csv",
+    "ref" : [ "M8.Staff_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PERSON_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "PERSON_ID",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Person_ID",
+        "screenTip" : "staff unique identifier (employee number)"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Full_Name",
+        "propertyOverride" : [ "NEW", "usage", "regularAggregate" ],
+        "expression" : "FIRST_NAME + ' ' + LAST_NAME",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Full Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "LAST_NAME",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "LAST_NAME",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Last Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "FIRST_NAME",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "FIRST_NAME",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "First Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "MIDDLE_NAME",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "MIDDLE_NAME",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Middle Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PREFERRED_NAME",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "PREFERRED_NAME",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Preferred Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "GENDER",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "GENDER",
+        "hidden" : false,
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Gender"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BIRTHDATE",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "BIRTHDATE",
+        "hidden" : false,
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Birthdate",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":846.7419795826524,\"y\":572.8958003863812}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "teachers, principals, assistant principals and superintendents",
+    "label" : "Staff"
+  }, {
+    "identifier" : "classes_2017_csv",
+    "ref" : [ "M10.classes_2017_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "class_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "NEW" ],
+        "expression" : "class_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Class_ID",
+        "screenTip" : "unique identifier for a class"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "teacher_id",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "NEW" ],
+        "expression" : "teacher_id",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Teacher_ID",
+        "screenTip" : "teacher assigned to class"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "schoolnum",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate", "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "NEW" ],
+        "expression" : "schoolnum",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "none",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "School_ID",
+        "screenTip" : "school the class is taught at"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "course_id",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "NEW" ],
+        "expression" : "course_id",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Course_ID",
+        "screenTip" : "unique identifier for the course the class belongs to"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_year",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "School_year",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "course_section_title",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "course_section_title",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Course Title",
+        "screenTip" : "name of the class"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":812.0845947085745,\"y\":225.49301635106792}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "Classes are specific instances of courses taught by a teacher during an academic year",
+    "label" : "Classes"
+  }, {
+    "identifier" : "Students_csv",
+    "ref" : [ "M11.Students_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PERSON_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "PERSON_ID",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Student_ID",
+        "screenTip" : "student number (unique to the student)"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Full_Name",
+        "propertyOverride" : [ "NEW", "usage", "regularAggregate" ],
+        "expression" : "FIRST_NAME + ' ' + LAST_NAME",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"7.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Full Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "LAST_NAME",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "LAST_NAME",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Last Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "FIRST_NAME",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "FIRST_NAME",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "First Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "MIDDLE_NAME",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "MIDDLE_NAME",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Middle Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PREFERRED_NAME",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "PREFERRED_NAME",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Preferred Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "GENDER",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "GENDER",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Gender",
+        "screenTip" : "gender is only collected for students, not always a value"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BIRTHDATE",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "BIRTHDATE",
+        "nullable" : true,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Birthdate",
+        "screenTip" : "birthdates are only collected for students",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":265.20821726328813,\"y\":146.96605547089086}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "students",
+    "label" : "Students"
+  }, {
+    "identifier" : "K12_record_csv",
+    "ref" : [ "M12.K12_record_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "STUDENT_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "STUDENT_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Student_ID",
+        "screenTip" : "student number (unique to the student)"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "SCHOOL_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate", "property._MUI_propertySetByUser_hidden", "hidden", "label" ],
+        "expression" : "SCHOOL_ID",
+        "hidden" : false,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "none",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School_ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "SCHOOL_YEAR",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "SCHOOL_YEAR",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School Year",
+        "screenTip" : "school year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "DATE_ENROLLED",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "DATE_ENROLLED",
+        "nullable" : false,
+        "datatype" : "DATE",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Enrollment Date",
+        "screenTip" : "date they started at the school",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "FRMEAL_YN",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "FRMEAL_YN",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Free Meal Program",
+        "screenTip" : "indicates if they are enrolled in the free meal program"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "GRADE_ENROLLED",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_facetDefinition", "facetDefinition", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "GRADE_ENROLLED",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_facetDefinition",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "Grade_Sort",
+              "nullPlacement" : "last",
+              "order" : "ascending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "Grade Level (K-12)",
+        "screenTip" : "current grade they are enrolled in"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Grade_Sort",
+        "propertyOverride" : [ "NEW", "hidden" ],
+        "expression" : "Grade_Sort",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Grade Sort"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "STUDENT_GUARDIAN_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden", "NEW" ],
+        "expression" : "STUDENT_GUARDIAN_ID",
+        "hidden" : true,
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "STUDENT_GUARDIAN_ID"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":-96.7540705062928,\"y\":47.84540591572633}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "record of student's information that is for a specific school year",
+    "label" : "K12 Record"
+  }, {
+    "identifier" : "Student_DEMGRAPHY_csv",
+    "ref" : [ "M16.Student_DEMGRAPHY_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PERSON_ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label" ],
+        "expression" : "PERSON_ID",
+        "nullable" : true,
+        "datatype" : "DOUBLE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Person_ID",
+        "screenTip" : "unique id for a student"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PERSON_TYPE",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "PERSON_TYPE",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Type",
+        "screenTip" : "identifies the type of person, we are only interested in students"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "BIRTH_PLACE_CITY",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "BIRTH_PLACE_CITY",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Birth City",
+        "screenTip" : "student's birth city",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ETHNICITY",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_screenTip", "screenTip", "property._MUI_propertySetByUser_comment", "comment", "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "ETHNICITY",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_screenTip",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_comment",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "The ethnicity codes used are:\n",
+        "label" : "Ethnicity",
+        "screenTip" : "student's self identified ethnicity, if they identify multiple ethnicities the codes are seperated by commas"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":19.355471517668775,\"y\":284.4251014002702}"
+    }, {
+      "name" : "_MUI_propertySetByUser_comment",
+      "value" : "true"
+    } ],
+    "comment" : "student birth city and ethnicity\n\nDemographic codes\nA = Asian\nAN - Native American\nB = African American\nC - European, Northern Africa\nH -Hispanic\nI - Unknown\nM - Middle Eastern\nN - Non-registered alien\nO - race unknown\nP - Pacific Islander\nW - 2 or more unspecified races",
+    "label" : "Demographics"
+  }, {
+    "identifier" : "Sheet1",
+    "ref" : [ "M17.Sheet1" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ID",
+        "expression" : "ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_Year",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_facetDefinition", "facetDefinition", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "School_Year",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_facetDefinition",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "ID",
+              "nullPlacement" : "last",
+              "order" : "descending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "School Year"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Absenses",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "label" ],
+        "expression" : "Absenses",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Absences"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Target",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Target",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Target"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":-80.98625033643808,\"y\":727.6669412954544}"
+    } ],
+    "label" : "KPI Attendance"
+  }, {
+    "identifier" : "Sheet1_1",
+    "ref" : [ "M18.Sheet1" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ID",
+        "expression" : "ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_Year",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_facetDefinition", "facetDefinition", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "School_Year",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_facetDefinition",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "ID",
+              "nullPlacement" : "last",
+              "order" : "descending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "School Year"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Enrollment",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Enrollment",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Enrollment"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Target",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Target",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Target"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":-81.62673965190515,\"y\":654.2311957882753}"
+    } ],
+    "label" : "KPI Enrollment"
+  }, {
+    "identifier" : "Sheet1_2",
+    "ref" : [ "M19.Sheet1" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ID",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden" ],
+        "expression" : "ID",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "true"
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_Year",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "School_Year",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School Year"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Grade",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "Grade",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Grade"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Average_Numeric_Grade",
+        "expression" : "Average_Numeric_Grade",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Average Numeric Grade"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Grad_rate",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Grad_rate",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Graduation Rate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Avg_nat_grad_rate",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Avg_nat_grad_rate",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "National Graduation Rate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "i_Graduates_To_Tech_Post_Secondary",
+        "expression" : "i_Graduates_To_Tech_Post_Secondary",
+        "nullable" : true,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "%Graduates To Tech Post Secondary"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":-81.11108030855212,\"y\":577.3505413400194}"
+    } ],
+    "label" : "KPI Graduation"
+  }, {
+    "identifier" : "Sheet1_3",
+    "ref" : [ "M20.Sheet1" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ID",
+        "expression" : "ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_year",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "School_year",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School Year"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Teacher_Retention_Rate",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Teacher_Retention_Rate",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"2\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Teacher Retention Rate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Teacher_Ret_Nat_Avg",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Teacher_Ret_Nat_Avg",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"2\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "National Teacher Retention Rate"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Tech_Avg_Absences_per_year",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Tech_Avg_Absences_per_year",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"2\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Teacher Absences"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Tech_Avg_Absences_per_year_nat_avg",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Tech_Avg_Absences_per_year_nat_avg",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"2\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "National Teacher Absences"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":-78.79653675493557,\"y\":501.2602194084392}"
+    } ],
+    "label" : "KPI Teacher"
+  }, {
+    "identifier" : "page",
+    "ref" : [ "M21.page" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_Name",
+        "expression" : "School_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School Name"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_ID",
+        "expression" : "School_ID",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School_ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Students",
+        "expression" : "Students",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Students"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Start_Year",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "Start_Year",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Start Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "End_Year",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "End_Year",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "End Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_Year",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "School_Year",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School Year"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":525.0076145311077,\"y\":709.0535173345348}"
+    } ],
+    "label" : "Enrollment"
+  } ],
+  "property" : [ {
+    "name" : "_MUI_diagramZoomAndPan",
+    "value" : "{\"scale\":0.5305007982786394,\"translate\":[275.84705023729896,170.27273843206422]}"
+  }, {
+    "name" : "_MUI_diagramZoomControlPosition",
+    "value" : "{\"x\":-2,\"y\":0}"
+  } ],
+  "lastModified" : "2024-08-28T15:02:11.119Z",
+  "relationship" : [ {
+    "identifier" : "STG_SIH_ORGANIZATION_DETAIL_csv_STG_SIH_ORGPERSONROLE_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv_STG_SIH_ORGPERSONROLE_csv",
+    "link" : [ {
+      "leftRef" : "ORGANIZATION_ID",
+      "rightRef" : "ORGANIZATION_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_ORGPERSONROLE_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "STG_SIH_ORGANIZATION_DETAIL_csv<-->STG_SIH_ORGPERSONROLE_csv"
+  }, {
+    "identifier" : "Students_csv_STG_SIH_ORGPERSONROLE_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Students_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Students_csv_STG_SIH_ORGPERSONROLE_csv",
+    "link" : [ {
+      "leftRef" : "PERSON_ID",
+      "rightRef" : "PERSON_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_ORGPERSONROLE_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Students_csv<-->STG_SIH_ORGPERSONROLE_csv"
+  }, {
+    "identifier" : "Staff_csv_classes_2017_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Staff_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Staff_csv_classes_2017_csv",
+    "link" : [ {
+      "leftRef" : "PERSON_ID",
+      "rightRef" : "teacher_id"
+    } ],
+    "right" : {
+      "ref" : "classes_2017_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Staff_csv<-->classes_2017_csv"
+  }, {
+    "identifier" : "Staff_csv_STG_SIH_ORGPERSONROLE_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Staff_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Staff_csv_STG_SIH_ORGPERSONROLE_csv",
+    "link" : [ {
+      "leftRef" : "PERSON_ID",
+      "rightRef" : "PERSON_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_ORGPERSONROLE_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Staff_csv<-->STG_SIH_ORGPERSONROLE_csv"
+  }, {
+    "identifier" : "STG_SIH_COURSE_csv_classes_2017_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STG_SIH_COURSE_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "STG_SIH_COURSE_csv_classes_2017_csv",
+    "link" : [ {
+      "leftRef" : "COURSE_ID",
+      "rightRef" : "course_id"
+    } ],
+    "right" : {
+      "ref" : "classes_2017_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "STG_SIH_COURSE_csv<-->classes_2017_csv"
+  }, {
+    "identifier" : "STG_SIH_ORGANIZATION_DETAIL_csv_classes_2017_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv_classes_2017_csv",
+    "link" : [ {
+      "leftRef" : "ORGANIZATION_ID",
+      "rightRef" : "schoolnum"
+    } ],
+    "right" : {
+      "ref" : "classes_2017_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "STG_SIH_ORGANIZATION_DETAIL_csv<-->classes_2017_csv"
+  }, {
+    "identifier" : "Students_csv_STG_SIH_CLASS_ROSTER_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Students_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Students_csv_STG_SIH_CLASS_ROSTER_csv",
+    "link" : [ {
+      "leftRef" : "PERSON_ID",
+      "rightRef" : "STUDENT_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_CLASS_ROSTER_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Students_csv<-->STG_SIH_CLASS_ROSTER_csv"
+  }, {
+    "identifier" : "classes_2017_csv_STG_SIH_CLASS_ROSTER_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "classes_2017_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "classes_2017_csv_STG_SIH_CLASS_ROSTER_csv",
+    "link" : [ {
+      "leftRef" : "class_ID",
+      "rightRef" : "CLASS_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_CLASS_ROSTER_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "classes_2017_csv<-->STG_SIH_CLASS_ROSTER_csv"
+  }, {
+    "identifier" : "STG_SIH_CLASS_ROSTER_csv_STUDENT_COURSE_GRADE_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STG_SIH_CLASS_ROSTER_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "STG_SIH_CLASS_ROSTER_csv_STUDENT_COURSE_GRADE_csv",
+    "link" : [ {
+      "leftRef" : "STUDENT_ID",
+      "rightRef" : "STUDENT_ID"
+    }, {
+      "leftRef" : "CLASS_ID",
+      "rightRef" : "CLASS_ID"
+    } ],
+    "right" : {
+      "ref" : "STUDENT_COURSE_GRADE_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "STG_SIH_CLASS_ROSTER_csv<-->STUDENT_COURSE_GRADE_csv"
+  }, {
+    "identifier" : "STG_SIH_CLASS_ROSTER_csv_STG_SIH_CLASSENROLATTEN_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STG_SIH_CLASS_ROSTER_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "STG_SIH_CLASS_ROSTER_csv_STG_SIH_CLASSENROLATTEN_csv",
+    "link" : [ {
+      "leftRef" : "STUDENT_ID",
+      "rightRef" : "STUDENT_ID"
+    }, {
+      "leftRef" : "CLASS_ID",
+      "rightRef" : "CLASS_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_CLASSENROLATTEN_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "STG_SIH_CLASS_ROSTER_csv<-->STG_SIH_CLASSENROLATTEN_csv"
+  }, {
+    "identifier" : "Students_csv_K12_record_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Students_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Students_csv_K12_record_csv",
+    "link" : [ {
+      "leftRef" : "PERSON_ID",
+      "rightRef" : "STUDENT_ID"
+    } ],
+    "right" : {
+      "ref" : "K12_record_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "Students_csv<-->K12_record_csv"
+  }, {
+    "identifier" : "Students_csv_Student_DEMGRAPHY_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Students_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Students_csv_Student_DEMGRAPHY_csv",
+    "link" : [ {
+      "leftRef" : "PERSON_ID",
+      "rightRef" : "PERSON_ID"
+    } ],
+    "right" : {
+      "ref" : "Student_DEMGRAPHY_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Students_csv<-->Student_DEMGRAPHY_csv"
+  }, {
+    "identifier" : "STG_SIH_CLASS_ROSTER_csv_STG_SIH_ORGANIZATION_DETAIL_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STG_SIH_CLASS_ROSTER_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "STG_SIH_CLASS_ROSTER_csv_STG_SIH_ORGANIZATION_DETAIL_csv",
+    "link" : [ {
+      "leftRef" : "SCHOOLNUM",
+      "rightRef" : "ORGANIZATION_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "STG_SIH_CLASS_ROSTER_csv<-->STG_SIH_ORGANIZATION_DETAIL_csv"
+  }, {
+    "identifier" : "STG_SIH_CLASSENROLATTEN_csv_STG_SIH_ORGANIZATION_DETAIL_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STG_SIH_CLASSENROLATTEN_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "STG_SIH_CLASSENROLATTEN_csv_STG_SIH_ORGANIZATION_DETAIL_csv",
+    "link" : [ {
+      "leftRef" : "SCHOOLNUM",
+      "rightRef" : "ORGANIZATION_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "STG_SIH_CLASSENROLATTEN_csv<-->STG_SIH_ORGANIZATION_DETAIL_csv"
+  }, {
+    "identifier" : "K12_record_csv_STG_SIH_ORGANIZATION_DETAIL_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "K12_record_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "K12_record_csv_STG_SIH_ORGANIZATION_DETAIL_csv",
+    "link" : [ {
+      "leftRef" : "SCHOOL_ID",
+      "rightRef" : "ORGANIZATION_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "K12_record_csv<-->STG_SIH_ORGANIZATION_DETAIL_csv"
+  }, {
+    "identifier" : "STUDENT_COURSE_GRADE_csv_STG_SIH_ORGANIZATION_DETAIL_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STUDENT_COURSE_GRADE_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "STUDENT_COURSE_GRADE_csv_STG_SIH_ORGANIZATION_DETAIL_csv",
+    "link" : [ {
+      "leftRef" : "SCHOOL_ID",
+      "rightRef" : "ORGANIZATION_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "STUDENT_COURSE_GRADE_csv<-->STG_SIH_ORGANIZATION_DETAIL_csv"
+  }, {
+    "identifier" : "STUDENT_COURSE_GRADE_csv_K12_record_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STUDENT_COURSE_GRADE_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "STUDENT_COURSE_GRADE_csv_K12_record_csv",
+    "link" : [ {
+      "leftRef" : "STUDENT_ID",
+      "rightRef" : "STUDENT_ID"
+    }, {
+      "leftRef" : "SCHOOL_ID",
+      "rightRef" : "SCHOOL_ID"
+    } ],
+    "right" : {
+      "ref" : "K12_record_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "STUDENT_COURSE_GRADE_csv<-->K12_record_csv"
+  }, {
+    "identifier" : "STUDENT_COURSE_GRADE_csv_STG_SIH_ORGPERSONROLE_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STUDENT_COURSE_GRADE_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "idForExpression" : "STUDENT_COURSE_GRADE_csv_STG_SIH_ORGPERSONROLE_csv",
+    "link" : [ {
+      "leftRef" : "TEACHER_ID",
+      "rightRef" : "PERSON_ID"
+    } ],
+    "right" : {
+      "ref" : "STG_SIH_ORGPERSONROLE_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "joinFilterType" : "none",
+    "label" : "STUDENT_COURSE_GRADE_csv<-->STG_SIH_ORGPERSONROLE_csv"
+  }, {
+    "identifier" : "page_STG_SIH_ORGANIZATION_DETAIL_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "page_STG_SIH_ORGANIZATION_DETAIL_csv",
+    "link" : [ {
+      "leftRef" : "ORGANIZATION_ID",
+      "rightRef" : "School_ID",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "page",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "STG_SIH_ORGANIZATION_DETAIL_csv<-->page"
+  } ],
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "folder" : {
+        "folderItem" : [ {
+          "ref" : "teachers"
+        }, {
+          "ref" : "grouped_students"
+        }, {
+          "ref" : "principals"
+        }, {
+          "ref" : "Assistant_Principal"
+        }, {
+          "ref" : "superintendents"
+        } ],
+        "identifier" : "New_folder",
+        "propertyOverride" : [ "label" ],
+        "label" : "Counts"
+      }
+    }, {
+      "ref" : "Sheet1"
+    }, {
+      "ref" : "Sheet1_1"
+    }, {
+      "ref" : "Sheet1_2"
+    }, {
+      "ref" : "Sheet1_3"
+    }, {
+      "ref" : "Students_csv"
+    }, {
+      "ref" : "STG_SIH_ORGANIZATION_DETAIL_csv"
+    }, {
+      "ref" : "page"
+    }, {
+      "ref" : "K12_record_csv"
+    }, {
+      "ref" : "STUDENT_COURSE_GRADE_csv"
+    }, {
+      "ref" : "STG_SIH_CLASS_ROSTER_csv"
+    }, {
+      "ref" : "classes_2017_csv"
+    }, {
+      "ref" : "STG_SIH_COURSE_csv"
+    }, {
+      "ref" : "STG_SIH_CLASSENROLATTEN_csv"
+    }, {
+      "ref" : "Staff_csv"
+    }, {
+      "ref" : "STG_SIH_ORGPERSONROLE_csv"
+    }, {
+      "ref" : "Student_DEMGRAPHY_csv"
+    } ]
+  } ]
+}

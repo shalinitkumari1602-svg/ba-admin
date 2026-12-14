@@ -1,0 +1,2394 @@
+{
+  "name" : "Nebraska school board final grade analysis",
+  "version" : 3700,
+  "eventGroups" : [ {
+    "id" : "model0000016fe8319671_00000000:1",
+    "widgetIds" : [ "model0000016fe8319686_00000003" ]
+  }, {
+    "id" : "model0000016fe8367ae5_00000000:1",
+    "widgetIds" : [ "model0000016fe836a62d_00000000" ]
+  }, {
+    "id" : "model0000016fe83986b1_00000000:1",
+    "widgetIds" : [ "model0000016fe839b4fd_00000000", "model0000016fe83b40b7_00000000" ]
+  }, {
+    "id" : "model0000016fe83c1d9a_00000000:1",
+    "widgetIds" : [ "model0000016fe83cd5d2_00000000", "model0000016fe83e24e9_00000000" ]
+  }, {
+    "id" : "model0000016fe8463fc3_00000000:1",
+    "widgetIds" : [ "model0000016fe84658b3_00000000" ]
+  }, {
+    "id" : "model0000016fe846b17c_00000003:1",
+    "widgetIds" : [ "model0000016fe846c3ca_00000000" ]
+  }, {
+    "id" : "model0000016fe8472bc9_00000003:1",
+    "widgetIds" : [ "model0000016fe847386a_00000000" ]
+  } ],
+  "properties" : {
+    "customColors" : {
+      "colors" : [ ]
+    },
+    "defaultLocale" : "Default",
+    "fredIsRed" : true,
+    "responsiveLayoutPaddings" : {
+      "horizontal" : 0,
+      "vertical" : 0
+    },
+    "responsiveLayoutMargins" : {
+      "vertical" : 0,
+      "horizontal" : 0
+    },
+    "showFooter" : false
+  },
+  "drillThrough" : [ ],
+  "fredIsRed" : {
+    "id" : "model0000016fe8313021_00000003",
+    "colorMap" : { },
+    "saveId" : 28
+  },
+  "pageContext" : [ ],
+  "dataSources" : {
+    "version" : "1.0",
+    "sources" : [ {
+      "id" : "model0000016fe8313060_00000002",
+      "assetId" : "i6FCEBF1486E44936B061D2CE248DCCF2",
+      "type" : "module",
+      "name" : "Nebrasca school board data module",
+      "shaping" : {
+        "references" : { },
+        "embeddedModuleUpToDate" : false
+      }
+    } ]
+  },
+  "layout" : {
+    "id" : "model0000016fe8313021_00000008",
+    "type" : "exploreContainer",
+    "items" : [ {
+      "id" : "model0000016fe8319671_00000000",
+      "type" : "exploreCard",
+      "isHidden" : false,
+      "isFavourite" : false,
+      "items" : [ {
+        "id" : "model0000016fe8319686_00000003",
+        "type" : "widget",
+        "features" : {
+          "SelectionRouter" : {
+            "routerPlugins" : {
+              "RouteToParameter" : {
+                "supportsUseCodes" : true,
+                "supportsCategoryExtraction" : true,
+                "parameterValueOrList" : null,
+                "useCodes" : false,
+                "singleValue" : false,
+                "categoryToExtract" : null,
+                "isEnabled" : true
+              }
+            },
+            "pluginUpgrader" : {
+              "extId" : "_"
+            }
+          },
+          "VisKeyDrivers" : {
+            "possibleKeyDrivers" : {
+              "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT" : {
+                "recommendedDrivers" : [ {
+                  "fieldIDForExpression" : "K12_record_csv.DATE_ENROLLED",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "DATE_ENROLLED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.DATE_DROPPED",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "DATE_DROPPED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.DATE_STARTED",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "DATE_STARTED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.CITY",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "CITY",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ENTRY_DT",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ENTRY_DT",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.EXIT_DT",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "EXIT_DT",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.BIRTHDATE",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "BIRTHDATE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.BIRTHDATE",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "BIRTHDATE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.SCHOOL_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "SCHOOL_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.FIRST_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "FIRST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.FIRST_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "FIRST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.GENDER",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "GENDER",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.GENDER",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "GENDER",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.LAST_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "LAST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.LAST_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "LAST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.CLASS_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.COURSE_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "COURSE_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "FINAL_LETTER_GRADE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.STUDENT_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.TEACHER_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "TEACHER_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.ZIPCODE",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "ZIPCODE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.COURSE_TERM",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "COURSE_TERM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.SCHOOLNUM",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "SCHOOLNUM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.SCHOOLNUM",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "SCHOOLNUM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.schoolnum",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "schoolnum",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.SCHOOL_ID",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "SCHOOL_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.ORGANIZATION_ID",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "ORGANIZATION_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ORGANIZATION_ID",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ORGANIZATION_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.PERSON_ID",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.PERSON_ID",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Student_DEMGRAPHY_csv.PERSON_ID",
+                  "tableID" : "Student_DEMGRAPHY_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.Count_",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "Count_",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.student_enrollment",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "student_enrollment",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.COURSE_TERM",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "COURSE_TERM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.Grade_Sort",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "Grade_Sort",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.GRADE_ENROLLED",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "GRADE_ENROLLED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.STUDENT_ID",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.CLASS_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.STUDENT_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.TEACHER_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "TEACHER_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.CLASS_ID",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.STUDENT_ID",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_DESC",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_DESC",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_ID",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_TITLE",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_TITLE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.SHORT_NAME",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "SHORT_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ROLE_",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ROLE_",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.Full_Name",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "Full_Name",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.Full_Name",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "Full_Name",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.PERSON_ID",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.class_ID",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "class_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.course_id",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "course_id",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.course_section_title",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "course_section_title",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.teacher_id",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "teacher_id",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.ATTEND_CD",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "ATTEND_CD",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.PREFERRED_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "PREFERRED_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.PREFERRED_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "PREFERRED_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.ATTEN_TYPE",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "ATTEN_TYPE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.GRADES",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "GRADES",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.MIDDLE_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "MIDDLE_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Student_DEMGRAPHY_csv.ETHNICITY",
+                  "tableID" : "Student_DEMGRAPHY_csv",
+                  "fieldID" : "ETHNICITY",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.MIDDLE_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "MIDDLE_NAME",
+                  "selected" : true
+                } ],
+                "nonRecommendedDrivers" : [ ],
+                "messages" : {
+                  "fpdWarnings" : [ ],
+                  "fpdErrors" : [ ]
+                }
+              }
+            }
+          },
+          "Models_internal" : {
+            "type" : "live",
+            "id" : "model0000016fe8319686_00000003",
+            "visId" : "com.ibm.vis.rave2comet",
+            "titleHtml" : {
+              "translationTable" : {
+                "Default" : "<div class=\"widgetTitle titleShown\" title=\"Numeric Grade\" aria-labelledby=\"model0000016fe8319686_00000003Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>Numeric Grade</span></p></span></div></div></div></div></div>"
+              }
+            },
+            "titleMode" : "smartTitle",
+            "responsiveTitle" : false,
+            "name" : {
+              "translationTable" : {
+                "Default" : "Numeric Grade"
+              }
+            },
+            "data" : {
+              "dataViews" : [ {
+                "modelRef" : "model0000016fe8313060_00000002",
+                "dataItems" : [ {
+                  "id" : "id_2016336207",
+                  "itemId" : "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                  "itemLabel" : "Numeric Grade"
+                } ],
+                "id" : "model0000016fe8314466_00000003"
+              } ]
+            },
+            "visTypeLocked" : true,
+            "slotmapping" : {
+              "slots" : [ {
+                "name" : "values",
+                "dataItems" : [ "id_2016336207" ],
+                "layerId" : "data"
+              } ],
+              "multiMeasureGroups" : { }
+            },
+            "customData" : {
+              "selected" : [ {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_classes_2017_csv.schoolnum_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_STUDENT_COURSE_GRADE_csv.SCHOOL_ID_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_STG_SIH_CLASS_ROSTER_csv.SCHOOLNUM_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_STG_SIH_CLASSENROLATTEN_csv.SCHOOLNUM_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_K12_record_csv.SCHOOL_ID_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_STG_SIH_ORGPERSONROLE_csv.ORGANIZATION_ID_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_STG_SIH_ORGANIZATION_DETAIL_csv.SHORT_NAME_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_STG_SIH_ORGANIZATION_DETAIL_csv.ORGANIZATION_ID_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_classes_2017_csv.course_section_title_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_classes_2017_csv.course_id_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_STUDENT_COURSE_GRADE_csv.COURSE_ID_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_STG_SIH_COURSE_csv.COURSE_ID_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_STG_SIH_COURSE_csv.COURSE_TITLE_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              }, {
+                "id" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE_STG_SIH_COURSE_csv.COURSE_DESC_STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                "value" : true
+              } ]
+            },
+            "thumbnailId" : "b25bcc0e05be42b19e063b28359ab677",
+            "recommenderInfo" : {
+              "title" : "Spiral chart showing the drivers of Numeric Grade",
+              "description" : "Numeric Grade is a Measure with a range of 5.0 to 102.0.",
+              "label" : "Numeric Grade"
+            },
+            "properties" : [ {
+              "id" : "contrast.label.color",
+              "value" : false
+            } ]
+          }
+        }
+      } ]
+    }, {
+      "id" : "model0000016fe8367ae5_00000000",
+      "style" : { },
+      "type" : "exploreCard",
+      "isHidden" : false,
+      "isFavourite" : false,
+      "items" : [ {
+        "id" : "model0000016fe836a62d_00000000",
+        "type" : "widget",
+        "features" : {
+          "SelectionRouter" : {
+            "routerPlugins" : {
+              "RouteToParameter" : {
+                "supportsUseCodes" : true,
+                "supportsCategoryExtraction" : true,
+                "parameterValueOrList" : null,
+                "useCodes" : false,
+                "singleValue" : false,
+                "categoryToExtract" : null,
+                "isEnabled" : true
+              }
+            },
+            "pluginUpgrader" : {
+              "extId" : "_"
+            }
+          },
+          "VisKeyDrivers" : {
+            "possibleKeyDrivers" : { }
+          },
+          "SmartAnnotations" : {
+            "selectedAnnotations" : [ "AVERAGE" ],
+            "toggleEnabled" : true
+          },
+          "Models_internal" : {
+            "type" : "live",
+            "id" : "model0000016fe836a62d_00000000",
+            "visId" : "com.ibm.vis.rave2point",
+            "titleHtml" : {
+              "translationTable" : {
+                "Default" : "<div class=\"widgetTitle\" title=\"Numeric Grade by Class_ID\" aria-labelledby=\"model0000016fe836a62d_00000000Title\"><div class=\"textArea hidden\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\" id=\"model0000016fe836a62d_00000000Title\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>Numeric Grade by Class_ID</span></p></span></div></div></div></div></div>"
+              }
+            },
+            "titleMode" : "smartTitle",
+            "responsiveTitle" : false,
+            "name" : {
+              "translationTable" : {
+                "Default" : "Numeric Grade by Class_ID"
+              }
+            },
+            "data" : {
+              "dataViews" : [ {
+                "modelRef" : "model0000016fe8313060_00000002",
+                "dataItems" : [ {
+                  "id" : "id_1964377519",
+                  "itemId" : "STG_SIH_CLASS_ROSTER_csv.CLASS_ID",
+                  "itemLabel" : "Class_ID",
+                  "navigationPathId" : null,
+                  "union" : { }
+                }, {
+                  "id" : "id_2016336207",
+                  "itemId" : "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                  "itemLabel" : "Numeric Grade",
+                  "navigationPathId" : null,
+                  "union" : { }
+                } ],
+                "id" : "model0000016fe836dce8_00000000"
+              } ]
+            },
+            "visTypeLocked" : true,
+            "slotmapping" : {
+              "slots" : [ {
+                "name" : "categories",
+                "dataItems" : [ "id_1964377519" ],
+                "layerId" : "data"
+              }, {
+                "name" : "values",
+                "dataItems" : [ "id_2016336207" ],
+                "layerId" : "data"
+              } ],
+              "multiMeasureGroups" : { }
+            },
+            "thumbnailId" : "6e63f2307147448ca920616cd1447329",
+            "localFilters" : [ {
+              "id" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME",
+              "columnId" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME",
+              "values" : [ {
+                "d" : "Age Of Enlightenment Parsons School",
+                "u" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME->[Age Of Enlightenment Parsons School]"
+              }, {
+                "d" : "Age Of Enlightenment School At Baseline",
+                "u" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME->[Age Of Enlightenment School At Baseline]"
+              }, {
+                "d" : "Age Of Enlightenment School At Hunt Club",
+                "u" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME->[Age Of Enlightenment School At Hunt Club]"
+              }, {
+                "d" : "Age Of Enlightenment School At Landsdown",
+                "u" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME->[Age Of Enlightenment School At Landsdown]"
+              }, {
+                "d" : "Age Of Enlightenment School At Melvern Square",
+                "u" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME->[Age Of Enlightenment School At Melvern Square]"
+              }, {
+                "d" : "Age Of Enlightenment School At Riverside",
+                "u" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME->[Age Of Enlightenment School At Riverside]"
+              }, {
+                "d" : "Age Of Enlightenment School At Swango Court",
+                "u" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME->[Age Of Enlightenment School At Swango Court]"
+              }, {
+                "d" : "Age of Enlightenment School at Johnson Road",
+                "u" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME->[Age of Enlightenment School at Johnson Road]"
+              } ],
+              "excludedValues" : [ ],
+              "operator" : "in",
+              "type" : null
+            } ],
+            "properties" : [ {
+              "id" : "contrast.label.color",
+              "value" : false
+            } ],
+            "savedPrompts" : null
+          }
+        }
+      } ]
+    }, {
+      "id" : "model0000016fe83986b1_00000000",
+      "style" : { },
+      "type" : "exploreCard",
+      "isHidden" : false,
+      "isFavourite" : false,
+      "subType" : "compare",
+      "items" : [ {
+        "id" : "model0000016fe839b4fd_00000000",
+        "type" : "widget",
+        "features" : {
+          "SelectionRouter" : {
+            "routerPlugins" : {
+              "RouteToParameter" : {
+                "supportsUseCodes" : true,
+                "supportsCategoryExtraction" : true,
+                "parameterValueOrList" : null,
+                "useCodes" : false,
+                "singleValue" : false,
+                "categoryToExtract" : null,
+                "isEnabled" : true
+              }
+            },
+            "pluginUpgrader" : {
+              "extId" : "_"
+            }
+          },
+          "VisKeyDrivers" : {
+            "possibleKeyDrivers" : { }
+          },
+          "SmartAnnotations" : {
+            "selectedAnnotations" : [ "AVERAGE" ],
+            "toggleEnabled" : true
+          },
+          "Models_internal" : {
+            "type" : "live",
+            "id" : "model0000016fe839b4fd_00000000",
+            "visId" : "com.ibm.vis.rave2bundlecolumn",
+            "titleHtml" : {
+              "translationTable" : {
+                "Default" : "<div class=\"widgetTitle\" title=\"Numeric Grade by School Name\" aria-labelledby=\"model0000016fe839b4fd_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\" id=\"model0000016fe839b4fd_00000000Title\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>Numeric Grade by School Name</span></p></span></div></div></div></div></div>"
+              }
+            },
+            "titleMode" : "smartTitle",
+            "responsiveTitle" : false,
+            "name" : {
+              "translationTable" : {
+                "Default" : "Numeric Grade by School Name"
+              }
+            },
+            "data" : {
+              "dataViews" : [ {
+                "modelRef" : "model0000016fe8313060_00000002",
+                "dataItems" : [ {
+                  "id" : "id853970459",
+                  "itemId" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME",
+                  "itemLabel" : "School Name",
+                  "navigationPathId" : null,
+                  "union" : { }
+                }, {
+                  "id" : "id_2016336207",
+                  "itemId" : "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                  "itemLabel" : "Numeric Grade",
+                  "selection" : [ {
+                    "operation" : "keep",
+                    "topBottom" : {
+                      "type" : "topcount",
+                      "value" : 10
+                    }
+                  } ],
+                  "navigationPathId" : null,
+                  "union" : { }
+                } ],
+                "id" : "model0000016fe839d69f_00000001"
+              } ]
+            },
+            "visTypeLocked" : true,
+            "slotmapping" : {
+              "slots" : [ {
+                "name" : "categories",
+                "dataItems" : [ "id853970459" ],
+                "layerId" : "data"
+              }, {
+                "name" : "values",
+                "dataItems" : [ "id_2016336207" ],
+                "dataItemSettings" : [ ],
+                "layerId" : "data"
+              } ],
+              "multiMeasureGroups" : { }
+            },
+            "thumbnailId" : "81811d1b083046b38966da02c8296366",
+            "properties" : [ {
+              "id" : "widget.legend.position",
+              "value" : "right"
+            }, {
+              "id" : "itemAxis.labels.layoutMode",
+              "value" : "stagger"
+            }, {
+              "id" : "itemAxis.ticks.labels.color",
+              "value" : "rgb(106,115,115)"
+            }, {
+              "id" : "valueAxis.ticks.labels.color",
+              "value" : "rgb(106,115,115)"
+            }, {
+              "id" : "contrast.label.color",
+              "value" : false
+            } ],
+            "savedPrompts" : null
+          }
+        }
+      }, {
+        "id" : "model0000016fe83b40b7_00000000",
+        "type" : "widget",
+        "features" : {
+          "SelectionRouter" : {
+            "routerPlugins" : {
+              "RouteToParameter" : {
+                "supportsUseCodes" : true,
+                "supportsCategoryExtraction" : true,
+                "parameterValueOrList" : null,
+                "useCodes" : false,
+                "singleValue" : false,
+                "categoryToExtract" : null,
+                "isEnabled" : true
+              }
+            },
+            "pluginUpgrader" : {
+              "extId" : "_"
+            }
+          },
+          "VisKeyDrivers" : {
+            "possibleKeyDrivers" : { }
+          },
+          "SmartAnnotations" : {
+            "selectedAnnotations" : [ "AVERAGE" ],
+            "toggleEnabled" : true
+          },
+          "Models_internal" : {
+            "type" : "live",
+            "id" : "model0000016fe83b40b7_00000000",
+            "visId" : "com.ibm.vis.rave2bundlecolumn",
+            "titleHtml" : {
+              "translationTable" : {
+                "Default" : "<div class=\"widgetTitle\" title=\"Numeric Grade by School Name\" aria-labelledby=\"model0000016fe83b40b7_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\" id=\"model0000016fe83b40b7_00000000Title\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>Numeric Grade by School Name</span></p></span></div></div></div></div></div>"
+              }
+            },
+            "titleMode" : "smartTitle",
+            "responsiveTitle" : false,
+            "name" : {
+              "translationTable" : {
+                "Default" : "Numeric Grade by School Name"
+              }
+            },
+            "data" : {
+              "dataViews" : [ {
+                "modelRef" : "model0000016fe8313060_00000002",
+                "dataItems" : [ {
+                  "id" : "id_2016336207",
+                  "itemId" : "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                  "itemLabel" : "Numeric Grade",
+                  "selection" : [ {
+                    "operation" : "keep",
+                    "topBottom" : {
+                      "type" : "bottomcount",
+                      "value" : 10
+                    }
+                  } ],
+                  "navigationPathId" : null,
+                  "union" : { }
+                }, {
+                  "id" : "id853970459",
+                  "itemId" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME",
+                  "itemLabel" : "School Name",
+                  "navigationPathId" : null,
+                  "union" : { }
+                } ],
+                "id" : "model0000016fe83b5e68_00000000"
+              } ]
+            },
+            "visTypeLocked" : true,
+            "slotmapping" : {
+              "slots" : [ {
+                "name" : "values",
+                "dataItems" : [ "id_2016336207" ],
+                "layerId" : "data"
+              }, {
+                "name" : "categories",
+                "dataItems" : [ "id853970459" ],
+                "dataItemSettings" : [ ],
+                "layerId" : "data"
+              } ],
+              "multiMeasureGroups" : { }
+            },
+            "thumbnailId" : "5ec8ccb945ee48498d0b9e038b9c721b",
+            "properties" : [ {
+              "id" : "widget.legend.position",
+              "value" : "right"
+            }, {
+              "id" : "itemAxis.labels.layoutMode",
+              "value" : "stagger"
+            }, {
+              "id" : "itemAxis.ticks.labels.color",
+              "value" : "rgb(106,115,115)"
+            }, {
+              "id" : "valueAxis.ticks.labels.color",
+              "value" : "rgb(106,115,115)"
+            }, {
+              "id" : "contrast.label.color",
+              "value" : false
+            } ],
+            "savedPrompts" : null
+          }
+        }
+      } ]
+    }, {
+      "id" : "model0000016fe83c1d9a_00000000",
+      "style" : { },
+      "type" : "exploreCard",
+      "isHidden" : false,
+      "isFavourite" : false,
+      "subType" : "compare",
+      "items" : [ {
+        "id" : "model0000016fe83cd5d2_00000000",
+        "type" : "widget",
+        "features" : {
+          "SelectionRouter" : {
+            "routerPlugins" : {
+              "RouteToParameter" : {
+                "supportsUseCodes" : true,
+                "supportsCategoryExtraction" : true,
+                "parameterValueOrList" : null,
+                "useCodes" : false,
+                "singleValue" : false,
+                "categoryToExtract" : null,
+                "isEnabled" : true
+              }
+            },
+            "pluginUpgrader" : {
+              "extId" : "_"
+            }
+          },
+          "VisKeyDrivers" : {
+            "possibleKeyDrivers" : { }
+          },
+          "SmartAnnotations" : {
+            "selectedAnnotations" : [ ]
+          },
+          "Models_internal" : {
+            "type" : "live",
+            "id" : "model0000016fe83cd5d2_00000000",
+            "visId" : "com.ibm.vis.rave2bundlewordcloud",
+            "titleHtml" : {
+              "translationTable" : {
+                "Default" : "<div class=\"widgetTitle\" title=\"School Name colored by Teachers sized by Teachers\" aria-labelledby=\"model0000016fe83cd5d2_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\" id=\"model0000016fe83cd5d2_00000000Title\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>School Name colored by Teachers sized by Teachers</span></p></span></div></div></div></div></div>"
+              }
+            },
+            "titleMode" : "smartTitle",
+            "responsiveTitle" : false,
+            "name" : {
+              "translationTable" : {
+                "Default" : "School Name colored by Teachers sized by Teachers"
+              }
+            },
+            "data" : {
+              "dataViews" : [ {
+                "modelRef" : "model0000016fe8313060_00000002",
+                "dataItems" : [ {
+                  "id" : "id853970459",
+                  "itemId" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME",
+                  "itemLabel" : "School Name",
+                  "navigationPathId" : null,
+                  "union" : { }
+                }, {
+                  "id" : "id_1677217583",
+                  "itemId" : "teachers",
+                  "itemLabel" : "Teachers",
+                  "selection" : [ {
+                    "operation" : "keep",
+                    "topBottom" : {
+                      "type" : "topcount",
+                      "value" : 25
+                    }
+                  } ],
+                  "navigationPathId" : null,
+                  "union" : { }
+                }, {
+                  "id" : "id_1994378865",
+                  "itemId" : "teachers",
+                  "itemLabel" : "Teachers",
+                  "navigationPathId" : null,
+                  "union" : { }
+                } ],
+                "id" : "model0000016fe83ceaa8_00000001"
+              } ]
+            },
+            "visTypeLocked" : true,
+            "slotmapping" : {
+              "slots" : [ {
+                "name" : "categories",
+                "dataItems" : [ "id853970459" ],
+                "layerId" : "data"
+              }, {
+                "name" : "size",
+                "dataItems" : [ "id_1677217583" ],
+                "dataItemSettings" : [ ],
+                "layerId" : "data"
+              }, {
+                "name" : "color",
+                "dataItems" : [ "id_1994378865" ],
+                "layerId" : "data"
+              } ],
+              "multiMeasureGroups" : { }
+            },
+            "thumbnailId" : "5d72595a28744df2ba8c9884a510ebf9",
+            "properties" : [ {
+              "id" : "widget.legend.position",
+              "value" : "right"
+            }, {
+              "id" : "itemAxis.labels.layoutMode",
+              "value" : "stagger"
+            }, {
+              "id" : "contrast.label.color",
+              "value" : false
+            } ],
+            "savedPrompts" : null
+          }
+        }
+      }, {
+        "id" : "model0000016fe83e24e9_00000000",
+        "type" : "widget",
+        "features" : {
+          "SelectionRouter" : {
+            "routerPlugins" : {
+              "RouteToParameter" : {
+                "supportsUseCodes" : true,
+                "supportsCategoryExtraction" : true,
+                "parameterValueOrList" : null,
+                "useCodes" : false,
+                "singleValue" : false,
+                "categoryToExtract" : null,
+                "isEnabled" : true
+              }
+            },
+            "pluginUpgrader" : {
+              "extId" : "_"
+            }
+          },
+          "VisKeyDrivers" : {
+            "possibleKeyDrivers" : { }
+          },
+          "SmartAnnotations" : {
+            "selectedAnnotations" : [ ]
+          },
+          "Models_internal" : {
+            "type" : "live",
+            "id" : "model0000016fe83e24e9_00000000",
+            "visId" : "com.ibm.vis.rave2bundlewordcloud",
+            "titleHtml" : {
+              "translationTable" : {
+                "Default" : "<div class=\"widgetTitle\" title=\"School Name colored by Students sized by Students\" aria-labelledby=\"model0000016fe83e24e9_00000000Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\" id=\"model0000016fe83e24e9_00000000Title\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>School Name colored by Students sized by Students</span></p></span></div></div></div></div></div>"
+              }
+            },
+            "titleMode" : "smartTitle",
+            "responsiveTitle" : false,
+            "name" : {
+              "translationTable" : {
+                "Default" : "School Name colored by Students sized by Students"
+              }
+            },
+            "data" : {
+              "dataViews" : [ {
+                "modelRef" : "model0000016fe8313060_00000002",
+                "dataItems" : [ {
+                  "id" : "id853970459",
+                  "itemId" : "STG_SIH_ORGANIZATION_DETAIL_csv.NAME",
+                  "itemLabel" : "School Name",
+                  "navigationPathId" : null,
+                  "union" : { }
+                }, {
+                  "id" : "id_1270087335",
+                  "itemId" : "grouped_students",
+                  "itemLabel" : "Students",
+                  "selection" : [ {
+                    "operation" : "keep",
+                    "topBottom" : {
+                      "type" : "topcount",
+                      "value" : 25
+                    }
+                  } ],
+                  "navigationPathId" : null,
+                  "union" : { }
+                }, {
+                  "id" : "id_2097762932",
+                  "itemId" : "grouped_students",
+                  "itemLabel" : "Students",
+                  "navigationPathId" : null,
+                  "union" : { }
+                } ],
+                "id" : "model0000016fe83e3ed9_00000001"
+              } ]
+            },
+            "visTypeLocked" : true,
+            "slotmapping" : {
+              "slots" : [ {
+                "name" : "categories",
+                "dataItems" : [ "id853970459" ],
+                "layerId" : "data"
+              }, {
+                "name" : "size",
+                "dataItems" : [ "id_1270087335" ],
+                "dataItemSettings" : [ ],
+                "layerId" : "data"
+              }, {
+                "name" : "color",
+                "dataItems" : [ "id_2097762932" ],
+                "layerId" : "data"
+              } ],
+              "multiMeasureGroups" : { }
+            },
+            "thumbnailId" : "83659f3a2ddd4b1eb4e83482776785e6",
+            "properties" : [ {
+              "id" : "widget.legend.position",
+              "value" : "right"
+            }, {
+              "id" : "itemAxis.labels.layoutMode",
+              "value" : "stagger"
+            }, {
+              "id" : "contrast.label.color",
+              "value" : false
+            } ],
+            "savedPrompts" : null
+          }
+        }
+      } ]
+    }, {
+      "id" : "model0000016fe8463fc3_00000000",
+      "style" : { },
+      "type" : "exploreCard",
+      "isHidden" : false,
+      "isFavourite" : false,
+      "items" : [ {
+        "id" : "model0000016fe84658b3_00000000",
+        "type" : "widget",
+        "features" : {
+          "SelectionRouter" : {
+            "routerPlugins" : {
+              "RouteToParameter" : {
+                "supportsUseCodes" : true,
+                "supportsCategoryExtraction" : true,
+                "parameterValueOrList" : null,
+                "useCodes" : false,
+                "singleValue" : false,
+                "categoryToExtract" : null,
+                "isEnabled" : true
+              }
+            },
+            "pluginUpgrader" : {
+              "extId" : "_"
+            }
+          },
+          "VisKeyDrivers" : {
+            "possibleKeyDrivers" : {
+              "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT" : {
+                "recommendedDrivers" : [ {
+                  "fieldIDForExpression" : "K12_record_csv.DATE_ENROLLED",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "DATE_ENROLLED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.DATE_DROPPED",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "DATE_DROPPED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.DATE_STARTED",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "DATE_STARTED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.CITY",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "CITY",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ENTRY_DT",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ENTRY_DT",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.EXIT_DT",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "EXIT_DT",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.BIRTHDATE",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "BIRTHDATE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.BIRTHDATE",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "BIRTHDATE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.SCHOOL_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "SCHOOL_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.FIRST_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "FIRST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.FIRST_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "FIRST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.GENDER",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "GENDER",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.GENDER",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "GENDER",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.LAST_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "LAST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.LAST_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "LAST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.CLASS_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.COURSE_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "COURSE_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "FINAL_LETTER_GRADE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.STUDENT_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.TEACHER_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "TEACHER_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.ZIPCODE",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "ZIPCODE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.COURSE_TERM",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "COURSE_TERM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.SCHOOLNUM",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "SCHOOLNUM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.SCHOOLNUM",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "SCHOOLNUM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.schoolnum",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "schoolnum",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.SCHOOL_ID",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "SCHOOL_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.ORGANIZATION_ID",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "ORGANIZATION_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ORGANIZATION_ID",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ORGANIZATION_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.PERSON_ID",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.PERSON_ID",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Student_DEMGRAPHY_csv.PERSON_ID",
+                  "tableID" : "Student_DEMGRAPHY_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.Count_",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "Count_",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.student_enrollment",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "student_enrollment",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.COURSE_TERM",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "COURSE_TERM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.Grade_Sort",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "Grade_Sort",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.GRADE_ENROLLED",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "GRADE_ENROLLED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.STUDENT_ID",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.CLASS_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.STUDENT_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.TEACHER_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "TEACHER_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.CLASS_ID",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.STUDENT_ID",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_DESC",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_DESC",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_ID",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_TITLE",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_TITLE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.SHORT_NAME",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "SHORT_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ROLE_",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ROLE_",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.Full_Name",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "Full_Name",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.Full_Name",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "Full_Name",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.PERSON_ID",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.class_ID",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "class_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.course_id",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "course_id",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.course_section_title",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "course_section_title",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.teacher_id",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "teacher_id",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.ATTEND_CD",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "ATTEND_CD",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.PREFERRED_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "PREFERRED_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.PREFERRED_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "PREFERRED_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.ATTEN_TYPE",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "ATTEN_TYPE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.GRADES",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "GRADES",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.MIDDLE_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "MIDDLE_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Student_DEMGRAPHY_csv.ETHNICITY",
+                  "tableID" : "Student_DEMGRAPHY_csv",
+                  "fieldID" : "ETHNICITY",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.MIDDLE_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "MIDDLE_NAME",
+                  "selected" : true
+                } ],
+                "nonRecommendedDrivers" : [ ],
+                "messages" : {
+                  "fpdWarnings" : [ ],
+                  "fpdErrors" : [ ]
+                }
+              }
+            }
+          },
+          "Models_internal" : {
+            "type" : "live",
+            "id" : "model0000016fe84658b3_00000000",
+            "visId" : "com.ibm.vis.decisiontree",
+            "titleHtml" : {
+              "translationTable" : {
+                "Default" : "<div class=\"widgetTitle\" title=\"Numeric Grade\" aria-labelledby=\"model0000016fe84658b3_00000000Title\"><div class=\"textArea hidden\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\" id=\"model0000016fe84658b3_00000000Title\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>Numeric Grade</span></p></span></div></div></div></div></div>"
+              }
+            },
+            "titleMode" : "smartTitle",
+            "responsiveTitle" : false,
+            "name" : {
+              "translationTable" : {
+                "Default" : "Numeric Grade"
+              }
+            },
+            "data" : {
+              "dataViews" : [ {
+                "modelRef" : "model0000016fe8313060_00000002",
+                "dataItems" : [ {
+                  "id" : "id_2016336207",
+                  "itemId" : "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                  "itemLabel" : "Numeric Grade",
+                  "navigationPathId" : null
+                } ],
+                "id" : "model0000016fe8467a3d_00000000"
+              } ]
+            },
+            "visTypeLocked" : true,
+            "slotmapping" : {
+              "slots" : [ {
+                "name" : "values",
+                "dataItems" : [ "id_2016336207" ],
+                "layerId" : "data"
+              } ],
+              "multiMeasureGroups" : { }
+            },
+            "customData" : {
+              "selected" : [ {
+                "id" : "0",
+                "value" : true
+              } ]
+            },
+            "thumbnailId" : "ee7c3fd6a0b64bb596cb13e9b0abec46",
+            "properties" : [ {
+              "id" : "contrast.label.color",
+              "value" : false
+            } ]
+          }
+        }
+      } ]
+    }, {
+      "id" : "model0000016fe846b17c_00000003",
+      "style" : { },
+      "type" : "exploreCard",
+      "isHidden" : false,
+      "isFavourite" : false,
+      "items" : [ {
+        "id" : "model0000016fe846c3ca_00000000",
+        "type" : "widget",
+        "features" : {
+          "SelectionRouter" : {
+            "routerPlugins" : {
+              "RouteToParameter" : {
+                "supportsUseCodes" : true,
+                "supportsCategoryExtraction" : true,
+                "parameterValueOrList" : null,
+                "useCodes" : false,
+                "singleValue" : false,
+                "categoryToExtract" : null,
+                "isEnabled" : true
+              }
+            },
+            "pluginUpgrader" : {
+              "extId" : "_"
+            }
+          },
+          "VisKeyDrivers" : {
+            "possibleKeyDrivers" : {
+              "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT" : {
+                "recommendedDrivers" : [ {
+                  "fieldIDForExpression" : "K12_record_csv.DATE_ENROLLED",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "DATE_ENROLLED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.DATE_DROPPED",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "DATE_DROPPED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.DATE_STARTED",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "DATE_STARTED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.CITY",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "CITY",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ENTRY_DT",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ENTRY_DT",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.EXIT_DT",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "EXIT_DT",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.BIRTHDATE",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "BIRTHDATE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.BIRTHDATE",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "BIRTHDATE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.SCHOOL_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "SCHOOL_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.FIRST_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "FIRST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.FIRST_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "FIRST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.GENDER",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "GENDER",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.GENDER",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "GENDER",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.LAST_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "LAST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.LAST_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "LAST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.CLASS_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.COURSE_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "COURSE_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "FINAL_LETTER_GRADE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.STUDENT_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.TEACHER_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "TEACHER_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.ZIPCODE",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "ZIPCODE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.COURSE_TERM",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "COURSE_TERM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.SCHOOLNUM",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "SCHOOLNUM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.SCHOOLNUM",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "SCHOOLNUM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.schoolnum",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "schoolnum",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.SCHOOL_ID",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "SCHOOL_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.ORGANIZATION_ID",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "ORGANIZATION_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ORGANIZATION_ID",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ORGANIZATION_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.PERSON_ID",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.PERSON_ID",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Student_DEMGRAPHY_csv.PERSON_ID",
+                  "tableID" : "Student_DEMGRAPHY_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.Count_",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "Count_",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.student_enrollment",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "student_enrollment",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.COURSE_TERM",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "COURSE_TERM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.Grade_Sort",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "Grade_Sort",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.GRADE_ENROLLED",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "GRADE_ENROLLED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.STUDENT_ID",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.CLASS_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.STUDENT_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.TEACHER_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "TEACHER_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.CLASS_ID",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.STUDENT_ID",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_DESC",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_DESC",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_ID",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_TITLE",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_TITLE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.SHORT_NAME",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "SHORT_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ROLE_",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ROLE_",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.Full_Name",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "Full_Name",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.Full_Name",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "Full_Name",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.PERSON_ID",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.class_ID",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "class_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.course_id",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "course_id",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.course_section_title",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "course_section_title",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.teacher_id",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "teacher_id",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.ATTEND_CD",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "ATTEND_CD",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.PREFERRED_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "PREFERRED_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.PREFERRED_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "PREFERRED_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.ATTEN_TYPE",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "ATTEN_TYPE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.GRADES",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "GRADES",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.MIDDLE_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "MIDDLE_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Student_DEMGRAPHY_csv.ETHNICITY",
+                  "tableID" : "Student_DEMGRAPHY_csv",
+                  "fieldID" : "ETHNICITY",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.MIDDLE_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "MIDDLE_NAME",
+                  "selected" : true
+                } ],
+                "nonRecommendedDrivers" : [ ],
+                "messages" : {
+                  "fpdWarnings" : [ ],
+                  "fpdErrors" : [ ]
+                }
+              }
+            }
+          },
+          "Models_internal" : {
+            "type" : "live",
+            "id" : "model0000016fe846c3ca_00000000",
+            "visId" : "com.ibm.vis.spiral",
+            "titleHtml" : {
+              "translationTable" : {
+                "Default" : "<div class=\"widgetTitle\" title=\"Numeric Grade\" aria-labelledby=\"model0000016fe846c3ca_00000000Title\"><div class=\"textArea hidden\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\" id=\"model0000016fe846c3ca_00000000Title\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>Numeric Grade</span></p></span></div></div></div></div></div>"
+              }
+            },
+            "titleMode" : "smartTitle",
+            "responsiveTitle" : false,
+            "name" : {
+              "translationTable" : {
+                "Default" : "Numeric Grade"
+              }
+            },
+            "data" : {
+              "dataViews" : [ {
+                "modelRef" : "model0000016fe8313060_00000002",
+                "dataItems" : [ {
+                  "id" : "id_2016336207",
+                  "itemId" : "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                  "itemLabel" : "Numeric Grade",
+                  "navigationPathId" : null
+                } ],
+                "id" : "model0000016fe846ee5f_00000000"
+              } ]
+            },
+            "visTypeLocked" : true,
+            "slotmapping" : {
+              "slots" : [ {
+                "name" : "values",
+                "dataItems" : [ "id_2016336207" ],
+                "layerId" : "data"
+              } ],
+              "multiMeasureGroups" : { }
+            },
+            "thumbnailId" : "bbaa4da81cf44f48b565ef8a095a3375",
+            "properties" : [ {
+              "id" : "contrast.label.color",
+              "value" : false
+            } ]
+          }
+        }
+      } ]
+    }, {
+      "id" : "model0000016fe8472bc9_00000003",
+      "style" : { },
+      "type" : "exploreCard",
+      "isHidden" : false,
+      "isFavourite" : false,
+      "items" : [ {
+        "id" : "model0000016fe847386a_00000000",
+        "type" : "widget",
+        "features" : {
+          "SelectionRouter" : {
+            "routerPlugins" : {
+              "RouteToParameter" : {
+                "supportsUseCodes" : true,
+                "supportsCategoryExtraction" : true,
+                "parameterValueOrList" : null,
+                "useCodes" : false,
+                "singleValue" : false,
+                "categoryToExtract" : null,
+                "isEnabled" : true
+              }
+            },
+            "pluginUpgrader" : {
+              "extId" : "_"
+            }
+          },
+          "VisKeyDrivers" : {
+            "possibleKeyDrivers" : {
+              "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT" : {
+                "recommendedDrivers" : [ {
+                  "fieldIDForExpression" : "K12_record_csv.DATE_ENROLLED",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "DATE_ENROLLED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.DATE_DROPPED",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "DATE_DROPPED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.DATE_STARTED",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "DATE_STARTED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.CITY",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "CITY",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ENTRY_DT",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ENTRY_DT",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.EXIT_DT",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "EXIT_DT",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.BIRTHDATE",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "BIRTHDATE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.BIRTHDATE",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "BIRTHDATE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.SCHOOL_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "SCHOOL_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.FIRST_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "FIRST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.FIRST_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "FIRST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.GENDER",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "GENDER",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.GENDER",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "GENDER",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.LAST_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "LAST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.LAST_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "LAST_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.CLASS_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.COURSE_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "COURSE_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.FINAL_LETTER_GRADE",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "FINAL_LETTER_GRADE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.STUDENT_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.TEACHER_ID",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "TEACHER_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.ZIPCODE",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "ZIPCODE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STUDENT_COURSE_GRADE_csv.COURSE_TERM",
+                  "tableID" : "STUDENT_COURSE_GRADE_csv",
+                  "fieldID" : "COURSE_TERM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.SCHOOLNUM",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "SCHOOLNUM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.SCHOOLNUM",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "SCHOOLNUM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.schoolnum",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "schoolnum",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.SCHOOL_ID",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "SCHOOL_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.ORGANIZATION_ID",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "ORGANIZATION_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ORGANIZATION_ID",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ORGANIZATION_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.PERSON_ID",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.PERSON_ID",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Student_DEMGRAPHY_csv.PERSON_ID",
+                  "tableID" : "Student_DEMGRAPHY_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.Count_",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "Count_",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.student_enrollment",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "student_enrollment",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.COURSE_TERM",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "COURSE_TERM",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.Grade_Sort",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "Grade_Sort",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.GRADE_ENROLLED",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "GRADE_ENROLLED",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "K12_record_csv.STUDENT_ID",
+                  "tableID" : "K12_record_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.CLASS_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.STUDENT_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.TEACHER_ID",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "TEACHER_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.CLASS_ID",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "CLASS_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASS_ROSTER_csv.STUDENT_ID",
+                  "tableID" : "STG_SIH_CLASS_ROSTER_csv",
+                  "fieldID" : "STUDENT_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_DESC",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_DESC",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_ID",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_COURSE_csv.COURSE_TITLE",
+                  "tableID" : "STG_SIH_COURSE_csv",
+                  "fieldID" : "COURSE_TITLE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.SHORT_NAME",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "SHORT_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGPERSONROLE_csv.ROLE_",
+                  "tableID" : "STG_SIH_ORGPERSONROLE_csv",
+                  "fieldID" : "ROLE_",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.Full_Name",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "Full_Name",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.Full_Name",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "Full_Name",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.PERSON_ID",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "PERSON_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.class_ID",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "class_ID",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.course_id",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "course_id",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.course_section_title",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "course_section_title",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "classes_2017_csv.teacher_id",
+                  "tableID" : "classes_2017_csv",
+                  "fieldID" : "teacher_id",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.ATTEND_CD",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "ATTEND_CD",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.PREFERRED_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "PREFERRED_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.PREFERRED_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "PREFERRED_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_CLASSENROLATTEN_csv.ATTEN_TYPE",
+                  "tableID" : "STG_SIH_CLASSENROLATTEN_csv",
+                  "fieldID" : "ATTEN_TYPE",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "STG_SIH_ORGANIZATION_DETAIL_csv.GRADES",
+                  "tableID" : "STG_SIH_ORGANIZATION_DETAIL_csv",
+                  "fieldID" : "GRADES",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Staff_csv.MIDDLE_NAME",
+                  "tableID" : "Staff_csv",
+                  "fieldID" : "MIDDLE_NAME",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Student_DEMGRAPHY_csv.ETHNICITY",
+                  "tableID" : "Student_DEMGRAPHY_csv",
+                  "fieldID" : "ETHNICITY",
+                  "selected" : true
+                }, {
+                  "fieldIDForExpression" : "Students_csv.MIDDLE_NAME",
+                  "tableID" : "Students_csv",
+                  "fieldID" : "MIDDLE_NAME",
+                  "selected" : true
+                } ],
+                "nonRecommendedDrivers" : [ ],
+                "messages" : {
+                  "fpdWarnings" : [ ],
+                  "fpdErrors" : [ ]
+                }
+              }
+            }
+          },
+          "Models_internal" : {
+            "type" : "live",
+            "id" : "model0000016fe847386a_00000000",
+            "visId" : "com.ibm.vis.sunburst",
+            "titleHtml" : {
+              "translationTable" : {
+                "Default" : "<div class=\"widgetTitle\" title=\"Numeric Grade\" aria-labelledby=\"model0000016fe847386a_00000000Title\"><div class=\"textArea hidden\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\"></div><div class=\"note-editable\" id=\"model0000016fe847386a_00000000Title\" contenteditable=\"false\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>Numeric Grade</span></p></span></div></div></div></div></div>"
+              }
+            },
+            "titleMode" : "smartTitle",
+            "responsiveTitle" : false,
+            "name" : {
+              "translationTable" : {
+                "Default" : "Numeric Grade"
+              }
+            },
+            "data" : {
+              "dataViews" : [ {
+                "modelRef" : "model0000016fe8313060_00000002",
+                "dataItems" : [ {
+                  "id" : "id_2016336207",
+                  "itemId" : "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT",
+                  "itemLabel" : "Numeric Grade",
+                  "navigationPathId" : null
+                } ],
+                "id" : "model0000016fe84747b5_00000000"
+              } ]
+            },
+            "visTypeLocked" : true,
+            "slotmapping" : {
+              "slots" : [ {
+                "name" : "values",
+                "dataItems" : [ "id_2016336207" ],
+                "layerId" : "data"
+              } ],
+              "multiMeasureGroups" : { }
+            },
+            "customData" : {
+              "selected" : [ {
+                "id" : "0",
+                "value" : true
+              } ]
+            },
+            "thumbnailId" : "f95e8dda0ea84714bc06e92a406c019d",
+            "properties" : [ {
+              "id" : "actions",
+              "value" : "showSunburst"
+            }, {
+              "id" : "contrast.label.color",
+              "value" : false
+            } ]
+          }
+        }
+      } ]
+    } ]
+  },
+  "features" : {
+    "Parameters" : {
+      "params" : { }
+    },
+    "DataSources" : [ {
+      "id" : "model0000016fe8313060_00000002",
+      "assetId" : "i6FCEBF1486E44936B061D2CE248DCCF2",
+      "type" : "module",
+      "name" : "Nebrasca school board data module",
+      "shaping" : {
+        "references" : { },
+        "embeddedModuleUpToDate" : false
+      }
+    } ],
+    "LayoutSets" : {
+      "layoutSetList" : [ ],
+      "activeLayoutSets" : { }
+    },
+    "Bookmarks" : {
+      "bookmarkList" : [ ],
+      "activeBookmarks" : { }
+    },
+    "MetadataLoader" : {
+      "metadataSubsetIds" : {
+        "model0000016fe8313060_00000002" : [ "STUDENT_COURSE_GRADE_csv.STUDENT_RESULT", "STG_SIH_CLASS_ROSTER_csv.CLASS_ID", "STG_SIH_ORGANIZATION_DETAIL_csv.NAME", "teachers", "grouped_students" ]
+      }
+    },
+    "ContentStoreReferences" : [ {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/module[@name='Nebraska school board data module']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FEducation%2FData%2FNebraska%2Bschool%2Bboard%2Bdata%2Bmodule"
+            },
+            "smarts_modules" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/i6FCEBF1486E44936B061D2CE248DCCF2/smarts_modules"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/objects/i6FCEBF1486E44936B061D2CE248DCCF2"
+            }
+          }
+        },
+        "id" : "i6FCEBF1486E44936B061D2CE248DCCF2",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i17701C0C8B5C4A64ABE884168FF9973E/items"
+              }
+            }
+          },
+          "id" : "i17701C0C8B5C4A64ABE884168FF9973E",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iC06CB3E847294181AA38AFB29437FCDD/items"
+              }
+            }
+          },
+          "id" : "iC06CB3E847294181AA38AFB29437FCDD",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i724413B30E824B5E8CE060957233674F/items"
+              }
+            }
+          },
+          "id" : "i724413B30E824B5E8CE060957233674F",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i2D04BF70566D4DC695AB87EF7D1DF682"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i2D04BF70566D4DC695AB87EF7D1DF682/items"
+              }
+            }
+          },
+          "id" : "i2D04BF70566D4DC695AB87EF7D1DF682",
+          "type" : "folder",
+          "defaultName" : "Education"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iFAE43C12CF904BE1AE15E271CA19FBE2"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iFAE43C12CF904BE1AE15E271CA19FBE2/items"
+              }
+            }
+          },
+          "id" : "iFAE43C12CF904BE1AE15E271CA19FBE2",
+          "type" : "folder",
+          "defaultName" : "Data"
+        } ],
+        "type" : "module",
+        "defaultName" : "Nebraska school board data module"
+      } ],
+      "name" : {
+        "en-us" : "i8AB0725B2BDC49FCBB4CB677B2EE466F"
+      }
+    } ]
+  }
+}

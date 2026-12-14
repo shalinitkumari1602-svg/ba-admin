@@ -1,0 +1,2023 @@
+{
+  "name" : "Journey to improved educational outcomes",
+  "theme" : "carbonGrey10",
+  "version" : 3700,
+  "eventGroups" : [ {
+    "id" : "model0000016bfb4e7eb8_00000000:1",
+    "widgetIds" : [ "model0000016bfb54e77a_00000003", "model0000016bfb57f9af_00000000", "model0000016bfb5c8a53_00000000", "model0000016bfb5caf99_00000000" ]
+  }, {
+    "id" : "model0000016bfb5df361_00000000:1",
+    "widgetIds" : [ "model0000016bfb5ee413_00000006", "model0000016bfb60e40f_00000004", "model0000016bfe25dbe4_00000000", "model0000016bfb5df35b_00000007" ]
+  } ],
+  "properties" : {
+    "dashboardColorSet" : "userPaletteColor",
+    "customColors" : {
+      "colors" : [ "#012749", "#9F1853", "#198038", "#F4F4F4", "#808080" ]
+    },
+    "defaultLocale" : "Default",
+    "fredIsRed" : true,
+    "responsiveLayoutPaddings" : {
+      "horizontal" : 0,
+      "vertical" : 0
+    },
+    "responsiveLayoutMargins" : {
+      "vertical" : 0,
+      "horizontal" : 0
+    },
+    "showFooter" : false
+  },
+  "drillThrough" : [ {
+    "id" : "model0000016be1c4cb9d_00000000",
+    "name" : "Enrollment Drill-Through",
+    "type" : "report",
+    "assetId" : "i095D6790AC0E429B9FE8AE0AA55D7AE5",
+    "assetSearchPath" : "/content/folder[@name='Teams']/folder[@name='8_Cognos Query']/folder[@name='Reports']/report[@name='Enrollment Drill-Through']",
+    "scope" : "connection",
+    "modelRefs" : [ "model0000016bd7441bbc_00000002" ],
+    "mappings" : [ {
+      "capabilities" : [ "discreteValue", "optional" ],
+      "modelFilterItem" : "[C].[C_TR16_data_module_copy1].[STUDENT_COURSE_GRADE_csv].[ACADEMIC_YEAR]",
+      "name" : "pSchoolYear",
+      "type" : "xsdLong"
+    } ],
+    "ownerId" : "model0000016bfb54e77a_00000003",
+    "eventGroupId" : "model0000016bfb4e7eb8_00000000:1"
+  } ],
+  "fredIsRed" : {
+    "id" : "model0000016bfb4e7eb6_00000000",
+    "colorMap" : { },
+    "saveId" : 50
+  },
+  "pageContext" : [ ],
+  "dataSources" : {
+    "version" : "1.0",
+    "sources" : [ {
+      "id" : "model0000016bd7441bbc_00000002",
+      "assetId" : "iEA460E5BF2994E4D9377856B4F4E85F3",
+      "type" : "module",
+      "name" : "Nebraska school board data module",
+      "shaping" : {
+        "shapingId" : "shaping0000016bfb28af4a_00000000",
+        "references" : { },
+        "embeddedModuleId" : "i83AFC8FAC2194C6E8C5A365066384D5B",
+        "embeddedModuleName" : "model0000016c00721ec1_00000001",
+        "embeddedModuleUpToDate" : true,
+        "moserJSON" : {
+          "version" : "12.0",
+          "container" : "C",
+          "useSpec" : [ {
+            "identifier" : "ES",
+            "type" : "module",
+            "storeID" : "iEA460E5BF2994E4D9377856B4F4E85F3",
+            "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/module[@name='Nebraska school board data module']",
+            "imports" : "*",
+            "ancestors" : [ {
+              "defaultName" : "Team Content",
+              "storeID" : ".public_folders"
+            }, {
+              "defaultName" : "Samples",
+              "storeID" : "iB8FBC3C779E745BD9C7BD83C2EAE8B6B"
+            }, {
+              "defaultName" : "By industry",
+              "storeID" : "iC3F61DE3170144D3B0CD1A594D374922"
+            }, {
+              "defaultName" : "Education",
+              "storeID" : "iA1DC6BEE415C4BA6AB99C4D35C92E96C"
+            }, {
+              "defaultName" : "Data",
+              "storeID" : "iFF04C0F32D16441FB9D9B6CA18E06AC4"
+            } ]
+          } ],
+          "expressionLocale" : "en-us",
+          "querySubject" : [ {
+            "ref" : [ "ES.STG_SIH_CLASS_ROSTER_csv" ],
+            "instanceType" : "reference",
+            "item" : [ {
+              "folder" : {
+                "identifier" : "New_folder",
+                "label" : "Measures",
+                "propertyOverride" : [ "label" ],
+                "idForExpression" : "New_folder",
+                "property" : [ {
+                  "name" : "_path",
+                  "value" : "9"
+                } ]
+              }
+            } ],
+            "classifier" : "querySubject",
+            "identifier" : "STG_SIH_CLASS_ROSTER_csv"
+          } ],
+          "dataRetrievalMode" : "liveConnection",
+          "identifier" : "C_TR16_data_module_copy1",
+          "label" : "model0000016c00721ec1_00000001"
+        }
+      }
+    }, {
+      "id" : "model0000016be1cbbefe_00000001",
+      "assetId" : "i91B25AA77CA148B7AD89B92750562676",
+      "type" : "module",
+      "name" : "Technology inventory data module",
+      "shaping" : {
+        "references" : { },
+        "embeddedModuleUpToDate" : false
+      }
+    } ]
+  },
+  "timeline" : {
+    "id" : "timeline_31cd900e-0863-4d2d-9c59-cc3779cd706f",
+    "episodes" : [ {
+      "id" : "model0000016bfb514b36_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb514b39_00000000",
+        "timer" : 0,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb514b39_00000001",
+        "timer" : 5000,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb521e32_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb521e33_00000000",
+        "timer" : 0,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb521e33_00000001",
+        "timer" : 5000,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb53df39_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb53df3e_00000000",
+        "timer" : 0,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb53df3e_00000001",
+        "timer" : 6150,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb54e77a_00000003",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb54e77e_00000000",
+        "timer" : 1000,
+        "action" : "slideInTop"
+      }, {
+        "id" : "model0000016bfb54e77e_00000001",
+        "timer" : 6150,
+        "action" : "slideOutBottom"
+      } ]
+    }, {
+      "id" : "model0000016bfb57e11f_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb57e124_00000000",
+        "timer" : 6150,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb57e124_00000001",
+        "timer" : 18000,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb57f9af_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb57f9b2_00000000",
+        "timer" : 6150,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb57f9b2_00000001",
+        "timer" : 18000,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb5c8a53_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb5c8a58_00000000",
+        "timer" : 10000,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb5c8a58_00000001",
+        "timer" : 18000,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb5caf99_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb5caf9b_00000000",
+        "timer" : 10000,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb5caf9b_00000001",
+        "timer" : 18000,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb5df356_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb5df389_00000000",
+        "timer" : 0,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb5df389_00000001",
+        "timer" : 7500,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb5ee413_00000006",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb5ee416_00000000",
+        "timer" : 1000,
+        "action" : "slideInTop"
+      }, {
+        "id" : "model0000016bfb5ee416_00000001",
+        "timer" : 7500,
+        "action" : "slideOutBottom"
+      } ]
+    }, {
+      "id" : "model0000016bfb5df35a_00000005",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb5df38a_00000002",
+        "timer" : 7500,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb5df38a_00000003",
+        "timer" : 20000,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb60e40f_00000004",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb60e417_00000000",
+        "timer" : 8800,
+        "action" : "slideInBottom"
+      }, {
+        "id" : "model0000016bfb60e418_00000000",
+        "timer" : 20000,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb5df35b_00000007",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb5df38a_00000008",
+        "timer" : 10000,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb5df38a_00000009",
+        "timer" : 12150,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfb643234_00000002",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfb643251_00000004",
+        "timer" : 900,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfb643251_00000005",
+        "timer" : 5000.000000000001,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016bfe25dbe4_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016bfe25dc2b_00000000",
+        "timer" : 2900.0000000000005,
+        "action" : "show"
+      }, {
+        "id" : "model0000016bfe25dc2b_00000001",
+        "timer" : 4200,
+        "action" : "hide"
+      } ]
+    }, {
+      "id" : "model0000016c000e8c61_00000000",
+      "type" : "widget",
+      "acts" : [ {
+        "id" : "model0000016c000e8c62_00000000",
+        "timer" : 0,
+        "action" : "show"
+      }, {
+        "id" : "model0000016c000e8c62_00000001",
+        "timer" : 5000,
+        "action" : "hide"
+      } ]
+    } ],
+    "playThrough" : true,
+    "refreshData" : true
+  },
+  "layout" : {
+    "id" : "model0000016bfb4e7eb7_00000000",
+    "css" : " fill-customColorF4F4F4",
+    "style" : {
+      "height" : "100%"
+    },
+    "type" : "slideshow",
+    "fillColor" : "customColorF4F4F4",
+    "pageSize" : {
+      "width" : 1280,
+      "height" : 720
+    },
+    "layoutPositioning" : "relative",
+    "transition" : "animatedPath",
+    "items" : [ {
+      "id" : "model0000016bfb4f3817_00000000",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Introduction"
+        }
+      },
+      "templateName" : "Template1",
+      "clones" : 1,
+      "items" : [ {
+        "id" : "model0000016bfb4f3818_00000000",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model0000016bfb4f3818_00000001",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model0000016bfb514b36_00000000",
+          "style" : {
+            "height" : "9.973770209838321%",
+            "width" : "100.38699690402477%",
+            "top" : "10.147918816649467%",
+            "left" : "-0.19349845201238391%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfb514b36_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-grayShade1\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016bfb514b36_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 82px;\" data-inner-margins=\"10px 10px 10px 10px\"><p style=\"text-align: center;\">Cognos Analytics for <span class=\"customColor012749\"><b>Education</b></span></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Cognos Analytics for Education"
+                }
+              },
+              "borderRadius" : 5,
+              "fillColor" : "grayShade1"
+            }
+          }
+        }, {
+          "id" : "model0000016bfb521e32_00000000",
+          "style" : {
+            "height" : "13.086150490730644%",
+            "width" : "59.296619411123224%",
+            "top" : "30.53435114503817%",
+            "left" : "20.856052344601963%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfb521e32_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll fill-grayShade1\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016bfb521e32_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 48px;\" data-inner-margins=\"10px 10px 10px 10px\"><p style=\"text-align: center;\">A school board journey to improved educational outcomes with IBM Cognos Analytics</p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "A school board journey to improved educational outcomes with IBM Cognos Analytics"
+                }
+              },
+              "borderRadius" : 5,
+              "fillColor" : "grayShade1"
+            }
+          }
+        } ]
+      } ]
+    }, {
+      "id" : "model0000016bfb4e7eb8_00000000",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Body 1"
+        }
+      },
+      "templateName" : "Template1",
+      "clones" : 1,
+      "items" : [ {
+        "id" : "model0000016bfb4e7eb8_00000001",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model0000016bfb4e7eb8_00000002",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model0000016bfb53df39_00000000",
+          "style" : {
+            "height" : "19.729740231984298%",
+            "width" : "99.23005464480875%",
+            "top" : "3.3029590627367926%",
+            "left" : "0.4371584699453552%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfb53df39_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"true\" id=\"model0000016bfb53df39_00000000Editable\" style=\"padding: 10px;\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 47px;\" data-inner-margins=\"10px 10px 10px 10px\"><p style=\"text-align: left;\"><span style=\"\"><span style=\"\">We started our analytics journey in the school year 2019/20 with an enrollment of 33,735 students,</span><span class=\"color11\"><span style=\"\"> <span class=\"customColor9F1853\">3.6% below target</span></span></span><span style=\"\">. Enrollment in the next school year saw </span><span class=\"customColor9F1853\" style=\"\">no significant increase</span><span style=\"\">.</span><br></span></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "We started our analytics journey in the school year 2019/20 with an enrollment of 33,735 students, 3.6% below target. Enrollment in the next school year saw no significant increase."
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model0000016bfb54e77a_00000003",
+          "style" : {
+            "top" : "25.840797373176084%",
+            "left" : "20.437158469945356%",
+            "width" : "60.84535519125683%",
+            "height" : "37.952165381103185%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 2,
+          "properties" : {
+            "datagrid.viewOption" : "projectedAggregated"
+          },
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016bfb54e77a_00000003",
+              "visId" : "com.ibm.vis.rave2bundlebar",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Enrollment\" aria-labelledby=\"model0000016be14ccd15_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model0000016bfb54e77a_00000003Title\" contenteditable=\"true\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"customColor808080\">Enrollment</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Enrollment"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000016bd7441bbc_00000002",
+                  "dataItems" : [ {
+                    "id" : "id_47663810",
+                    "itemId" : "Sheet1_1.School_Year",
+                    "itemLabel" : "School Year",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_2006460082",
+                    "itemId" : "Sheet1_1.Enrollment",
+                    "itemLabel" : "Enrollment",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id1047895259",
+                    "itemId" : "Sheet1_1.Target",
+                    "itemLabel" : "Target",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016be14ce573_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id_47663810" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_2006460082" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "target",
+                  "dataItems" : [ "id1047895259" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "target.marker.thickness",
+                "value" : 3
+              }, {
+                "id" : "target.marker.color",
+                "value" : "customColorD99845"
+              }, {
+                "id" : "defaultPaletteIndex",
+                "value" : 1
+              } ],
+              "localFilters" : [ {
+                "id" : "Sheet1_1.School_Year",
+                "columnId" : "Sheet1_1.School_Year",
+                "values" : [ {
+                  "d" : "2012-2013",
+                  "u" : "Sheet1_1.School_Year->[2012-2013]",
+                  "selected" : true
+                }, {
+                  "d" : "2013-2014",
+                  "u" : "Sheet1_1.School_Year->[2013-2014]",
+                  "selected" : true
+                }, {
+                  "d" : "2016-2017",
+                  "u" : "Sheet1_1.School_Year->[2016-2017]",
+                  "selected" : true
+                }, {
+                  "d" : "2017-2018",
+                  "u" : "Sheet1_1.School_Year->[2017-2018]",
+                  "selected" : true
+                }, {
+                  "d" : "2020-2021",
+                  "u" : "Sheet1_1.School_Year->[2020-2021]"
+                }, {
+                  "d" : "2019-2020",
+                  "u" : "Sheet1_1.School_Year->[2019-2020]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016bfb57e11f_00000000",
+          "style" : {
+            "height" : "17.635131508319915%",
+            "width" : "101.2115036231884%",
+            "top" : "0.9393451422436929%",
+            "left" : "0%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfb57e11f_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016bfb57e11f_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 35px;\" data-inner-margins=\"10px 10px 10px 10px\"><p><span style=\"\"><span class=\"rt_fontFamilyHelvNeueforIBM-Regular\" style=\"\">Things got better after we deployed our technology program in 2021! Enrollment increased to 39,726 (</span><span class=\"rt_fontFamilyHelvNeueforIBM-Regular customColor9F1853\" style=\"\">1.2% above target</span><span class=\"rt_fontFamilyHelvNeueforIBM-Regular\" style=\"\">) in school year 2021/22 and to 41,928 (</span><span class=\"rt_fontFamilyHelvNeueforIBM-Regular customColor9F1853\" style=\"\">19.8% above target</span><span class=\"rt_fontFamilyHelvNeueforIBM-Regular\" style=\"\">) in 2022/23. These promising enrollment gains encouraged us in</span></span> the summer of 2023<span style=\"\"><span class=\"rt_fontFamilyHelvNeueforIBM-Regular\" style=\"\">&nbsp;to raise our target enrollment to 42,000 students. Despite the raised target, student numbers increased by an average of </span><span class=\"rt_fontFamilyHelvNeueforIBM-Regular customColor9F1853\" style=\"\">16% above target over each of the next two years</span><span class=\"rt_fontFamilyHelvNeueforIBM-Regular\" style=\"\"> to an enrollment of 49,967 in school year 2024/25!</span></span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Things got better after we deployed our technology program in 2021! Enrollment increased to 39,726 (1.2% above target) in school year 2021/22 and to 41,928 (19.8% above target) in 2022/23. These promising enrollment gains encouraged us in the summer of 2023 to raise our target enrollment to 42,000 students. Despite the raised target, student numbers increased by an average of 16% above target over each of the next two years to an enrollment of 49,967 in school year 2024/25!"
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model0000016bfb57f9af_00000000",
+          "style" : {
+            "top" : "20.49777535992539%",
+            "left" : "8.579234972677595%",
+            "width" : "71.4327868852459%",
+            "height" : "50.017971983135475%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 2,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016bfb57f9af_00000000",
+              "visId" : "com.ibm.vis.rave2bundlebar",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle titleShown\" title=\"Enrollment\" aria-labelledby=\"model0000016be14ccd15_00000000Title\" appcues-data-id=\"widgetTitle\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div tabindex=\"-1\" style=\"position: absolute; left: -100000px; opacity: 0;\" contenteditable=\"true\"></div><div class=\"note-editable\" id=\"model0000016bfb57f9af_00000000Title\" contenteditable=\"true\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span class=\"customColor808080\">Enrollment</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Enrollment"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000016bd7441bbc_00000002",
+                  "dataItems" : [ {
+                    "id" : "id_47663810",
+                    "itemId" : "Sheet1_1.School_Year",
+                    "itemLabel" : "School Year",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_2006460082",
+                    "itemId" : "Sheet1_1.Enrollment",
+                    "itemLabel" : "Enrollment",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id1047895259",
+                    "itemId" : "Sheet1_1.Target",
+                    "itemLabel" : "Target",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016be14ce573_00000000"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id_47663810" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "values",
+                  "dataItems" : [ "id_2006460082" ],
+                  "layerId" : "data"
+                }, {
+                  "name" : "target",
+                  "dataItems" : [ "id1047895259" ],
+                  "layerId" : "data"
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "properties" : [ {
+                "id" : "widget.legend.display",
+                "value" : false
+              }, {
+                "id" : "itemAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueAxis.ticks.labels.color",
+                "value" : "rgb(106,115,115)"
+              }, {
+                "id" : "valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "target.marker.thickness",
+                "value" : 3
+              }, {
+                "id" : "target.marker.color",
+                "value" : "customColorD99845"
+              }, {
+                "id" : "defaultPaletteIndex",
+                "value" : 1
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016bfb5c8a53_00000000",
+          "style" : {
+            "height" : "29.0466105811265%",
+            "width" : "13.898579234972676%",
+            "top" : "25.16077638967145%",
+            "left" : "74.80874316939891%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfb5c8a53_00000000",
+              "type" : "shape",
+              "name" : "Education",
+              "content" : "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\"  class=\"staticContent\" height=\"100%\" width=\"100%\" preserveAspectRatio=\"none\"  viewBox=\"0 0 32 32\"><g xmlns=\"http://www.w3.org/2000/svg\" vector-effect=\"non-scaling-stroke\"><path d=\"M29.9 23c1-2.4.8-5.2.8-7.7v-3.1c-.3.1-.5.2-.7.3-3.9 1.7-7.9 3.3-11.8 5-1.5.6-3.2.7-4.8.1C9.2 15.9 5 14.3.8 12.7l-.6-.3c-.3-.3-.4-.8 0-1 .2-.2.4-.3.6-.4C5 9.4 9.3 7.8 13.5 6.2c1.5-.6 3-.6 4.5-.1 4.2 1.5 8.3 3 12.5 4.4.3.1.6.2.9.4.1.1.2.4.2.6 0 .5-.2 1-.2 1.5s-.2 1.9-.2 2.3c0 2.8-.2 4.8.8 7.6-.8.1-2.1.1-2.1.1z\" vector-effect=\"non-scaling-stroke\"/><path d=\"M5.2 16.6c0-.4.4-.7.8-.5 1.3.5 2.3.9 3.4 1.4 1.4.7 3 1.2 4.5 1.7 1.4.5 2.9.3 4.2-.2.9-.4 1.9-.9 2.8-1.2 1.4-.5 2.9-1.2 4.3-1.7.4-.1.8.1.7.5 0 1.5-.1 3.6-.2 4.7-.1.9-.9 1.5-1.7 1.9-2.2.9-4.4 1.9-6.6 2.8-1.2.5-2.7.5-3.9 0-2.1-.9-4.3-1.8-6.4-2.8-1.2-.5-1.9-1.4-2-2.7.1-.9.1-2.6.1-3.9z\" vector-effect=\"non-scaling-stroke\"/></g></svg>",
+              "fillColor" : "customColor198038",
+              "borderColor" : "transparent",
+              "visTypeLocked" : true,
+              "subType" : "shapesEducation"
+            }
+          }
+        }, {
+          "id" : "model0000016bfb5caf99_00000000",
+          "style" : {
+            "height" : "12.720083934018533%",
+            "width" : "6.865628415300547%",
+            "top" : "34.87536186830908%",
+            "left" : "66.22950819672131%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 2,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfb5caf99_00000000",
+              "type" : "shape",
+              "name" : "Left arrow",
+              "content" : "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\"  class=\"staticContent\" height=\"100%\" width=\"100%\" preserveAspectRatio=\"none\"  viewBox=\"0 0 100 100\"><path xmlns=\"http://www.w3.org/2000/svg\" vector-effect=\"non-scaling-stroke\" d=\"M0 50L40 0v30h60v40H40v30z\"/></svg>",
+              "fillColor" : "customColor198038",
+              "borderColor" : "transparent",
+              "visTypeLocked" : true,
+              "subType" : "shapesLeftArrow"
+            }
+          }
+        } ]
+      } ]
+    }, {
+      "id" : "model0000016bfb5df361_00000000",
+      "from" : "model0000016bfb4e7eb8_00000000",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Body 2"
+        }
+      },
+      "templateName" : "Template1",
+      "clones" : 0,
+      "items" : [ {
+        "id" : "model0000016bfb5df361_00000001",
+        "from" : "model0000016bfb4e7eb8_00000001",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model0000016bfb5df361_00000002",
+          "from" : "model0000016bfb4e7eb8_00000002",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model0000016bfb60e40f_00000004",
+          "style" : {
+            "top" : "19.629225736095965%",
+            "left" : "17.857142857142858%",
+            "width" : "64.895719738277%",
+            "height" : "63.782866836301956%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "properties" : {
+            "datagrid.viewOption" : "projectedAggregated"
+          },
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES", "AVERAGE", "MEANINGFUL_DIFFERENCES", "PREDICTIVE_STRENGTH" ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016bfb60e40f_00000004",
+              "visId" : "com.ibm.vis.rave2bundlecomposite",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle\" title=\"\" aria-labelledby=\"model0000016be7f0560e_00000002Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>Tech Supply Impact on Enrollment</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Tech Supply Impact on Enrollment"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000016be1cbbefe_00000001",
+                  "dataItems" : [ {
+                    "id" : "id1774497251",
+                    "itemId" : "Inventory3_csv.ENROLLMENT",
+                    "itemLabel" : "Enrollment",
+                    "selection" : [ ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_1050344821",
+                    "itemId" : "Inventory3_csv.YEAR_",
+                    "itemLabel" : "Year",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "asc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016be7f1f6e4_00000001"
+                }, {
+                  "modelRef" : "model0000016be1cbbefe_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_1257175941",
+                    "itemId" : "Inventory3_csv.TECH_SUPPLY_SCORE",
+                    "itemLabel" : "Tech Supply Score",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "modelaa113b9c-2924-4ebc-bcf4-4618f6e7fda0"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id_1050344821" ]
+                }, {
+                  "name" : "lineValue",
+                  "dataItems" : [ "id_1257175941" ]
+                }, {
+                  "name" : "columnValue",
+                  "dataItems" : [ "id1774497251" ]
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "possibleKeyDrivers" : {
+                "Inventory3_csv.TECH_SUPPLY_SCORE" : {
+                  "nonRecommendedDrivers" : [ ],
+                  "messages" : {
+                    "fpdErrors" : [ ],
+                    "fpdWarnings" : [ ]
+                  },
+                  "recommendedDrivers" : [ {
+                    "fieldIDForExpression" : "Inventory3_csv.YEAR_",
+                    "tableID" : "Inventory3_csv",
+                    "selected" : true,
+                    "fieldID" : "YEAR_"
+                  }, {
+                    "fieldIDForExpression" : "Inventory3_csv.SCHOOL",
+                    "tableID" : "Inventory3_csv",
+                    "selected" : true,
+                    "fieldID" : "SCHOOL"
+                  }, {
+                    "fieldIDForExpression" : "Inventory3_csv.ENROLLMENT",
+                    "tableID" : "Inventory3_csv",
+                    "selected" : true,
+                    "fieldID" : "ENROLLMENT"
+                  } ]
+                }
+              },
+              "properties" : [ {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "colorPalette_column_defaultIndex",
+                "value" : 1
+              }, {
+                "id" : "colorPalette_line_defaultIndex",
+                "value" : 6
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016bfb5df356_00000000",
+          "from" : "model0000016bfb53df39_00000000",
+          "style" : {
+            "height" : "19.737317608657637%",
+            "width" : "99.17103825136613%",
+            "top" : "3.2058132079504165%",
+            "left" : "0.4371584699453552%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfb5df356_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"true\" id=\"model0000016bfb5df356_00000000Editable\" style=\"padding: 10px;\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"font-size: 35px; overflow-wrap: normal;\" data-inner-margins=\"10px 10px 10px 10px\"><p style=\"text-align: left;\"><span style=\"\"><span>We can't understate the impact that increased technology adoption had on student enrollment. We used a \"Tech Supply Score\" to measure the degree of new technology that was deployed. Here is a classic \"Before picture\" that shows enrollment </span><b><i><span>before </span></i></b><span>we introduced our technology program</span><span style=\"\"> (</span></span><span style=\"\"><span class=\"customColor9F1853\">Tech Supply Score=0</span><span>)</span></span><span style=\"\"><span style=\"\">. The enrollment remained flat (</span><span class=\"customColor9F1853\" style=\"\">0.7% difference</span><span style=\"\">) for the school years 2019/20 and 2021/22. </span></span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "We can't understate the impact that increased technology adoption had on student enrollment. We used a \"Tech Supply Score\" to measure the degree of new technology that was deployed. Here is a classic \"Before picture\" that shows enrollment before we introduced our technology program (Tech Supply Score=0). The enrollment remained flat (0.7% difference) for the school years 2019/20 and 2021/22."
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model0000016bfb5df35a_00000005",
+          "from" : "model0000016bfb57e11f_00000000",
+          "style" : {
+            "height" : "15.83477433017933%",
+            "width" : "99.25901639344262%",
+            "top" : "3.1086673531640403%",
+            "left" : "0.32786885245901637%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfb5df35a_00000005",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016bfb5df35a_00000005Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"overflow-wrap: normal; font-size: 28px;\" data-inner-margins=\"10px 10px 10px 10px\"><p><span style=\"\"><span>Now for the \"</span><b><i><span>After</span></i></b><span>\" picture! In this chart, when a Tech Supply Score </span></span><span style=\"\"><span>first appears </span><span class=\"customColor9F1853\">in </span><span class=\"customColor9F1853\">2021/22</span><span>, student enrollment begins</span><span style=\"\"> to rise. As </span></span><span style=\"\"><span>the Tech Supply Score rises steadily (5.59</span><span class=\"color3\"> </span><span class=\"color11\"><span class=\"color3\">poin</span><span class=\"color3\" style=\"\">ts </span></span><span style=\"\"><span class=\"color3\">ove</span><span>r 4 years </span></span></span><span style=\"\"><span>or an average of </span><span class=\"color11\"><span class=\"customColor9F1853\">1.40 points/year</span><span class=\"color3\">)</span><span> </span></span></span><span style=\"\"><span style=\"\">the</span><span> student enr</span><span style=\"\">ollment also rises steadily </span></span><span style=\"\"><span>(15,980</span><span class=\"color3\"> </span><span class=\"color3\">students</span><span class=\"color3\"> </span><span>over 4 years, an average of </span><span class=\"customColor9F1853\">3,995 students/year</span><span>). These numbers give us a </span><b><span class=\"customColor9F1853\">predictive measure</span></b><span> for future growth: for each point that the Tech Supply score increases in a year, </span><span class=\"customColor9F1853\">we can expect additional 2,854 students to enroll</span><span>.</span></span><span style=\"\"></span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Now for the \"After\" picture! In this chart, when a Tech Supply Score first appears in 2021/22, student enrollment begins to rise. As the Tech Supply Score rises steadily (5.59 points over 4 years or an average of 1.40 points/year) the student enrollment also rises steadily (15,980 students over 4 years, an average of 3,995 students/year). These numbers give us a predictive measure for future growth: for each point that the Tech Supply score increases in a year, we can expect additional 2,854 students to enroll."
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model0000016bfb5df35b_00000007",
+          "from" : "model0000016bfb5caf99_00000000",
+          "style" : {
+            "height" : "12.689803112200027%",
+            "width" : "6.828940397350994%",
+            "top" : "19.526316812061626%",
+            "left" : "70.5464480874317%",
+            "-webkit-transform" : "rotate( 270deg )",
+            "transform" : "rotate( 270deg )"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 1,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfb5df35b_00000007",
+              "type" : "shape",
+              "name" : "Left arrow",
+              "content" : "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\"  class=\"staticContent\" height=\"100%\" width=\"100%\" preserveAspectRatio=\"none\"  viewBox=\"0 0 100 100\"><path xmlns=\"http://www.w3.org/2000/svg\" vector-effect=\"non-scaling-stroke\" d=\"M0 50L40 0v30h60v40H40v30z\"/></svg>",
+              "fillColor" : "customColor198038",
+              "borderColor" : "transparent",
+              "visTypeLocked" : true,
+              "subType" : "shapesLeftArrow"
+            }
+          }
+        }, {
+          "id" : "model0000016bfb5ee413_00000006",
+          "style" : {
+            "top" : "23.995026132234933%",
+            "left" : "14.918032786885245%",
+            "width" : "71.49781420765028%",
+            "height" : "46.247449921311855%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "properties" : {
+            "datagrid.viewOption" : "projectedAggregated"
+          },
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : true,
+                  "supportsCategoryExtraction" : true,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "SmartAnnotations" : {
+              "selectedAnnotations" : [ "AVERAGE", "MEANINGFUL_DIFFERENCES", "AVERAGE", "MEANINGFUL_DIFFERENCES", "PREDICTIVE_STRENGTH" ]
+            },
+            "Models_internal" : {
+              "type" : "live",
+              "id" : "model0000016bfb5ee413_00000006",
+              "visId" : "com.ibm.vis.rave2bundlecomposite",
+              "titleHtml" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"widgetTitle\" title=\"\" aria-labelledby=\"model0000016be7f0560e_00000002Title\"><div class=\"textArea\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\" style=\"display: none;\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\"><p><span>Tech Supply Impact on Enrollment</span></p></span></div></div></div></div></div>"
+                }
+              },
+              "titleMode" : "customTitle",
+              "responsiveTitle" : false,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Tech Supply Impact on Enrollment"
+                }
+              },
+              "data" : {
+                "dataViews" : [ {
+                  "modelRef" : "model0000016be1cbbefe_00000001",
+                  "dataItems" : [ {
+                    "id" : "id1774497251",
+                    "itemId" : "Inventory3_csv.ENROLLMENT",
+                    "itemLabel" : "Enrollment",
+                    "selection" : [ ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  }, {
+                    "id" : "id_1050344821",
+                    "itemId" : "Inventory3_csv.YEAR_",
+                    "itemLabel" : "Year",
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "asc",
+                        "priority" : 0,
+                        "by" : "caption",
+                        "custom" : { }
+                      }
+                    } ],
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "model0000016be7f1f6e4_00000001"
+                }, {
+                  "modelRef" : "model0000016be1cbbefe_00000001",
+                  "dataItems" : [ {
+                    "id" : "id_1257175941",
+                    "itemId" : "Inventory3_csv.TECH_SUPPLY_SCORE",
+                    "itemLabel" : "Tech Supply Score",
+                    "navigationPathId" : null,
+                    "union" : { }
+                  } ],
+                  "id" : "modeld0754e3b-d754-489d-935b-a142fb8f8e3e"
+                } ]
+              },
+              "visTypeLocked" : true,
+              "slotmapping" : {
+                "slots" : [ {
+                  "name" : "categories",
+                  "dataItems" : [ "id_1050344821" ]
+                }, {
+                  "name" : "lineValue",
+                  "dataItems" : [ "id_1257175941" ],
+                  "dataItemSettings" : [ ]
+                }, {
+                  "name" : "columnValue",
+                  "dataItems" : [ "id1774497251" ]
+                } ],
+                "multiMeasureGroups" : { }
+              },
+              "possibleKeyDrivers" : {
+                "Inventory3_csv.TECH_SUPPLY_SCORE" : {
+                  "nonRecommendedDrivers" : [ ],
+                  "messages" : {
+                    "fpdErrors" : [ ],
+                    "fpdWarnings" : [ ]
+                  },
+                  "recommendedDrivers" : [ {
+                    "fieldIDForExpression" : "Inventory3_csv.YEAR_",
+                    "tableID" : "Inventory3_csv",
+                    "selected" : true,
+                    "fieldID" : "YEAR_"
+                  }, {
+                    "fieldIDForExpression" : "Inventory3_csv.SCHOOL",
+                    "tableID" : "Inventory3_csv",
+                    "selected" : true,
+                    "fieldID" : "SCHOOL"
+                  }, {
+                    "fieldIDForExpression" : "Inventory3_csv.ENROLLMENT",
+                    "tableID" : "Inventory3_csv",
+                    "selected" : true,
+                    "fieldID" : "ENROLLMENT"
+                  } ]
+                }
+              },
+              "localFilters" : [ {
+                "id" : "Inventory3_csv.YEAR_",
+                "columnId" : "Inventory3_csv.YEAR_",
+                "values" : [ {
+                  "d" : "2012-2013",
+                  "u" : "Inventory3_csv.YEAR_->[2012-2013]"
+                }, {
+                  "d" : "2013-2014",
+                  "u" : "Inventory3_csv.YEAR_->[2013-2014]"
+                }, {
+                  "d" : "2016-2017",
+                  "u" : "Inventory3_csv.YEAR_->[2016-2017]"
+                }, {
+                  "d" : "2017-2018",
+                  "u" : "Inventory3_csv.YEAR_->[2017-2018]"
+                }, {
+                  "d" : "2019-2020",
+                  "u" : "Inventory3_csv.YEAR_->[2019-2020]"
+                }, {
+                  "d" : "2020-2021",
+                  "u" : "Inventory3_csv.YEAR_->[2020-2021]"
+                } ],
+                "excludedValues" : [ ],
+                "operator" : "in",
+                "type" : null
+              } ],
+              "properties" : [ {
+                "id" : "column.valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "lineWithPoints.valueLabels.visible",
+                "value" : true
+              }, {
+                "id" : "contrast.label.color",
+                "value" : false
+              }, {
+                "id" : "colorPalette_column_defaultIndex",
+                "value" : 1
+              }, {
+                "id" : "colorPalette_line_defaultIndex",
+                "value" : 6
+              } ],
+              "savedPrompts" : null
+            }
+          }
+        }, {
+          "id" : "model0000016bfe25dbe4_00000000",
+          "from" : "model0000016bfb5df35b_00000007",
+          "style" : {
+            "height" : "12.706386368493654%",
+            "width" : "6.849398907103825%",
+            "top" : "56.63603334045736%",
+            "left" : "69.2896174863388%",
+            "-webkit-transform" : "rotate( 0deg )",
+            "transform" : "rotate( 0deg )"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "clones" : 0,
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfe25dbe4_00000000",
+              "type" : "shape",
+              "name" : "Left arrow",
+              "content" : "<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\"  class=\"staticContent\" height=\"100%\" width=\"100%\" preserveAspectRatio=\"none\"  viewBox=\"0 0 100 100\"><path xmlns=\"http://www.w3.org/2000/svg\" vector-effect=\"non-scaling-stroke\" d=\"M0 50L40 0v30h60v40H40v30z\"/></svg>",
+              "fillColor" : "customColor198038",
+              "borderColor" : "transparent",
+              "visTypeLocked" : true,
+              "subType" : "shapesLeftArrow"
+            }
+          }
+        } ]
+      } ]
+    }, {
+      "id" : "model0000016bfb643236_00000000",
+      "from" : "model0000016bfb4f3817_00000000",
+      "type" : "container",
+      "title" : {
+        "translationTable" : {
+          "Default" : "Conclusion"
+        }
+      },
+      "templateName" : "Template1",
+      "clones" : 0,
+      "items" : [ {
+        "id" : "model0000016bfb643237_00000000",
+        "from" : "model0000016bfb4f3818_00000000",
+        "css" : "templateBox aspectRatio_default",
+        "type" : "genericPage",
+        "layoutPositioning" : "relative",
+        "items" : [ {
+          "id" : "model0000016bfb643237_00000001",
+          "from" : "model0000016bfb4f3818_00000001",
+          "style" : {
+            "top" : "0%",
+            "left" : "0%",
+            "right" : "0%",
+            "bottom" : "0%"
+          },
+          "type" : "templateIndicator"
+        }, {
+          "id" : "model0000016bfb643234_00000002",
+          "from" : "model0000016bfb521e32_00000000",
+          "style" : {
+            "height" : "13.085976918947933%",
+            "width" : "59.29574275362319%",
+            "top" : "16.505636070853463%",
+            "left" : "19.39915458937198%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016bfb643234_00000002",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016bfb643234_00000002Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"font-size: 34px; overflow-wrap: normal;\"><p style=\"text-align: center;\"><span class=\"rt_fontFamilyHelvNeueforIBM-Bold\"><span class=\"customColor012749\"><b>Enrollment</b></span> is one</span><span class=\"rt_fontFamilyHelvNeueforIBM-Regular\">﻿</span><span class=\"rt_fontFamilyHelvNeueforIBM-Regular\"> of the KPIs that demonstrates a significant positive impact of technology implementation on the school board educational outcomes.</span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Enrollment is one﻿ of the KPIs that demonstrates a significant positive impact of technology implementation on the school board educational outcomes."
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        }, {
+          "id" : "model0000016c000e8c61_00000000",
+          "style" : {
+            "height" : "11.629306162057254%",
+            "width" : "27.5%",
+            "top" : "3.881610868510432%",
+            "left" : "33.29694323144105%"
+          },
+          "type" : "widget",
+          "relatedLayouts" : "",
+          "features" : {
+            "SelectionRouter" : {
+              "routerPlugins" : {
+                "RouteToParameter" : {
+                  "supportsUseCodes" : false,
+                  "supportsCategoryExtraction" : false,
+                  "parameterValueOrList" : null,
+                  "useCodes" : false,
+                  "singleValue" : false,
+                  "categoryToExtract" : null,
+                  "isEnabled" : true
+                }
+              },
+              "pluginUpgrader" : {
+                "extId" : "_"
+              }
+            },
+            "Models_internal" : {
+              "id" : "model0000016c000e8c61_00000000",
+              "type" : "text",
+              "content" : {
+                "translationTable" : {
+                  "Default" : "<div class=\"staticContent textFillNoScroll\" style=\"border-radius: 5px;\" dir=\"auto\"><div class=\"summernote\" style=\"display: none;\"></div><div class=\"note-editor\"><div class=\"note-dropzone\">  <div class=\"note-dropzone-message\"></div></div><div class=\"note-editing-area\"><div class=\"note-handle\"><div class=\"note-control-selection\"><div class=\"note-control-selection-bg\"></div><div class=\"note-control-holder note-control-nw\"></div><div class=\"note-control-holder note-control-ne\"></div><div class=\"note-control-holder note-control-sw\"></div><div class=\"note-control-sizing note-control-se\"></div><div class=\"note-control-selection-info\"></div></div></div><div class=\"note-editable\" contenteditable=\"false\" id=\"model0000016c000e8c61_00000000Editable\"><span class=\"textFitted responsiveColor responsiveFontSize responsiveFontFamilyHelvetica\" style=\"font-size: 95px; overflow-wrap: normal;\"><p style=\"text-align: center;\"><span>Conclusion</span><span>﻿</span><br></p></span></div></div></div></div>"
+                }
+              },
+              "isResponsive" : true,
+              "placeholder" : {
+                "showIcon" : false,
+                "text" : "Enter your text here"
+              },
+              "visTypeLocked" : true,
+              "name" : {
+                "translationTable" : {
+                  "Default" : "Conclusion"
+                }
+              },
+              "borderRadius" : 5
+            }
+          }
+        } ]
+      } ]
+    } ]
+  },
+  "features" : {
+    "DataSources" : [ {
+      "id" : "model0000016bd7441bbc_00000002",
+      "assetId" : "iEA460E5BF2994E4D9377856B4F4E85F3",
+      "type" : "module",
+      "name" : "Nebraska school board data module",
+      "shaping" : {
+        "shapingId" : "shaping0000016bfb28af4a_00000000",
+        "references" : { },
+        "embeddedModuleId" : "i83AFC8FAC2194C6E8C5A365066384D5B",
+        "embeddedModuleName" : "model0000016c00721ec1_00000001",
+        "embeddedModuleUpToDate" : true,
+        "moserJSON" : {
+          "version" : "12.0",
+          "container" : "C",
+          "useSpec" : [ {
+            "identifier" : "ES",
+            "type" : "module",
+            "storeID" : "iEA460E5BF2994E4D9377856B4F4E85F3",
+            "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/module[@name='Nebraska school board data module']",
+            "imports" : "*",
+            "ancestors" : [ {
+              "defaultName" : "Team Content",
+              "storeID" : ".public_folders"
+            }, {
+              "defaultName" : "Samples",
+              "storeID" : "iB8FBC3C779E745BD9C7BD83C2EAE8B6B"
+            }, {
+              "defaultName" : "By industry",
+              "storeID" : "iC3F61DE3170144D3B0CD1A594D374922"
+            }, {
+              "defaultName" : "Education",
+              "storeID" : "iA1DC6BEE415C4BA6AB99C4D35C92E96C"
+            }, {
+              "defaultName" : "Data",
+              "storeID" : "iFF04C0F32D16441FB9D9B6CA18E06AC4"
+            } ]
+          } ],
+          "expressionLocale" : "en-us",
+          "querySubject" : [ {
+            "ref" : [ "ES.STG_SIH_CLASS_ROSTER_csv" ],
+            "instanceType" : "reference",
+            "item" : [ {
+              "folder" : {
+                "identifier" : "New_folder",
+                "label" : "Measures",
+                "propertyOverride" : [ "label" ],
+                "idForExpression" : "New_folder",
+                "property" : [ {
+                  "name" : "_path",
+                  "value" : "9"
+                } ]
+              }
+            } ],
+            "classifier" : "querySubject",
+            "identifier" : "STG_SIH_CLASS_ROSTER_csv"
+          } ],
+          "dataRetrievalMode" : "liveConnection",
+          "identifier" : "C_TR16_data_module_copy1",
+          "label" : "model0000016c00721ec1_00000001"
+        }
+      }
+    }, {
+      "id" : "model0000016be1cbbefe_00000001",
+      "assetId" : "i91B25AA77CA148B7AD89B92750562676",
+      "type" : "module",
+      "name" : "Technology inventory data module",
+      "shaping" : {
+        "references" : { },
+        "embeddedModuleUpToDate" : false
+      }
+    } ],
+    "MetadataLoader" : {
+      "metadataSubsetIds" : {
+        "model0000016bd7441bbc_00000002" : [ "Sheet1_1.School_Year", "Sheet1_1.Enrollment", "Sheet1_1.Target" ],
+        "model0000016be1cbbefe_00000001" : [ "Inventory3_csv.ENROLLMENT", "Inventory3_csv.YEAR_", "Inventory3_csv.TECH_SUPPLY_SCORE" ]
+      }
+    },
+    "ContentStoreReferences" : [ {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/module[@name='Nebraska school board data module']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FEducation%2FData%2FNebraska%2Bschool%2Bboard%2Bdata%2Bmodule"
+            },
+            "smarts_modules" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/iEA460E5BF2994E4D9377856B4F4E85F3/smarts_modules"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/objects/iEA460E5BF2994E4D9377856B4F4E85F3"
+            }
+          }
+        },
+        "id" : "iEA460E5BF2994E4D9377856B4F4E85F3",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/i887934380341429DB98E3BD08C900584"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i887934380341429DB98E3BD08C900584/items"
+              }
+            }
+          },
+          "id" : "i887934380341429DB98E3BD08C900584",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iECF92F702CCC497BB2F2EF36FF7808B3"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iECF92F702CCC497BB2F2EF36FF7808B3/items"
+              }
+            }
+          },
+          "id" : "iECF92F702CCC497BB2F2EF36FF7808B3",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iEDEC05E139274291B5F321EF067D35AB"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iEDEC05E139274291B5F321EF067D35AB/items"
+              }
+            }
+          },
+          "id" : "iEDEC05E139274291B5F321EF067D35AB",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i8CA08FD305C54A0282B2F88E9A637BF5"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i8CA08FD305C54A0282B2F88E9A637BF5/items"
+              }
+            }
+          },
+          "id" : "i8CA08FD305C54A0282B2F88E9A637BF5",
+          "type" : "folder",
+          "defaultName" : "Education"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iC3C60565CBAD4749AED9467856B132AF"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iC3C60565CBAD4749AED9467856B132AF/items"
+              }
+            }
+          },
+          "id" : "iC3C60565CBAD4749AED9467856B132AF",
+          "type" : "folder",
+          "defaultName" : "Data"
+        } ],
+        "type" : "module",
+        "defaultName" : "Nebraska school board data module"
+      } ],
+      "name" : {
+        "en-us" : "i988F744361CB460C8F4D6B37EEDB4503"
+      }
+    }, {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Stories']/exploration[@name='Journey to improved educational outcomes']/module[@name='model0000016c00721ec1_00000001']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FEducation%2FStories%2FJourney%2Bto%2Bimproved%2Beducational%2Boutcomes%2Fmodel0000016c00721ec1_00000001"
+            },
+            "smarts_modules" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/i83AFC8FAC2194C6E8C5A365066384D5B/smarts_modules"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/objects/i83AFC8FAC2194C6E8C5A365066384D5B"
+            }
+          }
+        },
+        "id" : "i83AFC8FAC2194C6E8C5A365066384D5B",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/i887934380341429DB98E3BD08C900584"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i887934380341429DB98E3BD08C900584/items"
+              }
+            }
+          },
+          "id" : "i887934380341429DB98E3BD08C900584",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iECF92F702CCC497BB2F2EF36FF7808B3"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iECF92F702CCC497BB2F2EF36FF7808B3/items"
+              }
+            }
+          },
+          "id" : "iECF92F702CCC497BB2F2EF36FF7808B3",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iEDEC05E139274291B5F321EF067D35AB"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iEDEC05E139274291B5F321EF067D35AB/items"
+              }
+            }
+          },
+          "id" : "iEDEC05E139274291B5F321EF067D35AB",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i8CA08FD305C54A0282B2F88E9A637BF5"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i8CA08FD305C54A0282B2F88E9A637BF5/items"
+              }
+            }
+          },
+          "id" : "i8CA08FD305C54A0282B2F88E9A637BF5",
+          "type" : "folder",
+          "defaultName" : "Education"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iAE9B7D0B698D40C887C40A984A1EA630"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iAE9B7D0B698D40C887C40A984A1EA630/items"
+              }
+            }
+          },
+          "id" : "iAE9B7D0B698D40C887C40A984A1EA630",
+          "type" : "folder",
+          "defaultName" : "Stories"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.exploration+json",
+                "url" : "/bi/v1/objects/i28CF047669B845E79C2CD77F97F81F26"
+              }
+            }
+          },
+          "id" : "i28CF047669B845E79C2CD77F97F81F26",
+          "type" : "exploration",
+          "defaultName" : "Journey to improved educational outcomes"
+        } ],
+        "type" : "module",
+        "defaultName" : "model0000016c00721ec1_00000001"
+      } ],
+      "name" : {
+        "en-us" : "i234D27DEABD34285842D3840C8A96E55"
+      }
+    }, {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/module[@name='Technology inventory data module']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FEducation%2FData%2FTechnology%2Binventory%2Bdata%2Bmodule"
+            },
+            "smarts_modules" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/i91B25AA77CA148B7AD89B92750562676/smarts_modules"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/objects/i91B25AA77CA148B7AD89B92750562676"
+            }
+          }
+        },
+        "id" : "i91B25AA77CA148B7AD89B92750562676",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/i887934380341429DB98E3BD08C900584"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i887934380341429DB98E3BD08C900584/items"
+              }
+            }
+          },
+          "id" : "i887934380341429DB98E3BD08C900584",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iECF92F702CCC497BB2F2EF36FF7808B3"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iECF92F702CCC497BB2F2EF36FF7808B3/items"
+              }
+            }
+          },
+          "id" : "iECF92F702CCC497BB2F2EF36FF7808B3",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iEDEC05E139274291B5F321EF067D35AB"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iEDEC05E139274291B5F321EF067D35AB/items"
+              }
+            }
+          },
+          "id" : "iEDEC05E139274291B5F321EF067D35AB",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i8CA08FD305C54A0282B2F88E9A637BF5"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i8CA08FD305C54A0282B2F88E9A637BF5/items"
+              }
+            }
+          },
+          "id" : "i8CA08FD305C54A0282B2F88E9A637BF5",
+          "type" : "folder",
+          "defaultName" : "Education"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iC3C60565CBAD4749AED9467856B132AF"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iC3C60565CBAD4749AED9467856B132AF/items"
+              }
+            }
+          },
+          "id" : "iC3C60565CBAD4749AED9467856B132AF",
+          "type" : "folder",
+          "defaultName" : "Data"
+        } ],
+        "type" : "module",
+        "defaultName" : "Technology inventory data module"
+      } ],
+      "name" : {
+        "en-us" : "iE6F2AE05B11A44A1A3D10FDE3A9D6600"
+      }
+    }, {
+      "objects" : null,
+      "name" : {
+        "en-us" : "i095D6790AC0E429B9FE8AE0AA55D7AE5"
+      }
+    } ],
+    "Parameters" : {
+      "params" : { }
+    },
+    "LayoutSets" : {
+      "layoutSetList" : [ ],
+      "activeLayoutSets" : { }
+    },
+    "Bookmarks" : {
+      "bookmarkList" : [ ],
+      "activeBookmarks" : { }
+    },
+    "LocalDataStore" : {
+      "cacheTableRowLimit" : 300000,
+      "cacheTableOverallSizeLimit" : 100000000,
+      "dataStoreDefinitions" : [ ],
+      "tableInstanceCounter" : 1
+    }
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "container" : "C",
+  "identifier" : "C_Inventory2",
+  "propertyOverride" : [ "identifier", "label", "refActiveParameterValueSet" ],
+  "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
+  "expressionLocale" : "en-us",
+  "label" : "Technology inventory data module",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M1",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='ED_Technology_Type.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i5D2A8B1D82E046589152AE794DA6339E",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M3",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Education']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='ED_Technology_Supply_Score.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i1AAD9A0EFC704002BCA842BD952A48FF",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i1F29773988D74B06835DBED4C743004D",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iC84056CCA5BE4E60A23D40B174CF26DD",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i1DA9538781EA47CC8009A0F137DF754F",
+      "defaultName" : "Education"
+    }, {
+      "storeID" : "i0A1D6738191C43EBAFE75D17B5964F9E",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i7D50A8C3100E4B43968B9F31C13D2012",
+      "defaultName" : "Source files"
+    } ]
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "RESERVED_DefaultParameterValueSet",
+    "propertyOverride" : [ "NEW" ]
+  }, {
+    "identifier" : "_default",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "Inventory2_csv",
+    "ref" : [ "M1.Inventory2_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Year_",
+        "propertyOverride" : [ "NEW", "usage", "regularAggregate" ],
+        "expression" : "Year_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_taxonomy",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cNone",
+          "class" : "cNone"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Students",
+        "propertyOverride" : [ "format", "property._MUI_format", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Students",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "true"
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Students"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Online_Enrollment",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Online_Enrollment",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Online enrollment"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Ipads",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Ipads",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Tablets"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Desktops",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Desktops",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Desktop computers"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Laptops",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Laptops",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Laptop computers"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "LCD_Projectors",
+        "propertyOverride" : [ "label" ],
+        "expression" : "LCD_Projectors",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "LCD projectors"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Interactive_Whiteboards",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Interactive_Whiteboards",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Interactive whiteboards"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Videos",
+        "expression" : "Videos",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Videos"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_Blogs",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "School_Blogs",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School blogs"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_Wikis",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "School_Wikis",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School wikis"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "School_email",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "School_email",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School emails"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Database_sql",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Database_sql",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Database software"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Photoshop",
+        "propertyOverride" : [ "label" ],
+        "expression" : "Photoshop",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Graphics software"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PowerPoint_Keynote",
+        "propertyOverride" : [ "label" ],
+        "expression" : "PowerPoint_Keynote",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Presentation software"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":333.72332507665,\"y\":203.9607331739946}"
+    } ],
+    "label" : "Tech Supply to School"
+  }, {
+    "identifier" : "Inventory3_csv",
+    "ref" : [ "M3.Inventory3_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "SCHOOL",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "SCHOOL",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "School"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "YEAR_",
+        "propertyOverride" : [ "label", "property._MUI_propertySetByUser_taxonomy", "taxonomy", "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_regularAggregate" ],
+        "expression" : "YEAR_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_taxonomy",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cNone",
+          "class" : "cNone"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ENROLLMENT",
+        "propertyOverride" : [ "label" ],
+        "expression" : "ENROLLMENT",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Enrollment"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "TECH_SUPPLY_SCORE",
+        "propertyOverride" : [ "label" ],
+        "expression" : "TECH_SUPPLY_SCORE",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Tech Supply Score"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":34.27667492334996,\"y\":335.0392668260054}"
+    } ],
+    "label" : "Tech Supply Score"
+  } ],
+  "lastModified" : "2024-08-28T15:04:08.088Z",
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "ref" : "Inventory3_csv"
+    }, {
+      "ref" : "Inventory2_csv"
+    } ]
+  } ]
+}
