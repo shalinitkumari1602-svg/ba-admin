@@ -1,0 +1,3363 @@
+{
+  "container" : "C",
+  "identifier" : "C_Data_Module_PA",
+  "propertyOverride" : [ "refActiveParameterValueSet", "identifier", "label", "property._MUI_diagramZoomAndPan", "property._MUI_diagramZoomControlPosition" ],
+  "refActiveParameterValueSet" : "_default",
+  "expressionLocale" : "en-us",
+  "label" : "Finance Data Module",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M1",
+    "searchPath" : "CAMID(\"LDAP:u:uid=hmiller,ou=people\")/folder[@name='My Folders']/folder[@name='PA Extracted data - Financial Report']/uploadedFile[@name='Account.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iD51867F0AA6D432282A6FFD8EA02C120",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "iECF92F702CCC497BB2F2EF36FF7808B3",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iEDEC05E139274291B5F321EF067D35AB",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i34EAAB40A87E462690FAD686CEFCD877",
+      "defaultName" : "Finance"
+    }, {
+      "storeID" : "iF6386CDB754449D3B4ED094A796F08A0",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i23E659CC1C8F461993ED4DA33744572A",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M2",
+    "searchPath" : "CAMID(\"LDAP:u:uid=hmiller,ou=people\")/folder[@name='My Folders']/folder[@name='PA Extracted data - Financial Report']/uploadedFile[@name='Currency Calc.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i7006C6D4F8894E6994D7F9843F090964",
+    "ancestors" : [ {
+      "storeID" : ".my_folders",
+      "defaultName" : "My Folders"
+    }, {
+      "storeID" : "iF71D3E3DE1CA4866A5DC8380032610E8",
+      "defaultName" : "PA Extracted data - Financial Report"
+    } ]
+  }, {
+    "identifier" : "M3",
+    "searchPath" : "CAMID(\"LDAP:u:uid=hmiller,ou=people\")/folder[@name='My Folders']/folder[@name='PA Extracted data - Financial Report']/uploadedFile[@name='Income Statement.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i5625B994779348E6BBFA1BF6927C21F2",
+    "ancestors" : [ {
+      "storeID" : ".my_folders",
+      "defaultName" : "My Folders"
+    }, {
+      "storeID" : "iF71D3E3DE1CA4866A5DC8380032610E8",
+      "defaultName" : "PA Extracted data - Financial Report"
+    }, {
+      "storeID" : "iEEF6F428B09F4EF4B8F32E028B92F87C",
+      "defaultName" : "Not important"
+    } ]
+  }, {
+    "identifier" : "M4",
+    "searchPath" : "CAMID(\"LDAP:u:uid=hmiller,ou=people\")/folder[@name='My Folders']/folder[@name='PA Extracted data - Financial Report']/uploadedFile[@name='Month.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i1D705A8FFF8545CCAEFF9198F10A51AE",
+    "ancestors" : [ {
+      "storeID" : ".my_folders",
+      "defaultName" : "My Folders"
+    }, {
+      "storeID" : "iF71D3E3DE1CA4866A5DC8380032610E8",
+      "defaultName" : "PA Extracted data - Financial Report"
+    }, {
+      "storeID" : "iEEF6F428B09F4EF4B8F32E028B92F87C",
+      "defaultName" : "Not important"
+    } ]
+  }, {
+    "identifier" : "M5",
+    "searchPath" : "CAMID(\"LDAP:u:uid=hmiller,ou=people\")/folder[@name='My Folders']/folder[@name='PA Extracted data - Financial Report']/uploadedFile[@name='organization.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iE20E5EC3F26149C9837C93E292FAE2CA",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "iECF92F702CCC497BB2F2EF36FF7808B3",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iEDEC05E139274291B5F321EF067D35AB",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i34EAAB40A87E462690FAD686CEFCD877",
+      "defaultName" : "Finance"
+    }, {
+      "storeID" : "iF6386CDB754449D3B4ED094A796F08A0",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i23E659CC1C8F461993ED4DA33744572A",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M6",
+    "searchPath" : "CAMID(\"LDAP:u:uid=hmiller,ou=people\")/folder[@name='My Folders']/folder[@name='PA Extracted data - Financial Report']/uploadedFile[@name='Version.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iACC3F57648034A8EA7932B17382EBBE5",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "iECF92F702CCC497BB2F2EF36FF7808B3",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iEDEC05E139274291B5F321EF067D35AB",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i34EAAB40A87E462690FAD686CEFCD877",
+      "defaultName" : "Finance"
+    }, {
+      "storeID" : "iF6386CDB754449D3B4ED094A796F08A0",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i23E659CC1C8F461993ED4DA33744572A",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M7",
+    "searchPath" : "CAMID(\"LDAP:u:uid=hmiller,ou=people\")/folder[@name='My Folders']/folder[@name='PA Extracted data - Financial Report']/uploadedFile[@name='Year.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i0DE300627C124BF49B386BC9B546FC4E",
+    "ancestors" : [ {
+      "storeID" : ".my_folders",
+      "defaultName" : "My Folders"
+    }, {
+      "storeID" : "iF71D3E3DE1CA4866A5DC8380032610E8",
+      "defaultName" : "PA Extracted data - Financial Report"
+    }, {
+      "storeID" : "iEEF6F428B09F4EF4B8F32E028B92F87C",
+      "defaultName" : "Not important"
+    } ]
+  }, {
+    "identifier" : "M8",
+    "searchPath" : "CAMID(\"LDAP:u:uid=hmiller,ou=people\")/folder[@name='My Folders']/folder[@name='PA Extracted data - Financial Report']/uploadedFile[@name='Income Statement_withdatekey.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iAC7C89DE24D94F09B988267FF9A21B0D",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "iECF92F702CCC497BB2F2EF36FF7808B3",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iEDEC05E139274291B5F321EF067D35AB",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i34EAAB40A87E462690FAD686CEFCD877",
+      "defaultName" : "Finance"
+    }, {
+      "storeID" : "iF6386CDB754449D3B4ED094A796F08A0",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i23E659CC1C8F461993ED4DA33744572A",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M9",
+    "searchPath" : "CAMID(\"LDAP:u:uid=hmiller,ou=people\")/folder[@name='My Folders']/folder[@name='PA Extracted data - Financial Report']/uploadedFile[@name='Time.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iE91D1B12DE8F4A988A2E22D7A7F226F8",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "iECF92F702CCC497BB2F2EF36FF7808B3",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iEDEC05E139274291B5F321EF067D35AB",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i34EAAB40A87E462690FAD686CEFCD877",
+      "defaultName" : "Finance"
+    }, {
+      "storeID" : "iF6386CDB754449D3B4ED094A796F08A0",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i23E659CC1C8F461993ED4DA33744572A",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M10",
+    "searchPath" : "/content/folder[@name='Calendars']/module[@name='Fiscal calendar']",
+    "type" : "module",
+    "storeID" : "iAE8ECC0E84AC4BC09BBCA6B2E1EBEFC2",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i4414382464F946D0A4D5DC65969E05A8",
+      "defaultName" : "Calendars"
+    } ]
+  }, {
+    "identifier" : "M11",
+    "searchPath" : "CAMID(\"LDAP:u:uid=hmiller,ou=people\")/folder[@name='My Folders']/folder[@name='PA Extracted data - Financial Report']/module[@name='Fiscal Calendar (March)']",
+    "type" : "module",
+    "storeID" : "i6F06983CC2F146A7B12F59609D729E1E",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "iB6C4E4D012564EA2A023F356B8A8934F",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "i13F9BB1A494F4F69A02A89D10E952568",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i650FFD4ECB9746E59BB8B5F58313E40F",
+      "defaultName" : "Finance"
+    }, {
+      "storeID" : "iB2C310A8B92747CDBC980B94EF28E283",
+      "defaultName" : "Data"
+    } ]
+  }, {
+    "identifier" : "M12",
+    "searchPath" : "/content/folder[@name='Calendars']/folder[@name='All fiscal calendars']/module[@name='01. January 1']",
+    "type" : "module",
+    "storeID" : "i314D1269FFFA4FFE96B1A1B31A72F4C6",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i4414382464F946D0A4D5DC65969E05A8",
+      "defaultName" : "Calendars"
+    }, {
+      "storeID" : "i07963D0FEC274F3FA645659ABEFF98AE",
+      "defaultName" : "All fiscal calendars"
+    } ]
+  }, {
+    "identifier" : "M13",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Finance']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Account Level.csv']",
+    "type" : "file",
+    "storeID" : "i3CA8AD9596024E43882F795291A2C18D",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team content"
+    }, {
+      "storeID" : "iECF92F702CCC497BB2F2EF36FF7808B3",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iEDEC05E139274291B5F321EF067D35AB",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i34EAAB40A87E462690FAD686CEFCD877",
+      "defaultName" : "Finance"
+    }, {
+      "storeID" : "iF6386CDB754449D3B4ED094A796F08A0",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i23E659CC1C8F461993ED4DA33744572A",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M14",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Finance']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Location Level.csv']",
+    "type" : "file",
+    "storeID" : "i6615060EB3E64830B384DD6D0677D796",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team content"
+    }, {
+      "storeID" : "iECF92F702CCC497BB2F2EF36FF7808B3",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iEDEC05E139274291B5F321EF067D35AB",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i34EAAB40A87E462690FAD686CEFCD877",
+      "defaultName" : "Finance"
+    }, {
+      "storeID" : "iF6386CDB754449D3B4ED094A796F08A0",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "i23E659CC1C8F461993ED4DA33744572A",
+      "defaultName" : "Source files"
+    } ]
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "_default",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "Account_csv",
+    "ref" : [ "M1.Account_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Member_",
+        "expression" : "Member_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Member",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Parent",
+        "expression" : "Parent",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Parent",
+        "numberOfDistinctValues" : "14"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Type",
+        "expression" : "Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Type",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Weight",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Weight",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Weight",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Index",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Index",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Index",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption",
+        "expression" : "ATTR_S_Caption",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Picklist",
+        "expression" : "ATTR_S_Picklist",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Picklist",
+        "numberOfDistinctValues" : "0"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Exchange_Rate_Type",
+        "expression" : "ATTR_S_Exchange_Rate_Type",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Exchange Rate Type",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_crossdimcalc",
+        "expression" : "ATTR_S_crossdimcalc",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_crossdimcalc",
+        "numberOfDistinctValues" : "27"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_calculation",
+        "expression" : "ATTR_S_calculation",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_calculation",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Default",
+        "expression" : "ATTR_S_Caption_Default",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Default",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Format",
+        "expression" : "ATTR_S_Format",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Format",
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Forecast_Method",
+        "expression" : "ATTR_S_Forecast_Method",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Forecast Method",
+        "numberOfDistinctValues" : "0"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_N_signswitch",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "ATTR_N_signswitch",
+        "nullable" : true,
+        "datatype" : "DOUBLE",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "ATTR_N_signswitch",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_Income_Statement_3C_Revenue",
+        "expression" : "ATTR_S_Map_Link_Income_Statement_3C_Revenue",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_Income Statement _3C Revenue",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_IncomeStatement_3ARevenue",
+        "expression" : "ATTR_S_Map_Link_IncomeStatement_3ARevenue",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_IncomeStatement_3ARevenue",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_IncomeStatement_3AAllocation_Calculation",
+        "expression" : "ATTR_S_Map_Link_IncomeStatement_3AAllocation_Calculation",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_IncomeStatement_3AAllocation Calculation",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_IncomeStatement_3ALineItemDetail",
+        "expression" : "ATTR_S_Map_Link_IncomeStatement_3ALineItemDetail",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_IncomeStatement_3ALineItemDetail",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Base",
+        "expression" : "ATTR_S_Caption_Base",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Base",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_FormatType",
+        "expression" : "ATTR_S_FormatType",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}FormatType",
+        "numberOfDistinctValues" : "0"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition", "hidden" ],
+    "hidden" : true,
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":63.69483047361655,\"y\":-78.93878709020623}"
+    }, {
+      "name" : "_MUI_propertySetByUser_hidden",
+      "value" : "\"true\""
+    } ],
+    "rowCount" : 47,
+    "label" : "Account.csv"
+  }, {
+    "identifier" : "organization_csv",
+    "ref" : [ "M5.organization_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Member_",
+        "expression" : "Member_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Member",
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Parent",
+        "expression" : "Parent",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Parent",
+        "numberOfDistinctValues" : "5"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Type",
+        "expression" : "Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Type",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Weight",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Weight",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Weight",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Index",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Index",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Index",
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_VP_Re_org",
+        "expression" : "ATTR_S_VP_Re_org",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_VP Re-org",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_VP",
+        "expression" : "ATTR_S_VP",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_VP",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption",
+        "expression" : "ATTR_S_Caption",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption",
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_id",
+        "expression" : "ATTR_S_id",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_id",
+        "numberOfDistinctValues" : "14"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Default_Plant",
+        "expression" : "ATTR_S_Default_Plant",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Default Plant",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Currency",
+        "expression" : "ATTR_S_Currency",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Currency",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Default",
+        "expression" : "ATTR_S_Caption_Default",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Default",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Base",
+        "expression" : "ATTR_S_Caption_Base",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Base",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "15"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition", "hidden" ],
+    "hidden" : true,
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":68.13624821751796,\"y\":83.81932469275569}"
+    }, {
+      "name" : "_MUI_propertySetByUser_hidden",
+      "value" : "\"true\""
+    } ],
+    "rowCount" : 15,
+    "label" : "organization.csv"
+  }, {
+    "identifier" : "Version_csv",
+    "ref" : [ "M6.Version_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Member_",
+        "expression" : "Member_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Member",
+        "numberOfDistinctValues" : "20"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Type",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden" ],
+        "expression" : "Type",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Type",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Weight",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_hidden", "hidden" ],
+        "expression" : "Weight",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Weight",
+        "numberOfDistinctValues" : "1"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Index",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden" ],
+        "expression" : "Index",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Index",
+        "numberOfDistinctValues" : "20"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_label", "label" ],
+        "expression" : "ATTR_S_Caption",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_label",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Version_Caption",
+        "numberOfDistinctValues" : "20"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_N_VarianceFactor",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate", "property._MUI_propertySetByUser_hidden", "hidden" ],
+        "expression" : "ATTR_N_VarianceFactor",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        }, {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "ATTR_N_VarianceFactor",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_FcstMonth",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden" ],
+        "expression" : "ATTR_S_FcstMonth",
+        "hidden" : true,
+        "nullable" : true,
+        "usage" : "identifier",
+        "label" : "ATTR_S_FcstMonth",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "10",
+        "datatype" : "NVARCHAR(MAX)",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "customSortRef" : "Jan_Feb_Mar_Apr_May_Jun_Jul_Aug_Sep_Oct",
+          "enabled" : "custom"
+        }
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_LinkVersion",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden" ],
+        "expression" : "ATTR_S_LinkVersion",
+        "hidden" : true,
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_LinkVersion",
+        "numberOfDistinctValues" : "18"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_FormatType",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_label", "label" ],
+        "expression" : "ATTR_S_FormatType",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_label",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Version_FormatType",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Default",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_label", "label" ],
+        "expression" : "ATTR_S_Caption_Default",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_label",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Version_Name",
+        "numberOfDistinctValues" : "20"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Format",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden" ],
+        "expression" : "ATTR_S_Format",
+        "hidden" : true,
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Format",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Version_Type",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden" ],
+        "expression" : "ATTR_S_Version_Type",
+        "hidden" : true,
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Version Type",
+        "numberOfDistinctValues" : "6"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_System_Version",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_hidden", "hidden" ],
+        "expression" : "ATTR_S_System_Version",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_hidden",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_System Version",
+        "numberOfDistinctValues" : "1"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":62.93898222274112,\"y\":354.6737630289118}"
+    } ],
+    "rowCount" : 20,
+    "label" : "Version.csv"
+  }, {
+    "identifier" : "organization_csv_1",
+    "ref" : [ "M5.organization_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Member_",
+        "expression" : "Member_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Member",
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Parent",
+        "expression" : "Parent",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Parent",
+        "numberOfDistinctValues" : "5"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Type",
+        "expression" : "Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Type",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Weight",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Weight",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Weight",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Index",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Index",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Index",
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_VP_Re_org",
+        "expression" : "ATTR_S_VP_Re_org",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_VP Re-org",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_VP",
+        "expression" : "ATTR_S_VP",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_VP",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption",
+        "expression" : "ATTR_S_Caption",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption",
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_id",
+        "expression" : "ATTR_S_id",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_id",
+        "numberOfDistinctValues" : "14"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Default_Plant",
+        "expression" : "ATTR_S_Default_Plant",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Default Plant",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Currency",
+        "expression" : "ATTR_S_Currency",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Currency",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Default",
+        "expression" : "ATTR_S_Caption_Default",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Default",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Base",
+        "expression" : "ATTR_S_Caption_Base",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Base",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "15"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition", "label", "hidden" ],
+    "hidden" : true,
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":340.69704562739855,\"y\":86.3656803548796}"
+    }, {
+      "name" : "_MUI_propertySetByUser_hidden",
+      "value" : "\"true\""
+    } ],
+    "rowCount" : 15,
+    "label" : "organization.csv - Copy (1)"
+  }, {
+    "identifier" : "organization_csv_2",
+    "ref" : [ "M5.organization_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Member_",
+        "expression" : "Member_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Member",
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Parent",
+        "expression" : "Parent",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Parent",
+        "numberOfDistinctValues" : "5"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Type",
+        "expression" : "Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Type",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Weight",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Weight",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Weight",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Index",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Index",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Index",
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_VP_Re_org",
+        "expression" : "ATTR_S_VP_Re_org",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_VP Re-org",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_VP",
+        "expression" : "ATTR_S_VP",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_VP",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption",
+        "expression" : "ATTR_S_Caption",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption",
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_id",
+        "expression" : "ATTR_S_id",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_id",
+        "numberOfDistinctValues" : "14"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Default_Plant",
+        "expression" : "ATTR_S_Default_Plant",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Default Plant",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Currency",
+        "expression" : "ATTR_S_Currency",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Currency",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Default",
+        "expression" : "ATTR_S_Caption_Default",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Default",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "15"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Base",
+        "expression" : "ATTR_S_Caption_Base",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Base",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "15"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition", "label", "hidden" ],
+    "hidden" : true,
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":581.6153266187991,\"y\":87.01320848574801}"
+    }, {
+      "name" : "_MUI_propertySetByUser_hidden",
+      "value" : "\"true\""
+    } ],
+    "rowCount" : 15,
+    "label" : "organization.csv - Copy (2)"
+  }, {
+    "identifier" : "Account_csv_1",
+    "ref" : [ "M1.Account_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Member_",
+        "expression" : "Member_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Member",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Parent",
+        "expression" : "Parent",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Parent",
+        "numberOfDistinctValues" : "14"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Type",
+        "expression" : "Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Type",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Weight",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Weight",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Weight",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Index",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Index",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Index",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption",
+        "expression" : "ATTR_S_Caption",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Picklist",
+        "expression" : "ATTR_S_Picklist",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Picklist",
+        "numberOfDistinctValues" : "0"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Exchange_Rate_Type",
+        "expression" : "ATTR_S_Exchange_Rate_Type",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Exchange Rate Type",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_crossdimcalc",
+        "expression" : "ATTR_S_crossdimcalc",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_crossdimcalc",
+        "numberOfDistinctValues" : "27"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_calculation",
+        "expression" : "ATTR_S_calculation",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_calculation",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Default",
+        "expression" : "ATTR_S_Caption_Default",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Default",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Format",
+        "expression" : "ATTR_S_Format",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Format",
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Forecast_Method",
+        "expression" : "ATTR_S_Forecast_Method",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Forecast Method",
+        "numberOfDistinctValues" : "0"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_N_signswitch",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "ATTR_N_signswitch",
+        "nullable" : true,
+        "datatype" : "DOUBLE",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "ATTR_N_signswitch",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_Income_Statement_3C_Revenue",
+        "expression" : "ATTR_S_Map_Link_Income_Statement_3C_Revenue",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_Income Statement _3C Revenue",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_IncomeStatement_3ARevenue",
+        "expression" : "ATTR_S_Map_Link_IncomeStatement_3ARevenue",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_IncomeStatement_3ARevenue",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_IncomeStatement_3AAllocation_Calculation",
+        "expression" : "ATTR_S_Map_Link_IncomeStatement_3AAllocation_Calculation",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_IncomeStatement_3AAllocation Calculation",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_IncomeStatement_3ALineItemDetail",
+        "expression" : "ATTR_S_Map_Link_IncomeStatement_3ALineItemDetail",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_IncomeStatement_3ALineItemDetail",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Base",
+        "expression" : "ATTR_S_Caption_Base",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Base",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_FormatType",
+        "expression" : "ATTR_S_FormatType",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}FormatType",
+        "numberOfDistinctValues" : "0"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition", "label", "hidden" ],
+    "hidden" : true,
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":326.6591788714011,\"y\":-78.72928964081939}"
+    }, {
+      "name" : "_MUI_propertySetByUser_hidden",
+      "value" : "\"true\""
+    } ],
+    "rowCount" : 47,
+    "label" : "Account.csv - Copy (1)"
+  }, {
+    "identifier" : "Account_csv_2",
+    "ref" : [ "M1.Account_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Member_",
+        "expression" : "Member_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Member",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Parent",
+        "expression" : "Parent",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Parent",
+        "numberOfDistinctValues" : "14"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Type",
+        "expression" : "Type",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Type",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Weight",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Weight",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Weight",
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Index",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "Index",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Index",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption",
+        "expression" : "ATTR_S_Caption",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Picklist",
+        "expression" : "ATTR_S_Picklist",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Picklist",
+        "numberOfDistinctValues" : "0"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Exchange_Rate_Type",
+        "expression" : "ATTR_S_Exchange_Rate_Type",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Exchange Rate Type",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_crossdimcalc",
+        "expression" : "ATTR_S_crossdimcalc",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_crossdimcalc",
+        "numberOfDistinctValues" : "27"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_calculation",
+        "expression" : "ATTR_S_calculation",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_calculation",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Default",
+        "expression" : "ATTR_S_Caption_Default",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Default",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Format",
+        "expression" : "ATTR_S_Format",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Format",
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Forecast_Method",
+        "expression" : "ATTR_S_Forecast_Method",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Forecast Method",
+        "numberOfDistinctValues" : "0"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_N_signswitch",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_usage", "usage", "regularAggregate" ],
+        "expression" : "ATTR_N_signswitch",
+        "nullable" : true,
+        "datatype" : "DOUBLE",
+        "usage" : "attribute",
+        "regularAggregate" : "count",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_usage",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "ATTR_N_signswitch",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_Income_Statement_3C_Revenue",
+        "expression" : "ATTR_S_Map_Link_Income_Statement_3C_Revenue",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_Income Statement _3C Revenue",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_IncomeStatement_3ARevenue",
+        "expression" : "ATTR_S_Map_Link_IncomeStatement_3ARevenue",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_IncomeStatement_3ARevenue",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_IncomeStatement_3AAllocation_Calculation",
+        "expression" : "ATTR_S_Map_Link_IncomeStatement_3AAllocation_Calculation",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_IncomeStatement_3AAllocation Calculation",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Map_Link_IncomeStatement_3ALineItemDetail",
+        "expression" : "ATTR_S_Map_Link_IncomeStatement_3ALineItemDetail",
+        "nullable" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}Map_}Link_IncomeStatement_3ALineItemDetail",
+        "numberOfDistinctValues" : "46"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_Caption_Base",
+        "expression" : "ATTR_S_Caption_Base",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_Caption_Base",
+        "numberOfDistinctValues" : "47"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "ATTR_S_FormatType",
+        "expression" : "ATTR_S_FormatType",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "ATTR_S_}FormatType",
+        "numberOfDistinctValues" : "0"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition", "label", "hidden" ],
+    "hidden" : true,
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":562.6758752349826,\"y\":-77.87640201142739}"
+    }, {
+      "name" : "_MUI_propertySetByUser_hidden",
+      "value" : "\"true\""
+    } ],
+    "rowCount" : 47,
+    "label" : "Account.csv - Copy (2)"
+  }, {
+    "identifier" : "Income_Statement_withdatekey_csv",
+    "ref" : [ "M8.Income_Statement_withdatekey_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Day_key",
+        "expression" : "Day_key",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Day key",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDay",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "1107"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Currency_Calc",
+        "expression" : "Currency_Calc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Currency Calc",
+        "numberOfDistinctValues" : "1"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "organization",
+        "expression" : "organization",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "organization",
+        "numberOfDistinctValues" : "6"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Year_",
+        "expression" : "Year_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_",
+        "expression" : "Month_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account",
+        "expression" : "Account",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account",
+        "numberOfDistinctValues" : "29"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Version",
+        "expression" : "Version",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Version",
+        "numberOfDistinctValues" : "6"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Value_",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_splitDefinitionQueryItem" ],
+        "expression" : "Value_",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "splitDefinition" : [ {
+          "folderLabel" : "Date",
+          "ref" : "Time_.Date_",
+          "instanceType" : "reference"
+        } ],
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_splitDefinitionQueryItem",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Value",
+        "numberOfDistinctValues" : "2397"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition", "label" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":190.4568226064207,\"y\":730.2292516543391}"
+    }, {
+      "name" : "_MUI_propertySetByUser_label",
+      "value" : "\"true\""
+    } ],
+    "rowCount" : 18156,
+    "label" : "Income Statement.csv"
+  }, {
+    "identifier" : "Time_",
+    "ref" : [ "M9.Time_" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Year_",
+        "expression" : "Year_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "3"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter_key",
+        "expression" : "Quarter_key",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter key",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter_numeric",
+        "expression" : "Quarter_numeric",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter (numeric)",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Quarter",
+        "expression" : "Quarter",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Quarter",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cQuarter",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_key",
+        "expression" : "Month_key",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month key",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "36"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_number",
+        "expression" : "Month_number",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month number",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "36"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_numeric",
+        "expression" : "Month_numeric",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month (numeric)",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_",
+        "expression" : "Month_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "customSortRef" : "January_February_March_April_May_June_Ju",
+          "enabled" : "custom"
+        },
+        "label" : "Month",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Day_key",
+        "expression" : "Day_key",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\",\"decimalSize\":\"0\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Day key",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDay",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "1096"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Date_",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_splitDefinitionQuerySubject" ],
+        "expression" : "Date_",
+        "nullable" : false,
+        "usage" : "identifier",
+        "format" : "{\"formatGroup\":{\"dateTimeFormat\":{\"dateStyle\":\"medium\",\"showAmPm\":\"true\",\"displayOrder\":\"MDY\",\"clock\":\"12-hour\"}}}",
+        "label" : "Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ],
+        "numberOfDistinctValues" : "1096",
+        "datatype" : "TIMESTAMP",
+        "splitDefinition" : [ {
+          "folderLabel" : "Fiscal Calendar January 1",
+          "ref" : "FiscalCalendarJan1_csv",
+          "instanceType" : "reference"
+        } ],
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_splitDefinitionQuerySubject",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        }
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":-176.08066483189668,\"y\":433.0064799223617}"
+    } ],
+    "rowCount" : 1096,
+    "label" : "Time.xlsx"
+  }, {
+    "identifier" : "FiscalCalendarJan1_csv",
+    "ref" : [ "M12.FiscalCalendarJan1_csv" ],
+    "instanceType" : "reference",
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":603.2681884765625,\"y\":282.4262390136719}"
+    } ]
+  }, {
+    "identifier" : "Account_Level_csv",
+    "ref" : [ "M13.Account_Level_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level1_Member",
+        "expression" : "Account_Level1_Member",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level1_Member",
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level1_Parent",
+        "expression" : "Account_Level1_Parent",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level1_Parent",
+        "numberOfDistinctValues" : "2"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level1_ShortDesc",
+        "expression" : "Account_Level1_ShortDesc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level1_ShortDesc",
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level1_LongDesc",
+        "expression" : "Account_Level1_LongDesc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level1_LongDesc",
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level2_Member",
+        "expression" : "Account_Level2_Member",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level2_Member",
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level2_Parent",
+        "expression" : "Account_Level2_Parent",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level2_Parent",
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level2_ShortDesc",
+        "expression" : "Account_Level2_ShortDesc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level2_ShortDesc",
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level2_LongDesc",
+        "expression" : "Account_Level2_LongDesc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level2_LongDesc",
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level3_Member",
+        "expression" : "Account_Level3_Member",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level3_Member",
+        "numberOfDistinctValues" : "41"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level3_Parent",
+        "expression" : "Account_Level3_Parent",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level3_Parent",
+        "numberOfDistinctValues" : "12"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level3_ShortDesc",
+        "expression" : "Account_Level3_ShortDesc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level3_ShortDesc",
+        "numberOfDistinctValues" : "41"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Account_Level3_LongDesc",
+        "expression" : "Account_Level3_LongDesc",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Account_Level3_LongDesc",
+        "numberOfDistinctValues" : "41"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":833.6451090530358,\"y\":617.0722225544132}"
+    } ],
+    "rowCount" : 41,
+    "label" : "Account Level.csv"
+  }, {
+    "identifier" : "Location_Level_csv",
+    "ref" : [ "M14.Location_Level_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded file.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Location_Level1_Member",
+        "expression" : "Location_Level1_Member",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Location_Level1_Member",
+        "numberOfDistinctValues" : "1"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Location_Level1_Parent",
+        "expression" : "Location_Level1_Parent",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Location_Level1_Parent",
+        "numberOfDistinctValues" : "0"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Location_Level1_Caption",
+        "expression" : "Location_Level1_Caption",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Location_Level1_Caption",
+        "numberOfDistinctValues" : "1"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Location_Level1_id",
+        "expression" : "Location_Level1_id",
+        "nullable" : true,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Location_Level1_id",
+        "numberOfDistinctValues" : "0"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Location_Level1_Name",
+        "expression" : "Location_Level1_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Location_Level1_Name",
+        "numberOfDistinctValues" : "1"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region_Member",
+        "expression" : "Region_Member",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Region_Member",
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region_Parent",
+        "expression" : "Region_Parent",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Region_Parent",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cRegion",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "1"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region_Caption",
+        "expression" : "Region_Caption",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Region_Caption",
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region_id",
+        "expression" : "Region_id",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Region_id",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cRegion",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Region_Name",
+        "expression" : "Region_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Region_Name",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cRegion",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "City_Member",
+        "expression" : "City_Member",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "City_Member",
+        "numberOfDistinctValues" : "10"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "City_Parent",
+        "expression" : "City_Parent",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "City_Parent",
+        "numberOfDistinctValues" : "4"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "City_Caption",
+        "expression" : "City_Caption",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "City_Caption",
+        "numberOfDistinctValues" : "10"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "City_id",
+        "expression" : "City_id",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "City_id",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "10"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "City_Name",
+        "expression" : "City_Name",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "City_Name",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCity",
+          "class" : "cGeoLocation"
+        } ],
+        "numberOfDistinctValues" : "10"
+      }
+    } ],
+    "propertyOverride" : [ "NEW", "property._MUI_diagramNodePosition" ],
+    "property" : [ {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":277.2939537130367,\"y\":196.41926830012213}"
+    } ],
+    "rowCount" : 10,
+    "label" : "Location Level.csv"
+  } ],
+  "customSort" : [ {
+    "identifier" : "Jan_Feb_Mar_Apr_May_Jun_Jul_Aug_Sep_Oct",
+    "propertyOverride" : [ "NEW" ],
+    "valueList" : [ "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec" ],
+    "label" : "Jan;Feb;Mar;Apr;May;Jun;Jul;Aug;Sep;Oct;"
+  }, {
+    "identifier" : "Jan_Feb_Mar_Apr_May_Jun_Jul_Aug_Sep_Oct_1",
+    "propertyOverride" : [ "NEW" ],
+    "valueList" : [ "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Apr YTD", "Aug YTD", "Dec YTD", "Description", "FcstMonth", "Feb YTD", "Jan YTD", "Jul YTD", "Jun YTD", "Mar YTD", "May YTD", "Nov YTD", "Oct YTD", "Q1", "Q2", "Q3", "Q4", "RowFormat", "Sep YTD", "YTD", "Year" ],
+    "label" : "Jan;Feb;Mar;Apr;May;Jun;Jul;Aug;Sep;Oct;"
+  }, {
+    "identifier" : "Jan_Feb_Mar_Apr_May_Jun_Jul_Aug_Sep_Oct_2",
+    "propertyOverride" : [ "NEW" ],
+    "valueList" : [ "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Q1", "Q2", "Q3" ],
+    "label" : "Jan;Feb;Mar;Apr;May;Jun;Jul;Aug;Sep;Oct;"
+  }, {
+    "identifier" : "Jan_Feb_Mar_Apr_May_Jun_Jul_Aug_Sep_Oct_3",
+    "propertyOverride" : [ "NEW" ],
+    "valueList" : [ "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Q2", "Q3", "Q4" ],
+    "label" : "Jan;Feb;Mar;Apr;May;Jun;Jul;Aug;Sep;Oct;"
+  }, {
+    "identifier" : "January_February_March_April_May_June_Ju",
+    "propertyOverride" : [ "NEW" ],
+    "valueList" : [ "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December" ],
+    "label" : "January;February;March;April;May;June;Ju"
+  } ],
+  "property" : [ {
+    "name" : "_MUI_diagramZoomAndPan",
+    "value" : "{\"scale\":0.7061623970325239,\"translate\":[253.40458340592036,152.23384468153662]}"
+  }, {
+    "name" : "_MUI_diagramZoomControlPosition",
+    "value" : "{\"x\":-1,\"y\":-50}"
+  } ],
+  "lastModified" : "2026-05-11T10:55:51.536Z",
+  "relationship" : [ {
+    "identifier" : "Account_csv_1_Account_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Account_csv_1",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Account_csv_1_Account_csv",
+    "link" : [ {
+      "leftRef" : "Member_",
+      "rightRef" : "Parent",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Account_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Account_csv_1<-->Account_csv"
+  }, {
+    "identifier" : "Account_csv_2_Account_csv_1",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Account_csv_2",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Account_csv_2_Account_csv_1",
+    "link" : [ {
+      "leftRef" : "Member_",
+      "rightRef" : "Parent",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Account_csv_1",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Account_csv_2<-->Account_csv_1"
+  }, {
+    "identifier" : "organization_csv_1_organization_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "organization_csv_1",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "organization_csv_1_organization_csv",
+    "link" : [ {
+      "leftRef" : "Member_",
+      "rightRef" : "Parent",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "organization_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "organization_csv_1<-->organization_csv"
+  }, {
+    "identifier" : "organization_csv_2_organization_csv_1",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "organization_csv_2",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "organization_csv_2_organization_csv_1",
+    "link" : [ {
+      "leftRef" : "Member_",
+      "rightRef" : "Parent",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "organization_csv_1",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "organization_csv_2<-->organization_csv_1"
+  }, {
+    "identifier" : "Version_csv_Income_Statement_withdatekey_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Version_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Version_csv_Income_Statement_withdatekey_csv",
+    "link" : [ {
+      "leftRef" : "Member_",
+      "rightRef" : "Version",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Income_Statement_withdatekey_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Version_csv<-->Income_Statement_withdatekey_csv"
+  }, {
+    "identifier" : "Time_Income_Statement_withdatekey_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Time_",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Time_Income_Statement_withdatekey_csv",
+    "link" : [ {
+      "leftRef" : "Day_key",
+      "rightRef" : "Day_key",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Income_Statement_withdatekey_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Time_<-->Income_Statement_withdatekey_csv"
+  }, {
+    "identifier" : "Location_Level_csv_Income_Statement_withdatekey_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Location_Level_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Location_Level_csv_Income_Statement_withdatekey_csv",
+    "link" : [ {
+      "leftRef" : "City_id",
+      "rightRef" : "organization",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Income_Statement_withdatekey_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Location_Level_csv<-->Income_Statement_withdatekey_csv"
+  }, {
+    "identifier" : "Account_Level_csv_Income_Statement_withdatekey_csv",
+    "propertyOverride" : [ "NEW" ],
+    "left" : {
+      "ref" : "Account_Level_csv",
+      "mincard" : "one",
+      "maxcard" : "one"
+    },
+    "idForExpression" : "Account_Level_csv_Income_Statement_withdatekey_csv",
+    "link" : [ {
+      "leftRef" : "Account_Level3_Member",
+      "rightRef" : "Account",
+      "comparisonOperator" : "equalTo"
+    } ],
+    "right" : {
+      "ref" : "Income_Statement_withdatekey_csv",
+      "mincard" : "one",
+      "maxcard" : "many"
+    },
+    "joinFilterType" : "none",
+    "label" : "Account_Level_csv<-->Income_Statement_withdatekey_csv"
+  } ],
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "ref" : "Location_Level_csv"
+    }, {
+      "ref" : "Account_Level_csv"
+    }, {
+      "ref" : "FiscalCalendarJan1_csv"
+    }, {
+      "ref" : "Income_Statement_withdatekey_csv"
+    }, {
+      "ref" : "Time_"
+    }, {
+      "ref" : "Version_csv"
+    }, {
+      "ref" : "Account_csv"
+    }, {
+      "ref" : "Account_csv_1"
+    }, {
+      "ref" : "Account_csv_2"
+    }, {
+      "ref" : "organization_csv"
+    }, {
+      "ref" : "organization_csv_1"
+    }, {
+      "ref" : "organization_csv_2"
+    } ]
+  } ]
+}
