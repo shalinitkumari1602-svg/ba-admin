@@ -1,0 +1,1213 @@
+<report xmlns="http://developer.cognos.com/schemas/report/17.0/" application="true" expressionLocale="en-us" useStyleVersion="latest">
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/16.2/" to "http://developer.cognos.com/schemas/report/17.0/" at 2023-7-27. 9:27:0-->
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/15.6/" to "http://developer.cognos.com/schemas/report/16.0/" at 2021-7-5. 8:42:57-->
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/14.2/" to "http://developer.cognos.com/schemas/report/15.0/" at 2018-9-28. 8:45:46-->
+  <!--RSU-SPC-0093 The report specification was upgraded from "http://developer.cognos.com/schemas/report/13.3/" to "http://developer.cognos.com/schemas/report/14.0/" at 2017-2-10. 8:9:27-->
+  				
+				
+  <drillBehavior/>
+  				
+				
+  <layouts>
+    <layout>
+      <reportPages>
+        <page name="Page1">
+          <style>
+            <defaultStyles>
+              <defaultStyle refStyle="pg"/>
+            </defaultStyles>
+          </style>
+          <pageBody>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="pb"/>
+              </defaultStyles>
+            </style>
+            <contents>
+              <table>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="width:100%;height:100%;border-spacing:0"/>
+                </style>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <table>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tb"/>
+                              </defaultStyles>
+                              <CSS value="width:100%;height:100%;border-spacing:0"/>
+                            </style>
+                            <tableRows>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Claim Amount by Location and Gender</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTitleTableCell"/>
+                                      </defaultStyles>
+                                      <CSS value="text-align:center;height:50px"/>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <viz name="Clustered bar1" outputType="javascript" type="rave-library-column,clusteredbar">
+                                        <XMLAttributes>
+                                          <XMLAttribute name="supportsDefaultDataFormatting" output="no" value="true"/>
+                                          <XMLAttribute name="ETag" output="no" value="version=1"/>
+                                        </XMLAttributes>
+                                        <vizPropertyValues>
+                                          <vizPropertyIntegerValue name="width">430</vizPropertyIntegerValue>
+                                          <vizPropertyIntegerValue name="height">300</vizPropertyIntegerValue>
+                                          <vizPropertyEnumValue name="legend.position">bottom</vizPropertyEnumValue>
+                                          <vizPropertyPaletteValue name="color.palette">colorPalette0</vizPropertyPaletteValue>
+                                          <vizPropertyCSSFontValue name="axis.x.labels.style.font">font-size:8pt;font-family:Helvetica;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.x.title.style.font">font-size:9pt;font-family:Helvetica;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y.title.style.font">font-size:9pt;font-family:Helvetica;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="legend.titlestyle.font">font-size:8pt;font-family:Helvetica;font-weight:bold;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y.labels.style.font">font-size:8pt;font-family:Helvetica;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="legend.entrystyle.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyBooleanValue name="axis.x.title.display">false</vizPropertyBooleanValue>
+                                          <vizPropertyBooleanValue name="axis.y.title.display">false</vizPropertyBooleanValue>
+                                        </vizPropertyValues>
+                                        <vizDataSets>
+                                          <vizDataSet idDataSet="data" name="Clustered bar: Tabular data set" refQuery="qLocation">
+                                            <vizCategories>
+                                              <vizCategoryEdge refEdge="xEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="x" valueRange="all">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Location Type">
+                                                          <sortList>
+                                                            <sortItem refDataItem="Total Claim Amount" sortOrder="descending"/>
+                                                            <sortItem refDataItem="Location Type"/>
+                                                          </sortList>
+                                                        </vizCategoryDataItem>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                  <vizCategoryHiddenLevel refDataItem="State"/>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                              <vizCategoryEdge refEdge="colorEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="color" valueRange="all">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Gender">
+                                                          <sortList>
+                                                            <sortItem refDataItem="Gender" sortOrder="descending"/>
+                                                          </sortList>
+                                                        </vizCategoryDataItem>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                            </vizCategories>
+                                            <vizValues>
+                                              <vizValue idField="y" refDataItem="Total Claim Amount">
+                                                <style>
+                                                  <dataFormat>
+                                                    <currencyFormat currencySymbol="K" decimalSize="0" scale="-3" useTrailingSymbol="true"/>
+                                                  </dataFormat>
+                                                </style>
+                                              </vizValue>
+                                            </vizValues>
+                                            <appContainerFilter>
+                                              <appCondition>
+                                                <appConditionDataItemComparison operator="in" refAppVariable="varState" refDataItem="State"/>
+                                              </appCondition>
+                                            </appContainerFilter>
+                                          </vizDataSet>
+                                        </vizDataSets>
+                                      </viz>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTableCell"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                            </tableRows>
+                          </table>
+                        </contents>
+                        <style>
+                          <CSS value="width:50%"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ContentDataContainerTopRowLeftTableCell"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <table>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tb"/>
+                              </defaultStyles>
+                              <CSS value="width:100%;height:100%;border-spacing:0"/>
+                            </style>
+                            <tableRows>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Claim Amount by Employment Status and Marital Status</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTitleTableCell"/>
+                                      </defaultStyles>
+                                      <CSS value="text-align:center;height:50px"/>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <viz name="Stacked column1" outputType="javascript" type="rave-library-column,stackedcolumn">
+                                        <XMLAttributes>
+                                          <XMLAttribute name="supportsDefaultDataFormatting" output="no" value="true"/>
+                                        </XMLAttributes>
+                                        <vizPropertyValues>
+                                          <vizPropertyIntegerValue name="width">430</vizPropertyIntegerValue>
+                                          <vizPropertyIntegerValue name="height">300</vizPropertyIntegerValue>
+                                          <vizPropertyEnumValue name="legend.position">bottom</vizPropertyEnumValue>
+                                          <vizPropertyCSSFontValue name="legend.titlestyle.font">font-family:Helvetica;font-size:8pt;font-weight:bold;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="legend.entrystyle.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyPaletteValue name="color.palette">colorPalette0</vizPropertyPaletteValue>
+                                          <vizPropertyCSSFontValue name="axis.x.title.style.font">font-family:Helvetica;font-size:9pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.x.labels.style.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y.labels.style.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y.title.style.font">font-family:Helvetica;font-size:9pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyBooleanValue name="axis.y.title.display">false</vizPropertyBooleanValue>
+                                          <vizPropertyBooleanValue name="axis.x.title.display">false</vizPropertyBooleanValue>
+                                        </vizPropertyValues>
+                                        <vizDataSets>
+                                          <vizDataSet idDataSet="data" name="Stacked column: Tabular data set" refQuery="qEmployeeStatus">
+                                            <vizCategories>
+                                              <vizCategoryEdge refEdge="xEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="x" valueRange="all">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Employment Status">
+                                                          <sortList>
+                                                            <sortItem refDataItem="Total Claim Amount" sortOrder="descending"/>
+                                                          </sortList>
+                                                        </vizCategoryDataItem>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                  <vizCategoryHiddenLevel refDataItem="State"/>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                              <vizCategoryEdge refEdge="colorEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="color" valueRange="all">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Marital Status">
+                                                          <sortList>
+                                                            <sortItem refDataItem="Marital Status"/>
+                                                          </sortList>
+                                                        </vizCategoryDataItem>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                            </vizCategories>
+                                            <vizValues>
+                                              <vizValue idField="y" refDataItem="Total Claim Amount">
+                                                <style>
+                                                  <dataFormat>
+                                                    <currencyFormat currencySymbol="K" decimalSize="0" scale="-3" useTrailingSymbol="true"/>
+                                                  </dataFormat>
+                                                </style>
+                                              </vizValue>
+                                            </vizValues>
+                                            <appContainerFilter>
+                                              <appCondition>
+                                                <appConditionDataItemComparison operator="in" refAppVariable="varState" refDataItem="State"/>
+                                              </appCondition>
+                                            </appContainerFilter>
+                                          </vizDataSet>
+                                        </vizDataSets>
+                                      </viz>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTableCell"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                            </tableRows>
+                          </table>
+                        </contents>
+                        <style>
+                          <CSS value="width:50%"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ContentDataContainerTopRowRightTableCell"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <table>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tb"/>
+                              </defaultStyles>
+                              <CSS value="border-collapse:collapse;width:100%"/>
+                            </style>
+                            <tableRows>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Claim Amount and Months Since Policy Inception by Vehicle Class</staticValue>
+                                        </dataSource>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="height:50px"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTitleTableCell"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <viz name="Advanced line and column" outputType="javascript" type="rave-library-composite,composite">
+                                        <XMLAttributes>
+                                          <XMLAttribute name="supportsDefaultDataFormatting" output="no" value="true"/>
+                                          <XMLAttribute name="ETag" output="no" value="version=1"/>
+                                        </XMLAttributes>
+                                        <vizPropertyValues>
+                                          <vizPropertyIntegerValue name="width">430</vizPropertyIntegerValue>
+                                          <vizPropertyIntegerValue name="height">300</vizPropertyIntegerValue>
+                                          <vizPropertyPaletteValue name="color.palette.column">colorPalette0</vizPropertyPaletteValue>
+                                          <vizPropertyPaletteValue name="color.palette.line">colorPalette1</vizPropertyPaletteValue>
+                                          <vizPropertyCSSFontValue name="axis.x.labels.style.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.x.title.style.font">font-family:Helvetica;font-size:9pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y.labels.style.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y.title.style.font">font-family:Helvetica;font-size:9pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y2.labels.style.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y2.title.style.font">font-family:Helvetica;font-size:9pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyBooleanValue name="axis.x.title.display">false</vizPropertyBooleanValue>
+                                        </vizPropertyValues>
+                                        <vizDataSets>
+                                          <vizDataSet idDataSet="composite" name="Line and column: TBD: Composite data set" refQuery="qVehicleClass">
+                                            <vizCategories>
+                                              <vizCategoryEdge refEdge="xEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="x" valueRange="filtered">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Vehicle Class">
+                                                          <sortList>
+                                                            <sortItem refDataItem="Total Claim Amount" sortOrder="descending"/>
+                                                            <sortItem refDataItem="Vehicle Class"/>
+                                                          </sortList>
+                                                        </vizCategoryDataItem>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                  <vizCategoryHiddenLevel refDataItem="State"/>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                              <vizCategoryEdge refEdge="colorEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="color" valueRange="filtered"/>
+                                                  </vizCategoryLevel>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                              <vizCategoryEdge refEdge="labelEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="label" valueRange="filtered"/>
+                                                  </vizCategoryLevel>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                              <vizCategoryEdge refEdge="colorLineEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="colorLine" valueRange="filtered"/>
+                                                  </vizCategoryLevel>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                              <vizCategoryEdge refEdge="labelLineEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="labelLine" valueRange="filtered"/>
+                                                  </vizCategoryLevel>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                            </vizCategories>
+                                            <vizValues>
+                                              <vizValue idField="yLine" refDataItem="Months Since Policy Inception" rollupMethod="average">
+                                                <style>
+                                                  <dataFormat>
+                                                    <numberFormat decimalSize="0"/>
+                                                  </dataFormat>
+                                                </style>
+                                              </vizValue>
+                                              <vizValue idField="y" refDataItem="Total Claim Amount">
+                                                <style>
+                                                  <dataFormat>
+                                                    <currencyFormat currencySymbol="K" decimalSize="0" scale="-3" useTrailingSymbol="true"/>
+                                                  </dataFormat>
+                                                </style>
+                                              </vizValue>
+                                            </vizValues>
+                                            <appContainerFilter>
+                                              <appCondition>
+                                                <appConditionDataItemComparison operator="in" refAppVariable="varState" refDataItem="State"/>
+                                              </appCondition>
+                                            </appContainerFilter>
+                                          </vizDataSet>
+                                        </vizDataSets>
+                                      </viz>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTableCell"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                            </tableRows>
+                          </table>
+                        </contents>
+                        <style>
+                          <CSS value="width:50%"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ContentDataContainerMiddleRowLeftTableCell"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <table>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tb"/>
+                              </defaultStyles>
+                              <CSS value="border-collapse:collapse;width:100%"/>
+                            </style>
+                            <tableRows>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Claim Amount by Vehicle Size and Vehicle Class</staticValue>
+                                        </dataSource>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <CSS value="height:50px"/>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTitleTableCell"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <viz name="Word cloud1" outputType="javascript" type="rave-library-wordcloud,wordcloud">
+                                        <XMLAttributes>
+                                          <XMLAttribute name="supportsDefaultDataFormatting" output="no" value="true"/>
+                                        </XMLAttributes>
+                                        <vizPropertyValues>
+                                          <vizPropertyIntegerValue name="width">430</vizPropertyIntegerValue>
+                                          <vizPropertyIntegerValue name="height">300</vizPropertyIntegerValue>
+                                          <vizPropertyPaletteValue name="color.palette">colorPalette0</vizPropertyPaletteValue>
+                                          <vizPropertyEnumValue name="legend.position">bottom</vizPropertyEnumValue>
+                                          <vizPropertyCSSFontValue name="legend.titlestyle.font">font-family:Helvetica;font-size:8pt;font-weight:bold;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="legend.entrystyle.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyLengthValue name="font.minSize">20px</vizPropertyLengthValue>
+                                        </vizPropertyValues>
+                                        <vizDataSets>
+                                          <vizDataSet idDataSet="data" name="Word cloud: Tabular data set" refQuery="qVehicleSize">
+                                            <vizCategories>
+                                              <vizCategoryEdge refEdge="labelEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="label" valueRange="filtered">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Vehicle Class"/>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                  <vizCategoryHiddenLevel refDataItem="State"/>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                              <vizCategoryEdge refEdge="colorEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="color" valueRange="all">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Vehicle Size"/>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                            </vizCategories>
+                                            <vizValues>
+                                              <vizValue idField="size" refDataItem="Total Claim Amount">
+                                                <style>
+                                                  <dataFormat>
+                                                    <currencyFormat currencySymbol="K" decimalSize="0" scale="-3" useTrailingSymbol="true"/>
+                                                  </dataFormat>
+                                                </style>
+                                              </vizValue>
+                                            </vizValues>
+                                            <appContainerFilter>
+                                              <appCondition>
+                                                <appConditionDataItemComparison operator="in" refAppVariable="varState" refDataItem="State"/>
+                                              </appCondition>
+                                            </appContainerFilter>
+                                          </vizDataSet>
+                                        </vizDataSets>
+                                      </viz>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTableCell"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                            </tableRows>
+                          </table>
+                        </contents>
+                        <style>
+                          <CSS value="width:50%"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ContentDataContainerMiddleRowRightTableCell"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <table>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tb"/>
+                              </defaultStyles>
+                              <CSS value="width:100%;height:100%;border-spacing:0"/>
+                            </style>
+                            <tableRows>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Claim Amount by Expiry Month and Coverage</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTitleTableCell"/>
+                                      </defaultStyles>
+                                      <CSS value="text-align:center;height:50px;vertical-align:middle"/>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <viz name="Smooth line" outputType="javascript" type="rave-library-line,smoothline">
+                                        <XMLAttributes>
+                                          <XMLAttribute name="supportsDefaultDataFormatting" output="no" value="true"/>
+                                          <XMLAttribute name="ETag" output="no" value="version=1"/>
+                                        </XMLAttributes>
+                                        <vizPropertyValues>
+                                          <vizPropertyIntegerValue name="width">430</vizPropertyIntegerValue>
+                                          <vizPropertyIntegerValue name="height">300</vizPropertyIntegerValue>
+                                          <vizPropertyPaletteValue name="color.palette">colorPalette0</vizPropertyPaletteValue>
+                                          <vizPropertyEnumValue name="lineWithPoints.symbol">donutPlus</vizPropertyEnumValue>
+                                          <vizPropertyCSSFontValue name="axis.x.labels.style.font">font-size:8pt;font-family:Helvetica;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.x.title.style.font">font-size:9pt;font-family:Helvetica;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y.labels.style.font">font-size:8pt;font-family:Helvetica;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y.title.style.font">font-size:9pt;font-family:Helvetica;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="legend.titlestyle.font">font-family:Helvetica;font-size:8pt;font-weight:bold;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="legend.entrystyle.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyEnumValue name="legend.position">bottom</vizPropertyEnumValue>
+                                          <vizPropertyBooleanValue name="axis.y.title.display">false</vizPropertyBooleanValue>
+                                          <vizPropertyBooleanValue name="axis.x.title.display">false</vizPropertyBooleanValue>
+                                        </vizPropertyValues>
+                                        <vizDataSets>
+                                          <vizDataSet idDataSet="data" name="Smooth line: Tabular data set" refQuery="qEmployee">
+                                            <vizCategories>
+                                              <vizCategoryEdge refEdge="xEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="x" valueRange="all">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Expiry Month">
+                                                          <sortList>
+                                                            <sortItem refDataItem="Month Key"/>
+                                                          </sortList>
+                                                        </vizCategoryDataItem>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                  <vizCategoryHiddenLevel refDataItem="State"/>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                              <vizCategoryEdge refEdge="colorEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="color" valueRange="all">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Coverage"/>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                            </vizCategories>
+                                            <vizValues>
+                                              <vizValue idField="y" refDataItem="Total Claim Amount">
+                                                <style>
+                                                  <dataFormat>
+                                                    <currencyFormat currencySymbol="K" decimalSize="0" scale="-3" useTrailingSymbol="true"/>
+                                                  </dataFormat>
+                                                </style>
+                                              </vizValue>
+                                            </vizValues>
+                                            <appContainerFilter>
+                                              <appCondition>
+                                                <appConditionDataItemComparison operator="in" refAppVariable="varState" refDataItem="State"/>
+                                              </appCondition>
+                                            </appContainerFilter>
+                                          </vizDataSet>
+                                        </vizDataSets>
+                                      </viz>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTableCell"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                            </tableRows>
+                          </table>
+                        </contents>
+                        <style>
+                          <CSS value="width:50%"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ContentDataContainerBottomRowLeftTableCell"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <table>
+                            <style>
+                              <defaultStyles>
+                                <defaultStyle refStyle="tb"/>
+                              </defaultStyles>
+                              <CSS value="width:100%;height:100%;border-spacing:0"/>
+                            </style>
+                            <tableRows>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <textItem>
+                                        <dataSource>
+                                          <staticValue>Claim Amount by Education and Marital Status</staticValue>
+                                        </dataSource>
+                                        <style>
+                                          <CSS value="font-size:12pt"/>
+                                        </style>
+                                      </textItem>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTitleTableCell"/>
+                                      </defaultStyles>
+                                      <CSS value="text-align:center;height:50px;vertical-align:middle"/>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                              <tableRow>
+                                <tableCells>
+                                  <tableCell>
+                                    <contents>
+                                      <viz name="Point" outputType="javascript" type="rave-library-bubble,point">
+                                        <XMLAttributes>
+                                          <XMLAttribute name="supportsDefaultDataFormatting" output="no" value="true"/>
+                                          <XMLAttribute name="ETag" output="no" value="version=1"/>
+                                        </XMLAttributes>
+                                        <vizPropertyValues>
+                                          <vizPropertyIntegerValue name="width">430</vizPropertyIntegerValue>
+                                          <vizPropertyIntegerValue name="height">300</vizPropertyIntegerValue>
+                                          <vizPropertyPaletteValue name="color.palette">colorPalette0</vizPropertyPaletteValue>
+                                          <vizPropertyEnumValue name="effect.name">transition</vizPropertyEnumValue>
+                                          <vizPropertyCSSFontValue name="legend.titlestyle.font">font-size:8pt;font-family:Helvetica;font-weight:bold;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="legend.entrystyle.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyLengthValue name="layout.legendchart.gap">15px</vizPropertyLengthValue>
+                                          <vizPropertyEnumValue name="legend.position">bottom</vizPropertyEnumValue>
+                                          <vizPropertyCSSFontValue name="axis.x.labels.style.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyCSSFontValue name="axis.y.labels.style.font">font-family:Helvetica;font-size:8pt;font-weight:normal;font-style:normal</vizPropertyCSSFontValue>
+                                          <vizPropertyBooleanValue name="axis.x.title.display">false</vizPropertyBooleanValue>
+                                          <vizPropertyBooleanValue name="axis.y.title.display">false</vizPropertyBooleanValue>
+                                        </vizPropertyValues>
+                                        <vizDataSets>
+                                          <vizDataSet idDataSet="data" name="Point: Tabular data set" refQuery="qEducation">
+                                            <vizCategories>
+                                              <vizCategoryEdge refEdge="colorEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="color" valueRange="all">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Marital Status">
+                                                          <sortList>
+                                                            <sortItem refDataItem="Marital Status"/>
+                                                          </sortList>
+                                                        </vizCategoryDataItem>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                  <vizCategoryHiddenLevel refDataItem="State"/>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                              <vizCategoryEdge refEdge="xEdge">
+                                                <vizCategoryLevels>
+                                                  <vizCategoryLevel>
+                                                    <vizCategoryField idField="x" valueRange="all">
+                                                      <vizCategoryDataItems>
+                                                        <vizCategoryDataItem refDataItem="Education">
+                                                          <sortList>
+                                                            <sortItem refDataItem="Total Claim Amount" sortOrder="descending"/>
+                                                          </sortList>
+                                                        </vizCategoryDataItem>
+                                                      </vizCategoryDataItems>
+                                                    </vizCategoryField>
+                                                  </vizCategoryLevel>
+                                                </vizCategoryLevels>
+                                              </vizCategoryEdge>
+                                            </vizCategories>
+                                            <vizValues>
+                                              <vizValue idField="y" refDataItem="Total Claim Amount">
+                                                <style>
+                                                  <dataFormat>
+                                                    <currencyFormat currencySymbol="K" decimalSize="0" scale="-3" useTrailingSymbol="true"/>
+                                                  </dataFormat>
+                                                </style>
+                                              </vizValue>
+                                            </vizValues>
+                                            <appContainerFilter>
+                                              <appCondition>
+                                                <appConditionDataItemComparison operator="in" refAppVariable="varState" refDataItem="State"/>
+                                              </appCondition>
+                                            </appContainerFilter>
+                                          </vizDataSet>
+                                        </vizDataSets>
+                                      </viz>
+                                    </contents>
+                                    <style>
+                                      <defaultStyles>
+                                        <defaultStyle refStyle="ContentDataContainerTableCell"/>
+                                      </defaultStyles>
+                                    </style>
+                                  </tableCell>
+                                </tableCells>
+                              </tableRow>
+                            </tableRows>
+                          </table>
+                        </contents>
+                        <style>
+                          <CSS value="width:50%"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="ContentDataContainerBottomRowRightTableCell"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+              </table>
+            </contents>
+          </pageBody>
+          <pageFooter>
+            <contents>
+              <table>
+                <tableRows>
+                  <tableRow>
+                    <tableCells>
+                      <tableCell>
+                        <contents>
+                          <date>
+                            <style>
+                              <dataFormat>
+                                <dateFormat/>
+                              </dataFormat>
+                            </style>
+                          </date>
+                        </contents>
+                        <style>
+                          <CSS value="width:25%;text-align:left;vertical-align:top"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="FooterDateTableCell"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <pageNumber/>
+                        </contents>
+                        <style>
+                          <CSS value="width:50%;text-align:center;vertical-align:top"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="FooterPageNumberTableCell"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                      <tableCell>
+                        <contents>
+                          <time>
+                            <style>
+                              <dataFormat>
+                                <timeFormat/>
+                              </dataFormat>
+                            </style>
+                          </time>
+                        </contents>
+                        <style>
+                          <CSS value="width:25%;text-align:right;vertical-align:top"/>
+                          <defaultStyles>
+                            <defaultStyle refStyle="FooterTimeTableCell"/>
+                          </defaultStyles>
+                        </style>
+                      </tableCell>
+                    </tableCells>
+                  </tableRow>
+                </tableRows>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="tb"/>
+                  </defaultStyles>
+                  <CSS value="width:100%;border-collapse:collapse;border-spacing:0px"/>
+                </style>
+              </table>
+            </contents>
+            <style>
+              <CSS value="padding:10px"/>
+              <defaultStyles>
+                <defaultStyle refStyle="FooterPageFooter"/>
+              </defaultStyles>
+            </style>
+          </pageFooter>
+          <pageHeader>
+            <contents>
+              <block>
+                <contents>
+                  <table>
+                    <style>
+                      <defaultStyles>
+                        <defaultStyle refStyle="tb"/>
+                      </defaultStyles>
+                      <CSS value="border-collapse:collapse;width:100%"/>
+                    </style>
+                    <tableRows>
+                      <tableRow>
+                        <tableCells>
+                          <tableCell>
+                            <contents>
+                              <table>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="tb"/>
+                                  </defaultStyles>
+                                  <CSS value="border-collapse:collapse"/>
+                                </style>
+                                <tableRows>
+                                  <tableRow>
+                                    <tableCells>
+                                      <tableCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>Customer Claim Analysis</staticValue>
+                                            </dataSource>
+                                          </textItem>
+                                        </contents>
+                                      </tableCell>
+                                      <tableCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue> - Total Claim Amount</staticValue>
+                                            </dataSource>
+                                            <style>
+                                              <CSS value="font-size:11pt"/>
+                                            </style>
+                                          </textItem>
+                                        </contents>
+                                        <style>
+                                          <CSS value="padding-bottom:3px"/>
+                                        </style>
+                                      </tableCell>
+                                    </tableCells>
+                                  </tableRow>
+                                </tableRows>
+                              </table>
+                            </contents>
+                            <style>
+                              <CSS value="text-align:left;vertical-align:middle"/>
+                            </style>
+                          </tableCell>
+                          <tableCell>
+                            <contents>
+                              <table>
+                                <style>
+                                  <defaultStyles>
+                                    <defaultStyle refStyle="tb"/>
+                                  </defaultStyles>
+                                  <CSS value="border-collapse:collapse"/>
+                                </style>
+                                <tableRows>
+                                  <tableRow>
+                                    <tableCells>
+                                      <tableCell>
+                                        <contents>
+                                          <textItem>
+                                            <dataSource>
+                                              <staticValue>State: </staticValue>
+                                            </dataSource>
+                                            <style>
+                                              <CSS value="font-family:Helvetica;font-size:10pt;font-weight:bold;font-style:normal"/>
+                                            </style>
+                                          </textItem>
+                                        </contents>
+                                        <style>
+                                          <CSS value="text-align:left;vertical-align:middle;padding-bottom:5px"/>
+                                        </style>
+                                      </tableCell>
+                                      <tableCell>
+                                        <contents>
+                                          <appDataDropDownList autoSelect="first" name="Data drop-down list1" refQuery="qState" width="150px">
+                                            <appListItemDefinition>
+                                              <appListItemLabel refDataItem="State"/>
+                                            </appListItemDefinition>
+                                            <appOnSelectSetVariableValues>
+                                              <appSetVariableValueToDataItemValue refAppVariable="varState" refDataItem="State"/>
+                                            </appOnSelectSetVariableValues>
+                                          </appDataDropDownList>
+                                        </contents>
+                                        <style>
+                                          <CSS value="text-align:left;vertical-align:middle"/>
+                                        </style>
+                                      </tableCell>
+                                    </tableCells>
+                                  </tableRow>
+                                </tableRows>
+                              </table>
+                            </contents>
+                            <style>
+                              <CSS value="padding-left:15px;text-align:right"/>
+                            </style>
+                          </tableCell>
+                        </tableCells>
+                      </tableRow>
+                    </tableRows>
+                  </table>
+                </contents>
+                <style>
+                  <defaultStyles>
+                    <defaultStyle refStyle="HeaderReportTitleTableCell"/>
+                  </defaultStyles>
+                  <CSS value="text-align:left;padding-top:10px;padding-bottom:10px"/>
+                </style>
+              </block>
+            </contents>
+            <style>
+              <defaultStyles>
+                <defaultStyle refStyle="ph"/>
+              </defaultStyles>
+            </style>
+          </pageHeader>
+          <XMLAttributes>
+            <XMLAttribute name="RS_legacyDrillDown" output="no" value="0"/>
+          </XMLAttributes>
+        </page>
+      </reportPages>
+    </layout>
+  </layouts>
+  			
+  <XMLAttributes>
+    <XMLAttribute name="RS_CreateExtendedDataItems" output="no" value="true"/>
+    <XMLAttribute name="listSeparator" output="no" value=","/>
+    <XMLAttribute name="decimalSeparator" output="no" value="."/>
+    <XMLAttribute name="RS_modelModificationTime" output="no" value="2022-05-20T15:16:59.477Z"/>
+  </XMLAttributes>
+  <reportStylesRef inclusion="runTime">
+    <reportPath path="/content/folder[@name='Templates']/folder[@name='Style Reference Reports']/report[@name='Cool blue']">
+      <XMLAttributes>
+        <XMLAttribute name="ReportName" output="no" value="Cool blue"/>
+      </XMLAttributes>
+    </reportPath>
+  </reportStylesRef>
+  <modelPath type="module">/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Insurance']/folder[@name='Data']/module[@name='Customer analysis']</modelPath>
+  <queries>
+    <query name="qLocation">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Location Type" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Location_Type]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Gender" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Gender]</expression>
+        </dataItem>
+        <dataItem name="Total Claim Amount">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Total_Claim_Amount]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="State" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[State_]</expression>
+        </dataItem>
+      </selection>
+    </query>
+    <query name="qVehicleClass">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Vehicle Class" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Vehicle_Class]</expression>
+        </dataItem>
+        <dataItem name="Months Since Policy Inception">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Months_Since_Policy_Inception]</expression>
+        </dataItem>
+        <dataItem name="Total Claim Amount">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Total_Claim_Amount]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="State" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[State_]</expression>
+        </dataItem>
+      </selection>
+    </query>
+    <query name="qEmployee">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Coverage" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Coverage]</expression>
+        </dataItem>
+        <dataItem name="Total Claim Amount">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Total_Claim_Amount]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="State" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[State_]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Expiry Month" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Expiry_Month]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Month Key" rollupAggregate="none">
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Month_Key]</expression>
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+          </XMLAttributes>
+        </dataItem>
+      </selection>
+    </query>
+    <query name="qEducation">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Education" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Education]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Marital Status" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Marital_Status]</expression>
+        </dataItem>
+        <dataItem name="Total Claim Amount">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="1"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Total_Claim_Amount]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="State" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[State_]</expression>
+        </dataItem>
+      </selection>
+    </query>
+    <query name="qState">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="State" rollupAggregate="none">
+          <XMLAttributes>
+            <XMLAttribute name="RS_dataType" output="no" value="3"/>
+          </XMLAttributes>
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[State_]</expression>
+        </dataItem>
+      </selection>
+    </query>
+    <query name="qEmployeeStatus">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem aggregate="none" name="Employment Status" rollupAggregate="none">
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Employment_Status]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Marital Status" rollupAggregate="none">
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Marital_Status]</expression>
+        </dataItem>
+        <dataItem name="Total Claim Amount">
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Total_Claim_Amount]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="State" rollupAggregate="none">
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[State_]</expression>
+        </dataItem>
+      </selection>
+    </query>
+    <query name="qVehicleSize">
+      <source>
+        <model/>
+      </source>
+      <selection>
+        <dataItem name="Total Claim Amount">
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Total_Claim_Amount]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="State" rollupAggregate="none">
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[State_]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Vehicle Size" rollupAggregate="none">
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Vehicle_Size]</expression>
+        </dataItem>
+        <dataItem aggregate="none" name="Vehicle Class" rollupAggregate="none">
+          <expression>[C].[Customer_analysis_2].[M1_Customer_analysis_csv].[Vehicle_Class]</expression>
+        </dataItem>
+      </selection>
+    </query>
+  </queries>
+  <reportName>Customer claim analysis</reportName>
+  <appProperties>
+    <appVariables>
+      <appVariable name="varState"/>
+    </appVariables>
+  </appProperties>
+</report>

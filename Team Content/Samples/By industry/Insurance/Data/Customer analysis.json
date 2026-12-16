@@ -1,0 +1,1173 @@
+{
+  "container" : "C",
+  "calculation" : [ ],
+  "identifier" : "Customer_analysis_2",
+  "propertyOverride" : [ "refActiveParameterValueSet", "property._MUI_diagramZoomAndPan" ],
+  "refActiveParameterValueSet" : "RESERVED_DefaultParameterValueSet",
+  "expressionLocale" : "en-us",
+  "label" : "Customer analysis",
+  "version" : "24.0",
+  "useSpec" : [ {
+    "identifier" : "M1",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Customer_analysis.csv']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iA570BA2BC6DC40D89869806DB406FE90",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i61723111A55741FF8531C8107DACEEF5",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iA1730AABC3F14F8EBB8DA764FEAE82C2",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i2702DF1A18BC48F1BB02DC060A82CBF5",
+      "defaultName" : "Insurance"
+    }, {
+      "storeID" : "iCDCB45D880D24CC8B20D7F3142632B5B",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE64991236DE3469FB8F07AB43A3E9245",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M2",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Insurance']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='IN_Customer_Analysis_Targets.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i6193E2E640E14F78B721A11D1F6C8B70"
+  }, {
+    "identifier" : "M3",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Customer_analysis_renewals.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i965DDB2E3F864F678066EE3B3B9C87CF",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i61723111A55741FF8531C8107DACEEF5",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iA1730AABC3F14F8EBB8DA764FEAE82C2",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i2702DF1A18BC48F1BB02DC060A82CBF5",
+      "defaultName" : "Insurance"
+    }, {
+      "storeID" : "iCDCB45D880D24CC8B20D7F3142632B5B",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE64991236DE3469FB8F07AB43A3E9245",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M4",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='Customer_analysis_policyholders.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "i16CA74BE1C9D465581AC578C2712D149",
+    "ancestors" : [ {
+      "storeID" : ".public_folders",
+      "defaultName" : "Team Content"
+    }, {
+      "storeID" : "i61723111A55741FF8531C8107DACEEF5",
+      "defaultName" : "Samples"
+    }, {
+      "storeID" : "iA1730AABC3F14F8EBB8DA764FEAE82C2",
+      "defaultName" : "By industry"
+    }, {
+      "storeID" : "i2702DF1A18BC48F1BB02DC060A82CBF5",
+      "defaultName" : "Insurance"
+    }, {
+      "storeID" : "iCDCB45D880D24CC8B20D7F3142632B5B",
+      "defaultName" : "Data"
+    }, {
+      "storeID" : "iE64991236DE3469FB8F07AB43A3E9245",
+      "defaultName" : "Source files"
+    } ]
+  }, {
+    "identifier" : "M5",
+    "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Insurance']/folder[@name='Data']/folder[@name='Source files']/uploadedFile[@name='IN_Customer_Analysis_Offers.xlsx']",
+    "dataCacheExpiry" : "0",
+    "type" : "file",
+    "storeID" : "iDC10705C15A34AD0BE3F47B70E6BFC95"
+  } ],
+  "parameterValueSet" : [ {
+    "identifier" : "RESERVED_DefaultParameterValueSet",
+    "propertyOverride" : [ "NEW" ]
+  } ],
+  "dataRetrievalMode" : "liveConnection",
+  "querySubject" : [ {
+    "identifier" : "M1_Customer_analysis_csv",
+    "ref" : [ "M1.Customer_analysis_csv" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "Customer_ID",
+        "expression" : "Customer_ID",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(11)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Customer ID"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Country",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "'United States'",
+        "nullable" : false,
+        "datatype" : "VARCHAR(13)",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"5.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_167",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Country",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cCountry",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "State_",
+        "expression" : "State_",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(10)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "State",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Customer_Lifetime_Value",
+        "expression" : "Customer_Lifetime_Value",
+        "sourceCategory" : "column",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Customer Lifetime Value"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Coverage",
+        "expression" : "Coverage",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(8)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Coverage"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Education",
+        "expression" : "Education",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(20)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Education"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Expiry_Date",
+        "expression" : "Expiry_Date",
+        "sourceCategory" : "column",
+        "datatype" : "DATE",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Expiry Date",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cDate",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Employment_Status",
+        "expression" : "Employment_Status",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(17)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Employment Status"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Gender",
+        "expression" : "Gender",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(6)",
+        "usage" : "attribute",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "Gender",
+              "nullPlacement" : "last",
+              "order" : "ascending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "Gender"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Income",
+        "propertyOverride" : [ "format", "property._MUI_format" ],
+        "expression" : "Income",
+        "sourceCategory" : "column",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Income"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Location_Type",
+        "expression" : "Location_Type",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(13)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Location Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Marital_Status",
+        "expression" : "Marital_Status",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(14)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Marital Status"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Monthly_Premium_Auto",
+        "propertyOverride" : [ "format", "property._MUI_format" ],
+        "expression" : "Monthly_Premium_Auto",
+        "sourceCategory" : "column",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Monthly Premium Auto"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Months_Since_Last_Claim",
+        "expression" : "Months_Since_Last_Claim",
+        "sourceCategory" : "column",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Months Since Last Claim"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Months_Since_Policy_Inception",
+        "expression" : "Months_Since_Policy_Inception",
+        "sourceCategory" : "column",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Months Since Policy Inception"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Number_of_Open_Complaints",
+        "expression" : "Number_of_Open_Complaints",
+        "sourceCategory" : "column",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Number of Open Complaints"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Number_of_Policies",
+        "expression" : "Number_of_Policies",
+        "sourceCategory" : "column",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Number of Policies"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Policy_Type",
+        "expression" : "Policy_Type",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(14)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Policy Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Policy_Level",
+        "expression" : "Policy_Level",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(12)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Policy Level"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Renew_Offer_Type",
+        "expression" : "Renew_Offer_Type",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(17)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Renew Offer  Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Sales_Channel",
+        "expression" : "Sales_Channel",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(13)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Sales Channel"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Total_Claim_Amount",
+        "propertyOverride" : [ "format", "property._MUI_format" ],
+        "expression" : "Total_Claim_Amount",
+        "sourceCategory" : "column",
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Total Claim Amount"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Min_Claim_Amount",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Total_Claim_Amount",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"6.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Min Claim Amount"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Max_Claim_Amount",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Total_Claim_Amount",
+        "nullable" : false,
+        "datatype" : "DOUBLE",
+        "usage" : "fact",
+        "regularAggregate" : "maximum",
+        "property" : [ {
+          "name" : "_MUI_expr",
+          "value" : "{\"func\":\"customCalculation\",\"version\":\"6.0\"}"
+        }, {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Max Claim Amount"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Vehicle_Class",
+        "expression" : "Vehicle_Class",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(13)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Vehicle Class"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Vehicle_Size",
+        "expression" : "Vehicle_Size",
+        "sourceCategory" : "column",
+        "datatype" : "NVARCHAR(12)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Vehicle Size"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "PremiumsOverClaim",
+        "propertyOverride" : [ "format", "property._MUI_format" ],
+        "expression" : " ( Months_Since_Policy_Inception * Monthly_Premium_Auto )/Total_Claim_Amount ",
+        "sourceCategory" : "column",
+        "datatype" : "double",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "property" : [ {
+          "name" : "_MUI_expr"
+        }, {
+          "name" : "_MUI_format",
+          "value" : "{\"advancedMode\":false}"
+        } ],
+        "format" : "{\"formatGroup\":{\"currencyFormat\":{}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Premiums Over Claim"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_Key",
+        "expression" : "_month( Expiry_Date )",
+        "sourceCategory" : "column",
+        "datatype" : "integer",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Month Key",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Expiry_Month",
+        "expression" : "CASE( Month_Key )\nWHEN 1 THEN ('Jan')\nWHEN 2 THEN ('Feb')\nWHEN 3 THEN ('Mar')\nWHEN 4 THEN ('Apr')\nWHEN 5 THEN ('May')\nWHEN 6 THEN ('Jun')\nWHEN 7 THEN ('Jul')\nWHEN 8 THEN ('Aug')\nWHEN 9 THEN ('Sep')\nWHEN 10 THEN ('Oct')\nWHEN 11 THEN ('Nov')\nELSE ('Dec')\nEND",
+        "sourceCategory" : "column",
+        "datatype" : "varchar(3)",
+        "usage" : "attribute",
+        "regularAggregate" : "minimum",
+        "property" : [ {
+          "name" : "_MUI_expr"
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "Month_Key",
+              "nullPlacement" : "last",
+              "order" : "ascending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "Expiry Month",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "property._MUI_propertySetByUser_label", "label", "property._MUI_diagramNodePosition" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_propertySetByUser_label",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":352.885753664469,\"y\":113.70486239862225}"
+    } ],
+    "label" : "Customer Analysis"
+  }, {
+    "identifier" : "Customer_analysis_targets",
+    "ref" : [ "M2.Customer_analysis_targets" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded document.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded document.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "State_",
+        "expression" : "State_",
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "State",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Vehicle_Class",
+        "expression" : "Vehicle_Class",
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Vehicle Class"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Minimum_Range",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "Minimum_Range",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "maximum",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Minimum Range"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Middle_Range",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "Middle_Range",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "maximum",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Middle Range"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Maximum_Range",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "Maximum_Range",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "maximum",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Maximum Range"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Target",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "Target",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "maximum",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Target"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Value_",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Value_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "average",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "\"true\""
+        } ],
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Value"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Month_",
+        "nullable" : false,
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_facetDefinition",
+          "value" : "\"true\""
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "Month_Order",
+              "nullPlacement" : "last",
+              "order" : "ascending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "Month",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_Order",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Month_Order",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month Order",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Year_",
+        "propertyOverride" : [ "NEW" ],
+        "expression" : "Year_",
+        "nullable" : false,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "format" : "{\"formatGroup\":{\"numberFormat\":{\"useGrouping\":\"false\"}}}",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Year",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cYear",
+          "class" : "cTime"
+        } ]
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_propertySetByUser_label",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":347.93516714376256,\"y\":458.65438002980454}"
+    } ],
+    "label" : "Targets"
+  }, {
+    "identifier" : "Sheet1",
+    "ref" : [ "M3.Sheet1" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded document.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded document.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "State_",
+        "expression" : "State_",
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "State",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Renew_Offer_Type",
+        "expression" : "Renew_Offer_Type",
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Renew Offer Type"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_undefined", "facetDefinition", "property._MUI_propertySetByUser_ref" ],
+        "expression" : "Month_",
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_undefined",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_ref",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "Month_Order",
+              "nullPlacement" : "last",
+              "order" : "ascending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "Month",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_Order",
+        "expression" : "Month_Order",
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month Order",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Accepted",
+        "expression" : "Accepted",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Accepted"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Declined",
+        "expression" : "Declined",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Declined"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_propertySetByUser_label",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":350.7254305856319,\"y\":369.6287011022604}"
+    } ],
+    "label" : "Renewals"
+  }, {
+    "identifier" : "Sheet1_1",
+    "ref" : [ "M4.Sheet1" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded document.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded document.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "State_",
+        "expression" : "State_",
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "State",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_undefined", "facetDefinition", "property._MUI_propertySetByUser_ref" ],
+        "expression" : "Month_",
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_undefined",
+          "value" : "true"
+        }, {
+          "name" : "_MUI_propertySetByUser_ref",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "sortList" : {
+            "sortItem" : [ {
+              "ref" : "Month_Order",
+              "nullPlacement" : "last",
+              "order" : "ascending"
+            } ]
+          },
+          "enabled" : "true"
+        },
+        "label" : "Month",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Month_Order",
+        "expression" : "Month_Order",
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Month Order",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cMonth",
+          "class" : "cTime"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Delta",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_regularAggregate", "regularAggregate" ],
+        "expression" : "Delta",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "maximum",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_regularAggregate",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Delta"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_propertySetByUser_label",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":351.9712491063989,\"y\":285.4428482401776}"
+    } ],
+    "label" : "Policy Holders"
+  }, {
+    "identifier" : "Sheet1_2",
+    "ref" : [ "M5.Sheet1" ],
+    "item" : [ {
+      "queryItem" : {
+        "identifier" : "_row_id",
+        "expression" : "_row_id",
+        "hidden" : true,
+        "datatype" : "BIGINT",
+        "usage" : "identifier",
+        "regularAggregate" : "count",
+        "description" : "Represents the row number identifier, as originally found in the uploaded document.",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "comment" : "Represents the row number identifier, as originally found in the uploaded document.",
+        "label" : "Row Id"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "State_",
+        "propertyOverride" : [ "property._MUI_propertySetByUser_taxonomy" ],
+        "expression" : "State_",
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "property" : [ {
+          "name" : "_MUI_propertySetByUser_taxonomy",
+          "value" : "true"
+        } ],
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "State",
+        "taxonomy" : [ {
+          "domain" : "cognos",
+          "family" : "cStateProvince",
+          "class" : "cGeoLocation"
+        } ]
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Offer",
+        "expression" : "Offer",
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Offer"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Vehicle_Class",
+        "expression" : "Vehicle_Class",
+        "datatype" : "NVARCHAR(MAX)",
+        "usage" : "identifier",
+        "regularAggregate" : "countDistinct",
+        "facetDefinition" : {
+          "enabled" : "automatic"
+        },
+        "label" : "Vehicle Class"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Accepted",
+        "expression" : "Accepted",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Accepted"
+      }
+    }, {
+      "queryItem" : {
+        "identifier" : "Declined",
+        "expression" : "Declined",
+        "datatype" : "BIGINT",
+        "usage" : "fact",
+        "regularAggregate" : "total",
+        "facetDefinition" : {
+          "enabled" : "false"
+        },
+        "label" : "Declined"
+      }
+    } ],
+    "propertyOverride" : [ "NEW" ],
+    "classifier" : "querySubject",
+    "property" : [ {
+      "name" : "_MUI_propertySetByUser_label",
+      "value" : "true"
+    }, {
+      "name" : "_MUI_diagramNodePosition",
+      "value" : "{\"x\":350.3383454510083,\"y\":195.90370346836727}"
+    } ],
+    "label" : "Offers"
+  } ],
+  "property" : [ {
+    "name" : "_MUI_diagramZoomAndPan",
+    "value" : "{\"scale\":1,\"translate\":[439,82]}"
+  } ],
+  "metadataTreeView" : [ {
+    "folderItem" : [ {
+      "ref" : "M1_Customer_analysis_csv"
+    }, {
+      "ref" : "Sheet1_2"
+    }, {
+      "ref" : "Sheet1_1"
+    }, {
+      "ref" : "Sheet1"
+    }, {
+      "ref" : "Customer_analysis_targets"
+    } ],
+    "label" : "folder_563"
+  } ]
+}
